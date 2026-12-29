@@ -149,6 +149,17 @@
     scrivi(CORSO, p);
   }
 
+  /* ---------- bandera: ícono de la pestaña y portada ---------- */
+
+  const BANDIERA = "data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%20-5%2030%2030'%3E%3Crect%20width%3D'10'%20height%3D'20'%20fill%3D'%23009246'%2F%3E%3Crect%20x%3D'10'%20width%3D'10'%20height%3D'20'%20fill%3D'%23fff'%2F%3E%3Crect%20x%3D'20'%20width%3D'10'%20height%3D'20'%20fill%3D'%23ce2b37'%2F%3E%3C%2Fsvg%3E";
+  (function () {
+    const l = document.createElement('link');
+    l.rel = 'icon';
+    l.type = 'image/svg+xml';
+    l.href = BANDIERA;
+    document.head.append(l);
+  })();
+
   /* ---------- tema claro / oscuro ---------- */
 
   function applicaTema() {
@@ -199,7 +210,7 @@
 
     root.append(h('header', { class: 'hero' },
       h('div', { class: 'hero-top' }, livelli, bottoneTema()),
-      h('h1', { lang: 'it' }, 'Impariamo l\u2019italiano'),
+      h('h1', { lang: 'it' }, 'Impariamo l\u2019italiano', h('img', { class: 'bandiera', src: BANDIERA, alt: '' })),
       h('p', { class: 'lead' }, 'Cada capítulo va por pasos: un tema corto, unos ejercicios para fijarlo y, al final, repaso, tarjetas y escritura.')
     ));
 

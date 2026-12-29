@@ -247,6 +247,9 @@ form.battuta.tu { display: grid; gap: 10px; width: 88%; justify-items: start; }
 .livelli button { min-height: 38px; padding: 0 16px; border: 0; border-radius: 999px; background: none; color: var(--muted); font: inherit; font-size: 15px; font-weight: 700; cursor: pointer; }
 .livelli button.on { background: var(--verde); color: var(--su-verde); }
 
+/* bandera al lado del título de la portada */
+.bandiera { height: .95em; width: .95em; margin-left: .3em; vertical-align: -.12em; }
+
 </style>
 </head>
 <body>
@@ -6683,6 +6686,17 @@ delete window.CAPITOLO;
     scrivi(CORSO, p);
   }
 
+  /* ---------- bandera: ícono de la pestaña y portada ---------- */
+
+  const BANDIERA = "data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%20-5%2030%2030'%3E%3Crect%20width%3D'10'%20height%3D'20'%20fill%3D'%23009246'%2F%3E%3Crect%20x%3D'10'%20width%3D'10'%20height%3D'20'%20fill%3D'%23fff'%2F%3E%3Crect%20x%3D'20'%20width%3D'10'%20height%3D'20'%20fill%3D'%23ce2b37'%2F%3E%3C%2Fsvg%3E";
+  (function () {
+    const l = document.createElement('link');
+    l.rel = 'icon';
+    l.type = 'image/svg+xml';
+    l.href = BANDIERA;
+    document.head.append(l);
+  })();
+
   /* ---------- tema claro / oscuro ---------- */
 
   function applicaTema() {
@@ -6733,7 +6747,7 @@ delete window.CAPITOLO;
 
     root.append(h('header', { class: 'hero' },
       h('div', { class: 'hero-top' }, livelli, bottoneTema()),
-      h('h1', { lang: 'it' }, 'Impariamo l\u2019italiano'),
+      h('h1', { lang: 'it' }, 'Impariamo l\u2019italiano', h('img', { class: 'bandiera', src: BANDIERA, alt: '' })),
       h('p', { class: 'lead' }, 'Cada capítulo va por pasos: un tema corto, unos ejercicios para fijarlo y, al final, repaso, tarjetas y escritura.')
     ));
 

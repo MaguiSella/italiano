@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Una giornata tipo · Italiano</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main></main>
+<script>
+window.CAPITOLO = {
+  id: 'ripasso',
+  titolo: 'Una giornata tipo',
+  sub: 'Repaso: el tiempo, la hora, la frecuencia, la rutina y la casa, todo junto.',
+
+  impara: [
+    {
+      titolo: 'La giornata di Giulia',
+      nota: 'Un texto para leer antes de practicar. Las primeras preguntas son sobre esto.',
+      voci: [
+        { emoji: '👋', it: 'Mi chiamo Giulia e abito a Bologna.', es: 'Me llamo Giulia y vivo en Bolonia.' },
+        { emoji: '⏰', it: 'Di solito mi sveglio alle sette.', es: 'Normalmente me despierto a las siete.' },
+        { emoji: '☕', it: 'Faccio colazione in cucina e poi mi faccio la doccia.', es: 'Desayuno en la cocina y después me ducho.' },
+        { emoji: '💼', it: 'Lavoro dalle nove alle cinque.', es: 'Trabajo de nueve a cinco.' },
+        { emoji: '🎬', it: 'La sera cucino e a volte guardo un film.', es: 'A la noche cocino y a veces miro una película.' },
+        { emoji: '🧺', it: 'Il sabato faccio il bucato e pulisco la casa.', es: 'Los sábados lavo la ropa y limpio la casa.' },
+        { emoji: '🌳', it: "La domenica non lavoro mai: se c'è il sole, vado al parco.", es: 'Los domingos nunca trabajo: si hace sol, voy al parque.' }
+      ]
+    },
+    {
+      titolo: 'Da ricordare',
+      nota: 'Lo más importante del tiempo, la hora, la rutina, la frecuencia y la casa.',
+      voci: [
+        { emoji: '🌦️', it: "Fa freddo · C'è il sole · Piove", es: 'fa para frío y calor, c\'è para sol, viento y niebla' },
+        { emoji: '🕒', it: "È l'una · Sono le due", es: 'è solo con la una, mediodía y medianoche' },
+        { emoji: '⏰', it: "alle sette · all'una", es: 'a las siete · a la una' },
+        { emoji: '🚫', it: 'Non lavoro mai', es: 'mai siempre con non delante del verbo' },
+        { emoji: '🛏️', it: 'mi alzo · ti alzi · si alza', es: 'el pronombre reflexivo va delante' },
+        { emoji: '🏠', it: "c'è un tavolo · ci sono due letti", es: 'c\'è singular, ci sono plural' }
+      ]
+    }
+  ],
+
+  esercizi: [
+    { tipo: 'scelta', consegna: 'Sobre el texto de Giulia', domanda: 'A che ora si sveglia Giulia?', opzioni: ['Alle sette', 'Alle nove', 'Alle cinque'], giusta: 0 },
+    { tipo: 'scelta', consegna: 'Sobre el texto de Giulia', domanda: 'Quando fa il bucato?', opzioni: ['Il sabato', 'La domenica', 'Ogni sera'], giusta: 0 },
+    { tipo: 'scelta', consegna: 'Sobre el texto de Giulia', domanda: 'Giulia lavora la domenica?', opzioni: ['No, mai', 'Sì, sempre', 'A volte'], giusta: 0 },
+    { tipo: 'scelta', consegna: 'Sobre el texto de Giulia', domanda: "Cosa fa la domenica se c'è il sole?", opzioni: ['Va al parco', 'Pulisce la casa', 'Guarda un film'], giusta: 0 },
+    { tipo: 'completa', domanda: 'Giulia trabaja de nueve a cinco.', frase: 'Giulia lavora ___ nove alle cinque.', risposte: ['dalle'] },
+    { tipo: 'completa', domanda: 'A la noche a veces mira una película.', frase: 'La sera ___ volte guarda un film.', risposte: ['a'] },
+    { tipo: 'ordina', domanda: 'Normalmente me despierto a las siete.', parole: ['Di', 'solito', 'mi', 'sveglio', 'alle', 'sette.'] },
+    { tipo: 'scelta', domanda: '12:30', opzioni: ['È mezzogiorno e mezza', 'Sono le dodici meno mezza', 'È mezzanotte e un quarto'], giusta: 0 },
+    { tipo: 'scelta', domanda: 'Se piove, non ___ mai di casa. (io, uscire)', opzioni: ['esco', 'usco', 'esce'], giusta: 0 },
+    { tipo: 'abbina', consegna: 'Unir cada pregunta con su respuesta', coppie: [['Che tempo fa?', 'Fa freddo'], ['Che ore sono?', 'Sono le tre'], ['A che ora pranzi?', "All'una"], ['Chi lava i piatti?', 'Tocca a te'], ['Dove dormi?', 'In camera']] },
+    { tipo: 'completa', domanda: 'alzarsi → io', frase: 'In inverno mi ___ tardi perché fa freddo.', risposte: ['alzo'] },
+    { tipo: 'scelta', domanda: 'Quando ___ il sole, faccio colazione in balcone.', opzioni: ["c'è", 'fa', 'è'], giusta: 0 },
+    { tipo: 'ordina', domanda: 'Los sábados siempre hago las compras.', parole: ['Il', 'sabato', 'faccio', 'sempre', 'la', 'spesa.'] },
+    { tipo: 'scelta', domanda: 'In casa mia ___ tre camere.', opzioni: ['ci sono', "c'è", 'sono'], giusta: 0 },
+    { tipo: 'completa', domanda: 'Los domingos nunca trabajo.', frase: 'La domenica non lavoro ___.', risposte: ['mai'] },
+    { tipo: 'scelta', domanda: 'Noi ___ alle otto e poi guardiamo la TV.', opzioni: ['ceniamo', 'cenate', 'cenano'], giusta: 0 },
+    { tipo: 'scelta', consegna: 'Elegir la frase que está bien armada', domanda: 'Los lunes me levanto a las seis y media.', opzioni: ['Il lunedì mi alzo alle sei e mezza.', 'Lunedì alzo mi alle sei e mezza.', 'Il lunedì mi alzo sono le sei e mezza.'], giusta: 0 },
+    { tipo: 'traduci', domanda: 'Los domingos me levanto tarde.', risposte: ['La domenica mi alzo tardi.', 'Di domenica mi alzo tardi.', 'La domenica io mi alzo tardi.'] },
+    { tipo: 'traduci', domanda: 'Hoy hace frío y ceno en casa.', risposte: ['Oggi fa freddo e ceno a casa.', 'Oggi fa freddo e ceno in casa.'] },
+    { tipo: 'traduci', domanda: 'Nunca desayuno antes de las ocho.', risposte: ['Non faccio mai colazione prima delle otto.', 'Non faccio mai colazione prima delle 8.'] },
+    { tipo: 'carta', fronte: 'normalmente', retro: 'di solito' },
+    { tipo: 'carta', fronte: 'de nueve a cinco', retro: 'dalle nove alle cinque' },
+    { tipo: 'carta', fronte: 'si hace sol', retro: "se c'è il sole" },
+    { tipo: 'carta', fronte: 'los sábados', retro: 'il sabato' },
+    { tipo: 'carta', fronte: '¿A qué hora te levantas?', retro: 'A che ora ti alzi?' },
+    { tipo: 'carta', fronte: 'Nunca trabajo los domingos', retro: 'Non lavoro mai la domenica' },
+    { tipo: 'scrivi', domanda: 'Escribe sobre tu sábado típico: a qué hora te levantas, qué haces en casa, qué haces según el tiempo y con qué frecuencia.', modello: "Il sabato mi alzo alle nove. Faccio colazione con calma e poi pulisco la casa. Quando c'è il sole, vado al parco. La sera esco spesso con gli amici. Non lavoro mai il sabato." },
+    { tipo: 'dialogo', domanda: 'Te preguntan por tus domingos.', battute: [{ chi: 'Marco', it: 'Cosa fai di solito la domenica mattina?' }, { tu: 'Cuenta', modello: 'Di solito dormo fino alle dieci e poi faccio colazione.' }, { chi: 'Marco', it: 'E quando piove?' }, { tu: 'Te quedas en casa', modello: 'Quando piove resto a casa e guardo un film.' }, { chi: 'Marco', it: 'Chi cucina a casa tua?' }, { tu: 'Responde', modello: 'Cucino sempre io.' }, { chi: 'Marco', it: 'A che ora ceni?' }, { tu: 'Responde', modello: 'Ceno alle nove.' }] }
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

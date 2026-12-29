@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Che tempo fa? · Italiano</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main></main>
+<script>
+window.CAPITOLO = {
+  id: 'tempo',
+  titolo: 'Che tempo fa?',
+  sub: 'Cómo preguntar por el tiempo y cómo contarlo.',
+
+  impara: [
+    {
+      titolo: 'Per chiedere',
+      voci: [
+        { emoji: '❓', it: 'Che tempo fa?', es: '¿Qué tiempo hace?' },
+        { emoji: '🌍', it: "Com'è il tempo oggi?", es: '¿Cómo está el tiempo hoy?' },
+        { emoji: '🌡️', it: 'Quanti gradi ci sono?', es: '¿Cuántos grados hay?' }
+      ]
+    },
+    {
+      titolo: 'Fa + …',
+      nota: 'Con fa (hace) van el calor, el frío y el tiempo en general.',
+      voci: [
+        { emoji: '🥵', it: 'Fa caldo', es: 'Hace calor' },
+        { emoji: '🥶', it: 'Fa freddo', es: 'Hace frío' },
+        { emoji: '🍃', it: 'Fa fresco', es: 'Está fresco' },
+        { emoji: '😎', it: 'Fa bel tempo', es: 'Hace buen tiempo' },
+        { emoji: '😒', it: 'Fa brutto tempo', es: 'Hace mal tiempo' }
+      ],
+      avviso: 'caldo es «calor», no «caldo». El caldo de la sopa es il brodo.'
+    },
+    {
+      titolo: "C'è + …",
+      nota: "Con c'è (hay) van el sol, el viento y la niebla.",
+      voci: [
+        { emoji: '☀️', it: "C'è il sole", es: 'Hace sol' },
+        { emoji: '💨', it: "C'è vento", es: 'Hay viento' },
+        { emoji: '🌫️', it: "C'è la nebbia", es: 'Hay niebla' },
+        { emoji: '⛈️', it: "C'è il temporale", es: 'Hay tormenta' },
+        { emoji: '☁️', it: 'Ci sono le nuvole', es: 'Hay nubes' }
+      ],
+      avviso: "en español «hace sol», en italiano c'è il sole. No se dice «fa sole»."
+    },
+    {
+      titolo: 'Un verbo solo',
+      nota: 'Igual que en español: el verbo alcanza.',
+      voci: [
+        { emoji: '🌧️', it: 'Piove', es: 'Llueve' },
+        { emoji: '❄️', it: 'Nevica', es: 'Nieva' },
+        { emoji: '🧊', it: 'Grandina', es: 'Graniza' },
+        { emoji: '⚡', it: 'Tuona', es: 'Truena' }
+      ]
+    },
+    {
+      titolo: 'È + aggettivo',
+      nota: 'En español «está nublado»; en italiano va con el verbo essere: è nuvoloso.',
+      voci: [
+        { emoji: '☁️', it: 'È nuvoloso', es: 'Está nublado' },
+        { emoji: '🌤️', it: 'È sereno', es: 'Está despejado' },
+        { emoji: '💧', it: 'È umido', es: 'Está húmedo' },
+        { emoji: '😮‍💨', it: 'È afoso', es: 'Está bochornoso' }
+      ]
+    },
+    {
+      titolo: 'La temperatura',
+      voci: [
+        { emoji: '🌡️', it: 'Ci sono venti gradi', es: 'Hay veinte grados' },
+        { emoji: '🧣', it: 'Ci sono due gradi sotto zero', es: 'Hay dos grados bajo cero' }
+      ]
+    },
+    {
+      titolo: 'Le stagioni',
+      nota: 'Para decir «en verano» se usa in: in primavera, in estate, in autunno, in inverno.',
+      voci: [
+        { emoji: '🌸', it: 'la primavera', es: 'la primavera' },
+        { emoji: '🏖️', it: "l'estate", es: 'el verano' },
+        { emoji: '🍂', it: "l'autunno", es: 'el otoño' },
+        { emoji: '⛄', it: "l'inverno", es: 'el invierno' }
+      ],
+      avviso: "l'estate es femenino: un'estate calda."
+    },
+    {
+      titolo: 'Espressioni',
+      nota: 'Lo que se dice de verdad en la calle.',
+      voci: [
+        { emoji: '☔', it: 'Piove a catinelle', es: 'Llueve a cántaros' },
+        { emoji: '🐕', it: 'Fa un freddo cane', es: 'Hace un frío tremendo' },
+        { emoji: '🥵', it: 'Che afa!', es: '¡Qué bochorno!' },
+        { emoji: '🫠', it: 'Si muore di caldo', es: 'Uno se muere de calor' },
+        { emoji: '🪨', it: "C'è un sole che spacca le pietre", es: 'Hace un sol que raja las piedras' }
+      ]
+    }
+  ],
+
+  esercizi: [
+    {
+      tipo: 'abbina',
+      coppie: [['☀️', "C'è il sole"], ['🌧️', 'Piove'], ['❄️', 'Nevica'], ['💨', "C'è vento"], ['🌫️', "C'è la nebbia"]]
+    },
+    {
+      tipo: 'scelta',
+      sez: 1,
+      domanda: '¿Cómo se dice «hace calor»?',
+      opzioni: ['Fa caldo', "C'è caldo", 'Fa calore'],
+      giusta: 0
+    },
+    {
+      tipo: 'scelta',
+      domanda: 'Oggi ___ il sole.',
+      opzioni: ["c'è", 'fa', 'è'],
+      giusta: 0,
+      nota: "El sol, el viento y la niebla van con c'è."
+    },
+    {
+      tipo: 'completa',
+      domanda: 'En invierno hace frío.',
+      frase: 'In inverno ___ freddo.',
+      risposte: ['fa']
+    },
+    {
+      tipo: 'scelta',
+      consegna: 'Leer y elegir qué significa',
+      domanda: 'Oggi piove e fa freddo.',
+      opzioni: ['Hoy llueve y hace frío', 'Hoy nieva y hace frío', 'Hoy llueve y hace calor'],
+      giusta: 0
+    },
+    {
+      tipo: 'ordina',
+      domanda: '¿Qué tiempo hace hoy en Roma?',
+      parole: ['Che', 'tempo', 'fa', 'oggi', 'a', 'Roma?']
+    },
+    {
+      tipo: 'scelta',
+      domanda: '«Fa caldo». ¿Qué significa caldo?',
+      opzioni: ['Calor', 'Frío', 'Sopa'],
+      giusta: 0,
+      nota: 'Falso amigo: el caldo de la sopa es il brodo.'
+    },
+    {
+      tipo: 'completa',
+      domanda: 'Hoy hay niebla.',
+      frase: 'Oggi ___ la nebbia.',
+      risposte: ["c'è"]
+    },
+    {
+      tipo: 'abbina',
+      coppie: [['🌸', 'la primavera'], ['🏖️', "l'estate"], ['🍂', "l'autunno"], ['⛄', "l'inverno"]]
+    },
+    {
+      tipo: 'completa',
+      sez: 5,
+      domanda: 'En Milán hay cinco grados.',
+      frase: 'A Milano ci ___ cinque gradi.',
+      risposte: ['sono'],
+      nota: "Un grado: c'è un grado. Más de uno: ci sono cinque gradi."
+    },
+    {
+      tipo: 'scelta',
+      domanda: '«Piove a catinelle» quiere decir que…',
+      opzioni: ['llueve muchísimo', 'llueve muy poco', 'dejó de llover'],
+      giusta: 0
+    },
+    {
+      tipo: 'scelta',
+      consegna: 'Leer y elegir la imagen',
+      domanda: 'Domani nevica in montagna.',
+      opzioni: ['❄️ 🏔️', '☀️ 🏖️', '🌧️ 🏙️'],
+      giusta: 0,
+      nota: 'Domani nevica in montagna: mañana nieva en la montaña.'
+    },
+    {
+      tipo: 'ordina',
+      domanda: 'En verano hace mucho calor.',
+      parole: ['In', 'estate', 'fa', 'molto', 'caldo.']
+    },
+    {
+      tipo: 'scelta',
+      consegna: 'Elegir la respuesta que tiene sentido',
+      domanda: '— Che tempo fa a Torino?',
+      opzioni: ["È nuvoloso e c'è vento.", 'Sono le tre e mezza.', 'Mi chiamo Luca.'],
+      giusta: 0
+    },
+    {
+      tipo: 'scelta',
+      consegna: 'Elegir la frase que está bien armada',
+      domanda: 'Hoy hace sol pero hace frío.',
+      opzioni: ["Oggi c'è il sole ma fa freddo.", 'Oggi fa il sole ma è freddo.', "Oggi è il sole ma c'è freddo."],
+      giusta: 0,
+      nota: "El sol va con c'è; el frío, con fa."
+    },
+    {
+      tipo: 'scelta',
+      domanda: 'In autunno ___ spesso e ci sono molte nuvole.',
+      opzioni: ['piove', 'fa', "c'è"],
+      giusta: 0,
+      nota: 'Piove es un verbo solo: no lleva fa ni c\'è. Spesso = a menudo.'
+    },
+    {
+      tipo: 'traduci',
+      domanda: 'Hoy hace frío y nieva.',
+      risposte: ['Oggi fa freddo e nevica.']
+    },
+    {
+      tipo: 'traduci',
+      domanda: 'En verano hace calor y hace sol.',
+      risposte: ["In estate fa caldo e c'è il sole.", "D'estate fa caldo e c'è il sole."]
+    },
+    {
+      tipo: 'traduci',
+      domanda: 'En Roma hay veinte grados.',
+      risposte: ['A Roma ci sono venti gradi.', 'A Roma ci sono 20 gradi.']
+    },
+    { tipo: 'carta', fronte: 'Hace sol', retro: "C'è il sole" },
+    { tipo: 'carta', fronte: 'Está nublado', retro: 'È nuvoloso' },
+    { tipo: 'carta', fronte: 'Hay niebla', retro: "C'è la nebbia" },
+    { tipo: 'carta', fronte: '¿Cuántos grados hay?', retro: 'Quanti gradi ci sono?' },
+    { tipo: 'carta', fronte: 'En otoño', retro: 'In autunno' },
+    { tipo: 'carta', fronte: 'Llueve a cántaros', retro: 'Piove a catinelle' },
+    { tipo: 'carta', fronte: 'Hace un frío tremendo', retro: 'Fa un freddo cane' },
+    { tipo: 'scrivi', domanda: 'Describe el tiempo de hoy donde estás y cómo es cada estación en tu ciudad.', modello: "Oggi fa freddo e piove. In estate fa molto caldo e c'è il sole. In inverno fa freddo e c'è la nebbia. In primavera fa bel tempo. La mia stagione preferita è l'autunno." },
+    { tipo: 'dialogo', domanda: 'Hablas por teléfono con una amiga de Milán.', battute: [{ chi: 'Giulia', it: 'Ciao! Che tempo fa lì?' }, { tu: 'Hay sol y hace calor', modello: "Oggi c'è il sole e fa caldo." }, { chi: 'Giulia', it: 'Che fortuna! Qui piove e fa freddo.' }, { tu: 'Pregunta cuántos grados hay', modello: 'Quanti gradi ci sono?' }, { chi: 'Giulia', it: 'Cinque gradi! Qual è la tua stagione preferita?' }, { tu: 'Responde', modello: "La mia stagione preferita è l'estate." }] }
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

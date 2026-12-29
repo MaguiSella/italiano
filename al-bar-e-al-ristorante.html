@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Al bar e al ristorante · Italiano</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main></main>
+<script>
+window.CAPITOLO = {
+  id: 'bar',
+  titolo: 'Al bar e al ristorante',
+  sub: 'Pedir algo para comer y beber, leer el menú y pagar la cuenta.',
+
+  impara: [
+    {
+      titolo: 'Al bar',
+      nota: 'En Italia il bar es la cafetería: ahí se desayuna.',
+      voci: [
+        { emoji: '☕', it: 'un caffè', es: 'un café (siempre un espresso)' },
+        { emoji: '☕', it: 'un cappuccino', es: 'un capuchino' },
+        { emoji: '🥐', it: 'un cornetto', es: 'una medialuna, un cruasán' },
+        { emoji: '🥪', it: 'un panino', es: 'un sándwich' },
+        { emoji: '🍊', it: "una spremuta d'arancia", es: 'un jugo de naranja exprimido' },
+        { emoji: '🥛', it: "un bicchiere d'acqua", es: 'un vaso de agua' },
+        { emoji: '🍵', it: 'un tè', es: 'un té' },
+        { emoji: '🍺', it: 'una birra', es: 'una cerveza' }
+      ]
+    },
+    {
+      titolo: 'Ordinare',
+      voci: [
+        { emoji: '🙋', it: 'Vorrei un caffè, per favore', es: 'Quisiera un café, por favor' },
+        { emoji: '🍕', it: 'Prendo una pizza', es: 'Voy a pedir una pizza' },
+        { emoji: '🍵', it: 'Per me un tè', es: 'Para mí un té' },
+        { emoji: '📋', it: 'Posso avere il menù?', es: '¿Me trae el menú?' },
+        { emoji: '🤔', it: 'Cosa mi consiglia?', es: '¿Qué me recomienda?' },
+        { emoji: '🥤', it: 'Da bere?', es: '¿Para beber?' },
+        { emoji: '💧', it: 'Acqua naturale o frizzante?', es: '¿Agua sin gas o con gas?' }
+      ],
+      avviso: 'vorrei (quisiera) es la forma amable. Voglio (quiero) suena brusco al pedir.'
+    },
+    {
+      titolo: 'Il menù',
+      voci: [
+        { emoji: '1️⃣', it: "l'antipasto", es: 'la entrada' },
+        { emoji: '2️⃣', it: 'il primo', es: 'el primer plato: pasta, arroz, sopa' },
+        { emoji: '3️⃣', it: 'il secondo', es: 'el segundo plato: carne o pescado' },
+        { emoji: '🥗', it: 'il contorno', es: 'la guarnición' },
+        { emoji: '🍰', it: 'il dolce', es: 'el postre' }
+      ]
+    },
+    {
+      titolo: 'Il cibo',
+      voci: [
+        { emoji: '🍝', it: 'la pasta', es: 'la pasta' },
+        { emoji: '🍚', it: 'il riso', es: 'el arroz' },
+        { emoji: '🥩', it: 'la carne', es: 'la carne' },
+        { emoji: '🐟', it: 'il pesce', es: 'el pescado' },
+        { emoji: '🍗', it: 'il pollo', es: 'el pollo' },
+        { emoji: '🥦', it: 'le verdure', es: 'las verduras' },
+        { emoji: '🥗', it: "l'insalata", es: 'la ensalada' },
+        { emoji: '🧀', it: 'il formaggio', es: 'el queso' },
+        { emoji: '🍞', it: 'il pane', es: 'el pan' },
+        { emoji: '🍨', it: 'il gelato', es: 'el helado' }
+      ],
+      avviso: "il burro es la manteca o mantequilla, no el burro. L'aceto es el vinagre; el aceite es l'olio."
+    },
+    {
+      titolo: 'Il conto',
+      voci: [
+        { emoji: '🧾', it: 'Il conto, per favore', es: 'La cuenta, por favor' },
+        { emoji: '💶', it: "Quant'è?", es: '¿Cuánto es?' },
+        { emoji: '💳', it: 'Posso pagare con la carta?', es: '¿Puedo pagar con tarjeta?' },
+        { emoji: '🪙', it: 'Tenga il resto', es: 'Quédese con el vuelto' }
+      ]
+    },
+    {
+      titolo: 'A tavola',
+      voci: [
+        { emoji: '😋', it: 'Ho fame', es: 'Tengo hambre' },
+        { emoji: '🥤', it: 'Ho sete', es: 'Tengo sed' },
+        { emoji: '🍽️', it: 'Buon appetito!', es: '¡Buen provecho!' },
+        { emoji: '👌', it: 'È buonissimo!', es: '¡Está riquísimo!' },
+        { emoji: '🧂', it: 'È troppo salato', es: 'Está demasiado salado' }
+      ]
+    }
+  ],
+
+  esercizi: [
+    { tipo: 'abbina', coppie: [['☕', 'un caffè'], ['🥐', 'un cornetto'], ['🥪', 'un panino'], ['🍺', 'una birra'], ['🍊', 'una spremuta']] },
+    { tipo: 'scelta', domanda: 'La forma más amable de pedir es…', opzioni: ['Vorrei un caffè, per favore.', 'Voglio un caffè.', 'Dammi un caffè.'], giusta: 0 },
+    { tipo: 'scelta', domanda: '«Il burro» es…', opzioni: ['la manteca', 'el burro', 'el aceite'], giusta: 0, nota: 'Falso amigo. El animal es l\'asino.' },
+    { tipo: 'scelta', domanda: "«L'aceto» es…", opzioni: ['el vinagre', 'el aceite', 'la aceituna'], giusta: 0, nota: "El aceite es l'olio." },
+    { tipo: 'completa', domanda: 'Quisiera un capuchino, por favor.', frase: '___ un cappuccino, per favore.', risposte: ['Vorrei'] },
+    { tipo: 'completa', domanda: 'La cuenta, por favor.', frase: 'Il ___, per favore.', risposte: ['conto'] },
+    { tipo: 'ordina', domanda: 'Quisiera un vaso de agua, por favor.', parole: ['Vorrei', 'un', 'bicchiere', "d'acqua,", 'per', 'favore.'] },
+    { tipo: 'abbina', coppie: [['la entrada', "l'antipasto"], ['la guarnición', 'il contorno'], ['el postre', 'il dolce'], ['el queso', 'il formaggio'], ['el pescado', 'il pesce']] },
+    { tipo: 'scelta', consegna: 'Elegir la respuesta que tiene sentido', domanda: '— Acqua naturale o frizzante?', opzioni: ['Naturale, grazie.', 'Il conto, grazie.', 'Ho fame.'], giusta: 0 },
+    { tipo: 'scelta', domanda: '¿Cómo se dice «tengo hambre»?', opzioni: ['Ho fame', 'Sono fame', 'Ho fama'], giusta: 0 },
+    { tipo: 'scelta', domanda: 'Il risotto è…', opzioni: ['un primo', 'un contorno', 'un dolce'], giusta: 0 },
+    { tipo: 'completa', domanda: 'Tengo sed: quisiera un vaso de agua.', frase: "Ho ___: vorrei un bicchiere d'acqua.", risposte: ['sete'] },
+    { tipo: 'ordina', domanda: '¿Puedo pagar con tarjeta?', parole: ['Posso', 'pagare', 'con', 'la', 'carta?'] },
+    { tipo: 'scelta', consegna: 'Elegir la respuesta que tiene sentido', domanda: '— Da bere?', opzioni: ['Una birra, grazie.', 'Una pizza, grazie.', 'Il dolce, grazie.'], giusta: 0 },
+    { tipo: 'scelta', domanda: 'Io ___ una pizza margherita. (prendere)', opzioni: ['prendo', 'prende', 'prendi'], giusta: 0 },
+    { tipo: 'scelta', domanda: 'Antes de empezar a comer se dice…', opzioni: ['Buon appetito!', 'Buonanotte!', 'Arrivederci!'], giusta: 0 },
+    { tipo: 'scelta', domanda: 'En un bar italiano, «un caffè» es…', opzioni: ['un espresso', 'un café con leche grande', 'un café americano'], giusta: 0 },
+    { tipo: 'traduci', domanda: 'Quisiera un café, por favor.', risposte: ['Vorrei un caffè, per favore.', 'Vorrei un caffè, per piacere.'] },
+    { tipo: 'traduci', domanda: 'La cuenta, por favor.', risposte: ['Il conto, per favore.', 'Il conto, per piacere.'] },
+    { tipo: 'traduci', domanda: 'Tengo hambre y sed.', risposte: ['Ho fame e sete.', 'Ho fame e ho sete.'] },
+    { tipo: 'carta', fronte: 'Quisiera…', retro: 'Vorrei…' },
+    { tipo: 'carta', fronte: 'la cuenta', retro: 'il conto' },
+    { tipo: 'carta', fronte: 'el queso', retro: 'il formaggio' },
+    { tipo: 'carta', fronte: 'el postre', retro: 'il dolce' },
+    { tipo: 'carta', fronte: 'agua con gas', retro: 'acqua frizzante' },
+    { tipo: 'carta', fronte: '¿Cuánto es?', retro: "Quant'è?" },
+    { tipo: 'carta', fronte: '¡Buen provecho!', retro: 'Buon appetito!' },
+    { tipo: 'scrivi', domanda: 'Escribe qué desayunas, qué almuerzas normalmente y cuál es tu plato italiano preferido.', modello: "A colazione prendo un caffè e un cornetto. A pranzo mangio la pasta o un'insalata. Il mio piatto preferito è la pizza margherita. Non mi piace il pesce." },
+    { tipo: 'dialogo', domanda: 'En el bar.', battute: [{ chi: 'Barista', it: 'Buongiorno! Cosa prende?' }, { tu: 'Pide un capuchino y un cornetto', modello: 'Buongiorno. Vorrei un cappuccino e un cornetto, per favore.' }, { chi: 'Barista', it: 'Altro?' }, { tu: 'Un vaso de agua', modello: "Sì, un bicchiere d'acqua, grazie." }, { chi: 'Barista', it: 'Ecco a Lei.' }, { tu: 'Pregunta cuánto es', modello: "Quant'è?" }, { chi: 'Barista', it: 'Sono quattro euro.' }, { tu: 'Paga y despídete', modello: 'Ecco. Grazie, arrivederci!' }] }
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

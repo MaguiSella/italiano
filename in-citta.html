@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>In città · Italiano</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main></main>
+<script>
+window.CAPITOLO = {
+  id: 'citta',
+  titolo: 'In città',
+  sub: 'Los lugares, pedir y dar indicaciones, y moverse en transporte.',
+
+  impara: [
+    {
+      titolo: 'I luoghi',
+      voci: [
+        { emoji: '🚉', it: 'la stazione', es: 'la estación' },
+        { emoji: '🚏', it: "la fermata dell'autobus", es: 'la parada del colectivo, del autobús' },
+        { emoji: '⛲', it: 'la piazza', es: 'la plaza' },
+        { emoji: '🛣️', it: 'la strada · la via', es: 'la calle' },
+        { emoji: '🏛️', it: 'il museo', es: 'el museo' },
+        { emoji: '⛪', it: 'la chiesa', es: 'la iglesia' },
+        { emoji: '🏦', it: 'la banca', es: 'el banco' },
+        { emoji: '🏥', it: "l'ospedale", es: 'el hospital' },
+        { emoji: '🌳', it: 'il parco', es: 'el parque' },
+        { emoji: '🌉', it: 'il ponte', es: 'el puente' },
+        { emoji: '🚦', it: 'il semaforo', es: 'el semáforo' },
+        { emoji: '✖️', it: "l'incrocio", es: 'el cruce' }
+      ]
+    },
+    {
+      titolo: 'Chiedere',
+      voci: [
+        { emoji: '🙋', it: "Scusi, dov'è la stazione?", es: 'Disculpe, ¿dónde está la estación?' },
+        { emoji: '🧭', it: 'Come arrivo in centro?', es: '¿Cómo llego al centro?' },
+        { emoji: '💊', it: "C'è una farmacia qui vicino?", es: '¿Hay una farmacia por acá cerca?' },
+        { emoji: '📏', it: 'È lontano?', es: '¿Queda lejos?' },
+        { emoji: '😵', it: 'Mi sono perso · Mi sono persa', es: 'Me perdí' }
+      ]
+    },
+    {
+      titolo: 'Le indicazioni',
+      nota: 'Son las formas de usted (Lei). Con tú se dice vai dritto, gira a destra.',
+      voci: [
+        { emoji: '⬆️', it: 'Vada dritto', es: 'Siga derecho' },
+        { emoji: '➡️', it: 'Giri a destra', es: 'Doble a la derecha' },
+        { emoji: '⬅️', it: 'Giri a sinistra', es: 'Doble a la izquierda' },
+        { emoji: '🚶', it: 'Attraversi la piazza', es: 'Cruce la plaza' },
+        { emoji: '1️⃣', it: 'Prenda la prima a destra', es: 'Tome la primera a la derecha' },
+        { emoji: '🚦', it: 'fino al semaforo', es: 'hasta el semáforo' }
+      ]
+    },
+    {
+      titolo: 'Dove?',
+      voci: [
+        { emoji: '📍', it: 'vicino a', es: 'cerca de' },
+        { emoji: '🔭', it: 'lontano da', es: 'lejos de' },
+        { emoji: '↕️', it: 'di fronte a', es: 'enfrente de' },
+        { emoji: '↔️', it: 'accanto a', es: 'al lado de' },
+        { emoji: '▶️', it: 'davanti a', es: 'delante de' },
+        { emoji: '◀️', it: 'dietro', es: 'detrás de' },
+        { emoji: '📐', it: "all'angolo", es: 'en la esquina' },
+        { emoji: '🏁', it: 'in fondo alla strada', es: 'al final de la calle' }
+      ]
+    },
+    {
+      titolo: 'A, in o da?',
+      nota: 'a + ciudad, in + país. Con lugares hay que aprender cada uno. Con personas va da.',
+      voci: [
+        { emoji: '🏙️', it: 'Vado a Roma', es: 'Voy a Roma' },
+        { emoji: '🇮🇹', it: 'Vado in Italia', es: 'Voy a Italia' },
+        { emoji: '🏠', it: 'Vado a casa · a scuola', es: 'Voy a casa · a la escuela' },
+        { emoji: '🎬', it: 'Vado al cinema · al ristorante', es: 'Voy al cine · al restaurante' },
+        { emoji: '🏦', it: 'Vado in banca · in ufficio · in centro', es: 'Voy al banco · a la oficina · al centro' },
+        { emoji: '🩺', it: 'Vado dal medico', es: 'Voy al médico' },
+        { emoji: '👩', it: 'Vado da Maria', es: 'Voy a lo de María, a casa de María' }
+      ]
+    },
+    {
+      titolo: 'I mezzi di trasporto',
+      nota: 'Con los medios de transporte va in. Solo a piedi lleva a.',
+      voci: [
+        { emoji: '🚌', it: 'in autobus', es: 'en colectivo, en autobús' },
+        { emoji: '🚆', it: 'in treno', es: 'en tren' },
+        { emoji: '🚗', it: 'in macchina', es: 'en auto, en coche' },
+        { emoji: '🚇', it: 'in metro', es: 'en subte, en metro' },
+        { emoji: '🚲', it: 'in bicicletta', es: 'en bicicleta' },
+        { emoji: '✈️', it: 'in aereo', es: 'en avión' },
+        { emoji: '🚶', it: 'a piedi', es: 'a pie' }
+      ],
+      avviso: 'la macchina es el auto.'
+    },
+    {
+      titolo: 'In stazione',
+      voci: [
+        { emoji: '🎫', it: 'Un biglietto per Firenze, per favore', es: 'Un pasaje a Florencia, por favor' },
+        { emoji: '🔁', it: 'andata e ritorno', es: 'ida y vuelta' },
+        { emoji: '➡️', it: 'solo andata', es: 'solo ida' },
+        { emoji: '🕒', it: 'A che ora parte il treno?', es: '¿A qué hora sale el tren?' },
+        { emoji: '🚉', it: 'Da che binario parte?', es: '¿De qué andén sale?' }
+      ]
+    }
+  ],
+
+  esercizi: [
+    { tipo: 'abbina', coppie: [['la estación', 'la stazione'], ['la iglesia', 'la chiesa'], ['la calle', 'la strada'], ['el puente', 'il ponte'], ['la parada', 'la fermata']] },
+    { tipo: 'abbina', coppie: [['a la derecha', 'a destra'], ['a la izquierda', 'a sinistra'], ['derecho', 'dritto'], ['cerca', 'vicino'], ['lejos', 'lontano']] },
+    { tipo: 'scelta', domanda: 'Vado ___ Roma.', opzioni: ['a', 'in', 'da'], giusta: 0 },
+    { tipo: 'scelta', domanda: 'Vado ___ Italia.', opzioni: ['in', 'a', 'al'], giusta: 0 },
+    { tipo: 'scelta', domanda: 'Stasera vado ___ cinema.', opzioni: ['al', 'in', 'da'], giusta: 0 },
+    { tipo: 'scelta', domanda: 'Domani vado ___ medico.', opzioni: ['dal', 'al', 'in'], giusta: 0, nota: 'Con personas va da: dal medico, da Maria.' },
+    { tipo: 'completa', domanda: 'Voy al trabajo en colectivo.', frase: 'Vado al lavoro ___ autobus.', risposte: ['in'] },
+    { tipo: 'completa', domanda: 'Voy a la escuela a pie.', frase: 'Vado a scuola a ___.', risposte: ['piedi'] },
+    { tipo: 'ordina', domanda: 'Disculpe, ¿dónde está la estación?', parole: ['Scusi,', "dov'è", 'la', 'stazione?'] },
+    { tipo: 'scelta', domanda: '«Vada dritto e poi giri a sinistra»', opzioni: ['Siga derecho y después doble a la izquierda', 'Doble a la derecha y después siga derecho', 'Vuelva atrás y doble a la izquierda'], giusta: 0 },
+    { tipo: 'scelta', domanda: 'La farmacia è ___ alla banca.', opzioni: ['di fronte', 'lontano', 'in fondo'], giusta: 0 },
+    { tipo: 'completa', domanda: '¿La estación queda lejos de acá?', frase: 'La stazione è lontano ___ qui?', risposte: ['da'] },
+    { tipo: 'scelta', consegna: 'Elegir la respuesta que tiene sentido', domanda: "— C'è una farmacia qui vicino?", opzioni: ['Sì, è in fondo alla strada.', 'Sì, un biglietto.', 'No, in treno.'], giusta: 0 },
+    { tipo: 'ordina', domanda: 'Un pasaje a Florencia, ida y vuelta.', parole: ['Un', 'biglietto', 'per', 'Firenze,', 'andata', 'e', 'ritorno.'] },
+    { tipo: 'scelta', domanda: '«La macchina» es…', opzioni: ['el auto', 'la máquina de coser', 'la moto'], giusta: 0 },
+    { tipo: 'scelta', domanda: 'A che ora ___ il treno per Milano?', opzioni: ['parte', 'parti', 'partono'], giusta: 0 },
+    { tipo: 'scelta', domanda: 'Sabato vado ___ Maria.', opzioni: ['da', 'a', 'in'], giusta: 0 },
+    { tipo: 'traduci', domanda: 'Disculpe, ¿dónde está la estación?', risposte: ["Scusi, dov'è la stazione?", 'Scusi, dove è la stazione?', "Mi scusi, dov'è la stazione?"] },
+    { tipo: 'traduci', domanda: 'Voy al trabajo en tren.', risposte: ['Vado al lavoro in treno.', 'Vado a lavorare in treno.', 'Vado al lavoro con il treno.', 'Vado al lavoro col treno.'] },
+    { tipo: 'traduci', domanda: 'El museo está cerca de la plaza.', risposte: ['Il museo è vicino alla piazza.'] },
+    { tipo: 'carta', fronte: 'a la derecha', retro: 'a destra' },
+    { tipo: 'carta', fronte: 'Siga derecho', retro: 'Vada dritto' },
+    { tipo: 'carta', fronte: 'enfrente de', retro: 'di fronte a' },
+    { tipo: 'carta', fronte: 'en la esquina', retro: "all'angolo" },
+    { tipo: 'carta', fronte: 'a pie', retro: 'a piedi' },
+    { tipo: 'carta', fronte: 'ida y vuelta', retro: 'andata e ritorno' },
+    { tipo: 'carta', fronte: '¿Queda lejos?', retro: 'È lontano?' },
+    { tipo: 'scrivi', domanda: 'Describe tu barrio: qué hay cerca de tu casa y cómo llegas al centro.', modello: "Vicino a casa mia ci sono un supermercato, una farmacia e un parco. La stazione è lontana. Per andare in centro prendo l'autobus numero cinque." },
+    { tipo: 'dialogo', domanda: 'Un turista te pide indicaciones por la calle.', battute: [{ chi: 'Turista', it: "Scusi, dov'è la stazione?" }, { tu: 'Todo recto y después a la derecha', modello: 'Sempre dritto e poi a destra.' }, { chi: 'Turista', it: 'È lontana?' }, { tu: 'No: cinco minutos a pie', modello: 'No, è vicina: cinque minuti a piedi.' }, { chi: 'Turista', it: "C'è una farmacia qui vicino?" }, { tu: 'Sí, en la plaza', modello: "Sì, c'è una farmacia in piazza." }, { chi: 'Turista', it: 'Grazie mille!' }, { tu: 'Responde', modello: 'Prego, arrivederci!' }] }
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

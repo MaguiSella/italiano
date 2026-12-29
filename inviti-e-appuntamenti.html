@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inviti e appuntamenti · Italiano</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main></main>
+<script>
+window.CAPITOLO = {
+  id: 'inviti',
+  titolo: 'Inviti e appuntamenti',
+  sub: 'Poder, tener que y querer: invitar, aceptar, decir que no y quedar a una hora.',
+
+  impara: [
+    {
+      titolo: 'Potere, dovere, volere',
+      nota: 'poder, tener que y querer. Los tres van seguidos de un infinitivo: posso venire, devo lavorare, voglio uscire.',
+      voci: [
+        { it: 'io posso · devo · voglio', es: 'puedo · tengo que · quiero' },
+        { it: 'tu puoi · devi · vuoi', es: 'puedes · tienes que · quieres' },
+        { it: 'lui / lei può · deve · vuole', es: 'puede · tiene que · quiere' },
+        { it: 'noi possiamo · dobbiamo · vogliamo', es: 'podemos · tenemos que · queremos' },
+        { it: 'voi potete · dovete · volete', es: 'pueden · tienen que · quieren (ustedes)' },
+        { it: 'loro possono · devono · vogliono', es: 'pueden · tienen que · quieren (ellos)' }
+      ],
+      avviso: 'può lleva acento. Y para pedir algo con cortesía se dice vorrei (quisiera), no voglio.'
+    },
+    {
+      titolo: 'Invitare',
+      voci: [
+        { emoji: '🎬', it: 'Vuoi venire al cinema con me?', es: '¿Quieres venir al cine conmigo?' },
+        { emoji: '🍝', it: 'Volete venire a cena da noi?', es: '¿Quieren venir a cenar a casa?' },
+        { emoji: '☕', it: 'Ti va di prendere un caffè?', es: '¿Tienes ganas de tomar un café?' },
+        { emoji: '🍕', it: 'Ti va una pizza?', es: '¿Tienes ganas de una pizza?' },
+        { emoji: '🏖️', it: 'Perché non andiamo al mare?', es: '¿Por qué no vamos a la playa?' },
+        { emoji: '🤝', it: 'Facciamo qualcosa insieme?', es: '¿Hacemos algo juntos?' },
+        { emoji: '📅', it: 'Hai tempo domani?', es: '¿Tienes tiempo mañana?' }
+      ],
+      avviso: 'Ti va di…? lleva di + infinitivo. Vuoi…? va directo con el infinitivo.'
+    },
+    {
+      titolo: 'Accettare e rifiutare',
+      voci: [
+        { emoji: '😀', it: 'Sì, volentieri!', es: '¡Sí, con gusto!' },
+        { emoji: '💡', it: 'Certo! Che bella idea!', es: '¡Claro! ¡Qué buena idea!' },
+        { emoji: '🙂', it: 'Perché no?', es: '¿Por qué no?' },
+        { emoji: '👌', it: 'Va bene', es: 'Está bien' },
+        { emoji: '😕', it: 'Purtroppo non posso', es: 'Lamentablemente no puedo' },
+        { emoji: '💼', it: 'Devo lavorare · Devo studiare', es: 'Tengo que trabajar · Tengo que estudiar' },
+        { emoji: '📌', it: 'Ho già un impegno', es: 'Ya tengo un compromiso' },
+        { emoji: '😴', it: 'Sono stanco · Sono stanca', es: 'Estoy cansado · Estoy cansada' },
+        { emoji: '🔜', it: 'Magari domani', es: 'Quizás mañana' }
+      ],
+      avviso: 'un «no» solo suena brusco. En italiano se suele dar un motivo (devo lavorare) y proponer otro momento.'
+    },
+    {
+      titolo: 'Quando e dove',
+      voci: [
+        { emoji: '📅', it: 'Quando ci vediamo?', es: '¿Cuándo nos vemos?' },
+        { emoji: '🕗', it: 'A che ora?', es: '¿A qué hora?' },
+        { emoji: '🕗', it: 'Alle otto · Alle otto e mezza', es: 'A las ocho · A las ocho y media' },
+        { emoji: '🕖', it: 'Verso le sette', es: 'A eso de las siete' },
+        { emoji: '📍', it: 'Dove ci vediamo?', es: '¿Dónde nos vemos?' },
+        { emoji: '⛲', it: 'Ci vediamo in piazza', es: 'Nos vemos en la plaza' },
+        { emoji: '🚉', it: 'Davanti alla stazione', es: 'Delante de la estación' },
+        { emoji: '👌', it: "D'accordo, a domani!", es: 'De acuerdo, ¡hasta mañana!' },
+        { emoji: '👋', it: 'A sabato!', es: '¡Hasta el sábado!' }
+      ],
+      avviso: 'a + día o momento sirve para despedirse: a domani, a sabato, a stasera.'
+    },
+    {
+      titolo: 'Oggi, domani, sabato',
+      voci: [
+        { emoji: '📆', it: 'oggi · domani · dopodomani', es: 'hoy · mañana · pasado mañana' },
+        { emoji: '🌅', it: 'stamattina', es: 'esta mañana' },
+        { emoji: '🌇', it: 'oggi pomeriggio', es: 'hoy por la tarde' },
+        { emoji: '🌙', it: 'stasera', es: 'esta noche' },
+        { emoji: '🌙', it: 'domani sera', es: 'mañana por la noche' },
+        { emoji: '🗓️', it: 'lunedì · martedì · mercoledì', es: 'lunes · martes · miércoles' },
+        { emoji: '🗓️', it: 'giovedì · venerdì', es: 'jueves · viernes' },
+        { emoji: '🎉', it: 'sabato · domenica', es: 'sábado · domingo' },
+        { emoji: '🎉', it: 'questo fine settimana', es: 'este fin de semana' },
+        { emoji: '⏭️', it: 'la settimana prossima', es: 'la semana que viene' }
+      ],
+      avviso: 'un día concreto va sin artículo: ci vediamo sabato. Con artículo quiere decir todos los sábados: il sabato lavoro.'
+    },
+    {
+      titolo: 'Al telefono',
+      voci: [
+        { emoji: '📞', it: 'Pronto?', es: '¿Hola? ¿Diga?' },
+        { emoji: '🙋', it: 'Pronto, sono Marco', es: 'Hola, habla Marco' },
+        { emoji: '❓', it: "C'è Anna?", es: '¿Está Anna?' },
+        { emoji: '❓', it: 'Chi parla?', es: '¿Quién habla?' },
+        { emoji: '⏳', it: 'Un momento, per favore', es: 'Un momento, por favor' },
+        { emoji: '🙅', it: "Mi dispiace, non c'è", es: 'Lo siento, no está' },
+        { emoji: '🔁', it: 'Ti richiamo dopo', es: 'Te llamo más tarde' }
+      ],
+      avviso: 'pronto solo sirve para contestar el teléfono. El «pronto» del español es presto.'
+    }
+  ],
+
+  esercizi: [
+    { tipo: 'abbina', consegna: 'Unir cada persona con su forma de potere', coppie: [['io', 'posso'], ['tu', 'puoi'], ['lei', 'può'], ['noi', 'possiamo'], ['loro', 'possono']] },
+    { tipo: 'abbina', consegna: 'Unir cada persona con su forma de dovere', coppie: [['io', 'devo'], ['tu', 'devi'], ['lui', 'deve'], ['voi', 'dovete'], ['loro', 'devono']] },
+    { tipo: 'scelta', domanda: 'Tu ___ venire alla festa sabato?', opzioni: ['vuole', 'vuoi', 'voglio'], giusta: 1 },
+    { tipo: 'completa', domanda: 'volere → noi', frase: 'Noi ___ andare al mare domenica.', risposte: ['vogliamo'] },
+    { tipo: 'scelta', domanda: 'Marta non ___ uscire stasera: ha la febbre.', opzioni: ['può', 'posso', 'puoi'], giusta: 0 },
+    { tipo: 'completa', domanda: 'dovere → loro', frase: 'I miei amici ___ studiare per un esame.', risposte: ['devono'] },
+    { tipo: 'scelta', domanda: 'Ti va ___ prendere un caffè?', opzioni: ['a', 'per', 'di'], giusta: 2, nota: 'Ti va di + infinitivo.' },
+    { tipo: 'scelta', consegna: 'Elegir la respuesta que tiene sentido', domanda: '— Vuoi venire a cena da noi sabato?', opzioni: ['Volentieri, grazie!', 'Pronto, chi parla?', 'Un momento, per favore.'], giusta: 0 },
+    { tipo: 'scelta', sez: 2, domanda: 'Para decir que no con amabilidad…', opzioni: ['Certo, che bella idea!', 'Mi dispiace, non posso: devo lavorare.', 'Perché no?'], giusta: 1 },
+    { tipo: 'completa', domanda: 'No puedo, tengo que estudiar.', frase: 'Non posso, ___ studiare.', risposte: ['devo'] },
+    { tipo: 'ordina', domanda: '¿Quieres venir al cine con nosotros?', parole: ['Vuoi', 'venire', 'al', 'cinema', 'con', 'noi?'] },
+    { tipo: 'scelta', consegna: 'Elegir la respuesta que tiene sentido', domanda: '— A che ora ci vediamo?', opzioni: ['Davanti alla stazione.', 'Alle sette e mezza.', 'Con Anna.'], giusta: 1 },
+    { tipo: 'scelta', consegna: 'Elegir la respuesta que tiene sentido', domanda: '— Dove ci vediamo?', opzioni: ['In piazza, davanti al bar.', 'Verso le nove.', 'Domani sera.'], giusta: 0 },
+    { tipo: 'scelta', domanda: 'Para contestar el teléfono se dice…', opzioni: ['Presto?', 'Prego?', 'Pronto?'], giusta: 2 },
+    { tipo: 'scelta', consegna: 'Elegir la respuesta que tiene sentido', domanda: "— Pronto, c'è Anna?", opzioni: ['Volentieri!', 'Un momento, per favore.', 'A domani!'], giusta: 1 },
+    { tipo: 'ordina', domanda: 'Lo siento, no puedo: tengo que trabajar.', parole: ['Mi', 'dispiace,', 'non', 'posso:', 'devo', 'lavorare.'] },
+    { tipo: 'completa', domanda: 'Te llamo más tarde.', frase: 'Ti ___ dopo.', risposte: ['richiamo', 'chiamo', 'telefono'] },
+    { tipo: 'scelta', domanda: '«Stasera» quiere decir…', opzioni: ['esta mañana', 'mañana', 'esta noche'], giusta: 2 },
+    { tipo: 'traduci', domanda: '¿Quieres venir a mi casa?', risposte: ['Vuoi venire a casa mia?', 'Vuoi venire da me?', 'Ti va di venire a casa mia?', 'Ti va di venire da me?'] },
+    { tipo: 'traduci', domanda: 'No puedo, tengo que trabajar.', risposte: ['Non posso, devo lavorare.', 'Io non posso, devo lavorare.', 'Non posso perché devo lavorare.'] },
+    { tipo: 'traduci', domanda: 'Nos vemos mañana a las ocho.', risposte: ['Ci vediamo domani alle otto.', 'Ci vediamo domani alle 8.', 'Domani ci vediamo alle otto.', 'Domani ci vediamo alle 8.', 'Ci vediamo alle otto domani.'] },
+    { tipo: 'carta', fronte: '¿Está Anna?', retro: "C'è Anna?" },
+    { tipo: 'carta', fronte: '¿Quién habla?', retro: 'Chi parla?' },
+    { tipo: 'carta', fronte: 'Ya tengo un compromiso', retro: 'Ho già un impegno' },
+    { tipo: 'carta', fronte: '¡Hasta el sábado!', retro: 'A sabato!' },
+    { tipo: 'carta', fronte: 'este fin de semana', retro: 'questo fine settimana' },
+    { tipo: 'carta', fronte: 'A eso de las siete', retro: 'Verso le sette' },
+    { tipo: 'carta', fronte: 'Tengo que estudiar', retro: 'Devo studiare' },
+    { tipo: 'scrivi', domanda: 'Escribe un mensaje a un amigo para invitarlo a hacer algo este fin de semana: qué, cuándo y dónde se encuentran.', modello: 'Ciao Luca! Vuoi venire al cinema sabato sera? Il film comincia alle nove. Ci vediamo alle otto e mezza davanti al cinema. Dopo possiamo mangiare una pizza. A sabato!' },
+    { tipo: 'dialogo', domanda: 'Una amiga te invita, pero ese día no puedes.', battute: [{ chi: 'Anna', it: 'Ciao! Ti va di andare al mare domenica?' }, { tu: 'No puedes: da un motivo', modello: 'Mi dispiace, domenica non posso: devo studiare.' }, { chi: 'Anna', it: 'Peccato! E sabato?' }, { tu: 'El sábado sí: pregunta la hora', modello: 'Sabato va bene. A che ora?' }, { chi: 'Anna', it: 'Alle dieci?' }, { tu: 'Acepta y pregunta dónde', modello: "D'accordo. Dove ci vediamo?" }, { chi: 'Anna', it: 'Davanti alla stazione.' }, { tu: 'Despídete hasta el sábado', modello: 'Perfetto. A sabato!' }] }
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>L'alfabeto, i suoni e i numeri · Italiano</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main></main>
+<script>
+window.CAPITOLO = {
+  id: 'alfabeto',
+  titolo: "L'alfabeto, i suoni e i numeri",
+  sub: 'Las letras, cómo se pronuncia lo que se escribe y los números hasta 100.',
+
+  impara: [
+    {
+      titolo: "L'alfabeto",
+      nota: 'El alfabeto italiano tiene 21 letras. Al lado de cada una va su nombre; a la derecha, cómo suena ese nombre leído en español.',
+      voci: [
+        { it: 'A a · B bi · C ci · D di', es: 'a · bi · chi · di' },
+        { it: 'E e · F effe · G gi · H acca', es: 'e · efe · yi · aca' },
+        { it: 'I i · L elle · M emme · N enne', es: 'i · ele · eme · ene' },
+        { it: 'O o · P pi · Q cu · R erre', es: 'o · pi · cu · erre' },
+        { it: 'S esse · T ti · U u', es: 'ese · ti · u' },
+        { it: 'V vu · Z zeta', es: 'vu · dseta' },
+        { it: 'J i lunga · K cappa · W doppia vu · X ics · Y ipsilon', es: 'solo aparecen en palabras extranjeras: jeans, yogurt, taxi' }
+      ],
+      avviso: 'no existe la ñ: ese sonido se escribe gn.'
+    },
+    {
+      titolo: 'I suoni: C e G',
+      nota: 'La c y la g cambian de sonido según la vocal que sigue. La h sirve para mantener el sonido fuerte delante de e, i.',
+      voci: [
+        { emoji: '🏠', it: 'ca · co · cu → casa, cosa', es: 'como en español: «ca, co, cu»' },
+        { emoji: '👋', it: 'ce · ci → cena, ciao', es: 'como «che, chi» en español' },
+        { emoji: '⛪', it: 'che · chi → perché, chiesa', es: 'como «que, qui» en español' },
+        { emoji: '🍫', it: 'cia · cio · ciu → ciao, cioccolato', es: 'como «cha, cho, chu»: la i casi no se oye' },
+        { emoji: '🐱', it: 'ga · go · gu → gatto, gusto', es: 'como en español: «ga, go, gu»' },
+        { emoji: '🍦', it: 'ge · gi → gelato, giro', es: 'como la «j» inglesa de «jeans» (una «y» fuerte)' },
+        { emoji: '🍝', it: 'ghe · ghi → spaghetti, ghiaccio', es: 'como «gue, gui» en español' },
+        { emoji: '☀️', it: 'gia · gio · giu → giorno, giusto', es: 'como «ya, yo, yu» con «y» fuerte: la i casi no se oye' }
+      ],
+      avviso: 'chi (quién) se pronuncia «qui», y ci se pronuncia «chi». Es al revés que en español.'
+    },
+    {
+      titolo: 'Altri suoni',
+      voci: [
+        { emoji: '🛁', it: 'gn → gnocchi, bagno', es: 'como la «ñ»: «ñoqui, baño»' },
+        { emoji: '👨‍👩‍👧', it: 'gli → famiglia, figlio', es: 'una «l» y una «i» fundidas, como la «ll» tradicional del español' },
+        { emoji: '🐟', it: 'sce · sci → pesce, uscita', es: 'como «sh» en inglés: «peshe»' },
+        { emoji: '🏫', it: 'sca · sco · scu · sche · schi → scuola, schema', es: 'como «sk»: «skuola, skema»' },
+        { emoji: '🍕', it: 'z → pizza, grazie, zero', es: 'como «ts» o «ds», nunca como una s' },
+        { emoji: '🤫', it: 'h → ho, hai, hotel', es: 'no se pronuncia nunca' },
+        { emoji: '4️⃣', it: 'qu → quando, quattro, qui', es: 'la u siempre suena: «cuando, cuatro, cuí»' },
+        { emoji: '🍷', it: 'v → vino, venti', es: 'con los dientes sobre el labio, distinta de la b' },
+        { emoji: '👴', it: 'doppie → nonno, palla, cassa', es: 'la consonante doble se pronuncia más larga' }
+      ],
+      avviso: 'las dobles cambian el significado: nono es «noveno» y nonno es «abuelo»; casa es «casa» y cassa es «caja».'
+    },
+    {
+      titolo: 'Come si scrive?',
+      voci: [
+        { emoji: '✍️', it: 'Come si scrive?', es: '¿Cómo se escribe?' },
+        { emoji: '🗣️', it: 'Come si pronuncia?', es: '¿Cómo se pronuncia?' },
+        { emoji: '🔤', it: 'Roma: erre, o, emme, a', es: 'Roma: erre, o, eme, a' },
+        { emoji: '🐱', it: 'gatto: gi, a, doppia ti, o', es: 'gatto: ge, a, doble te, o' },
+        { emoji: '✌️', it: 'Si scrive con due t', es: 'Se escribe con dos t' },
+        { emoji: '🤫', it: "con l'acca · senza acca", es: 'con hache · sin hache' },
+        { emoji: '🔠', it: 'maiuscola · minuscola', es: 'mayúscula · minúscula' },
+        { emoji: '✏️', it: "l'accento · l'apostrofo", es: 'el acento · el apóstrofo' }
+      ]
+    },
+    {
+      titolo: 'I numeri da 0 a 20',
+      voci: [
+        { it: 'zero · uno · due', es: '0 · 1 · 2' },
+        { it: 'tre · quattro · cinque', es: '3 · 4 · 5' },
+        { it: 'sei · sette · otto', es: '6 · 7 · 8' },
+        { it: 'nove · dieci · undici', es: '9 · 10 · 11' },
+        { it: 'dodici · tredici · quattordici', es: '12 · 13 · 14' },
+        { it: 'quindici · sedici · diciassette', es: '15 · 16 · 17' },
+        { it: 'diciotto · diciannove · venti', es: '18 · 19 · 20' }
+      ],
+      avviso: 'hasta el 16 la decena va al final (se-dici); desde el 17 va al principio (dici-assette, dici-otto, dici-annove).'
+    },
+    {
+      titolo: 'Da 20 a 100',
+      nota: 'Decena + unidad, todo junto y sin «y»: venti + due = ventidue. Delante de uno y otto la decena pierde la vocal final: ventuno, ventotto.',
+      voci: [
+        { it: 'venti · trenta · quaranta', es: '20 · 30 · 40' },
+        { it: 'cinquanta · sessanta · settanta', es: '50 · 60 · 70' },
+        { it: 'ottanta · novanta · cento', es: '80 · 90 · 100' },
+        { it: 'ventuno · ventidue · ventitré', es: '21 · 22 · 23' },
+        { it: 'ventotto · ventinove', es: '28 · 29' },
+        { it: 'trentuno · trentotto', es: '31 · 38' },
+        { it: 'quarantacinque · sessantasei', es: '45 · 66' },
+        { it: 'settantasette · novantanove', es: '77 · 99' }
+      ],
+      avviso: 'tre lleva acento cuando cierra un número compuesto: ventitré, trentatré, quarantatré.'
+    }
+  ],
+
+  esercizi: [
+    { tipo: 'abbina', consegna: 'Unir cada letra con su nombre', coppie: [['C', 'ci'], ['G', 'gi'], ['H', 'acca'], ['Q', 'cu'], ['Z', 'zeta']] },
+    { tipo: 'scelta', domanda: '«ce» y «ci» en italiano suenan como en español…', opzioni: ['che, chi', 'que, qui', 'se, si'], giusta: 0, nota: 'cena se dice «chena», ciao se dice «chao».' },
+    { tipo: 'scelta', domanda: '«gn» en «gnocchi» y «bagno» suena como…', opzioni: ['la ñ', 'una g y una n separadas', 'la n sola'], giusta: 0 },
+    { tipo: 'scelta', domanda: 'La palabra «gelato» empieza con el sonido de…', opzioni: ['la «j» inglesa de «jeans»', 'la «j» española de «jefe»', 'la «g» de «gato»'], giusta: 0 },
+    { tipo: 'scelta', domanda: '¿En cuál de estas palabras «sc» suena como «sh» en inglés?', opzioni: ['pesce', 'scuola', 'schema'], giusta: 0, nota: 'Solo delante de e, i. Delante de a, o, u o de h suena «sk».' },
+    { tipo: 'scelta', domanda: '¿Cuál está bien escrita?', opzioni: ['spaghetti', 'spagetti', 'spaguetti'], giusta: 0, nota: 'Para el sonido «gue» hace falta la h: ghe.' },
+    { tipo: 'scelta', domanda: 'La h de «ho» y «hanno»…', opzioni: ['no se pronuncia', 'suena como la j española', 'suena como la h inglesa'], giusta: 0 },
+    { tipo: 'completa', domanda: '¿Quién es Marco? (la palabra se pronuncia «qui»)', frase: '___ è Marco?', risposte: ['Chi'] },
+    { tipo: 'scelta', domanda: '¿Cuál significa «abuelo»?', opzioni: ['nonno', 'nono', 'nonna'], giusta: 0, nota: 'Con una sola n, nono es «noveno».' },
+    { tipo: 'abbina', coppie: [['3', 'tre'], ['7', 'sette'], ['12', 'dodici'], ['15', 'quindici'], ['18', 'diciotto']] },
+    { tipo: 'scelta', domanda: '16 se escribe…', opzioni: ['sedici', 'sessanta', 'diciassei'], giusta: 0 },
+    { tipo: 'completa', domanda: 'Escribir el número en letras.', frase: '21 = ___', risposte: ['ventuno'] },
+    { tipo: 'completa', domanda: 'Escribir el número en letras.', frase: '33 = ___', risposte: ['trentatré'] },
+    { tipo: 'scelta', domanda: '¿Cuál está bien escrito?', opzioni: ['ventotto', 'ventiotto', 'venteotto'], giusta: 0, nota: 'Delante de otto y de uno la decena pierde la vocal.' },
+    { tipo: 'abbina', coppie: [['40', 'quaranta'], ['50', 'cinquanta'], ['60', 'sessanta'], ['70', 'settanta'], ['90', 'novanta']] },
+    { tipo: 'ordina', domanda: 'Se escribe con dos t.', parole: ['Si', 'scrive', 'con', 'due', 't.'] },
+    { tipo: 'ordina', sez: 4, domanda: 'Anna tiene diecinueve años.', parole: ['Anna', 'ha', 'diciannove', 'anni.'] },
+    { tipo: 'scelta', domanda: '«cinquantasette» es…', opzioni: ['57', '67', '75'], giusta: 0 },
+    { tipo: 'traduci', domanda: '¿Cómo se escribe?', risposte: ['Come si scrive?'] },
+    { tipo: 'traduci', domanda: 'Tengo veintitrés años.', risposte: ['Ho ventitré anni.', 'Ho 23 anni.', 'Io ho ventitré anni.', 'Io ho 23 anni.'] },
+    { tipo: 'traduci', domanda: 'Sara tiene dieciocho años.', risposte: ['Sara ha diciotto anni.', 'Sara ha 18 anni.'] },
+    { tipo: 'carta', fronte: 'la hache', retro: "l'acca" },
+    { tipo: 'carta', fronte: '¿Cómo se pronuncia?', retro: 'Come si pronuncia?' },
+    { tipo: 'carta', fronte: '11', retro: 'undici' },
+    { tipo: 'carta', fronte: '17', retro: 'diciassette' },
+    { tipo: 'carta', fronte: '19', retro: 'diciannove' },
+    { tipo: 'carta', fronte: '28', retro: 'ventotto' },
+    { tipo: 'carta', fronte: '100', retro: 'cento' },
+    { tipo: 'scrivi', domanda: 'Escribe en letras tu edad, tu número de teléfono cifra por cifra y cómo se deletrea tu nombre.', guida: ['Ho … anni', 'Il mio numero è …', 'Il mio nome si scrive …'], modello: 'Ho trentadue anni. Il mio numero è tre, quattro, otto, uno, due, zero, cinque. Il mio nome si scrive: emme, a, erre, ti, a.' },
+    { tipo: 'dialogo', domanda: 'En la secretaría de la escuela te piden tus datos.', battute: [{ chi: 'Segretaria', it: 'Buongiorno! Come ti chiami?' }, { tu: 'Di tu nombre y apellido', modello: 'Mi chiamo Marta Ruiz.' }, { chi: 'Segretaria', it: 'Come si scrive il cognome?' }, { tu: 'Deletrea tu apellido', modello: 'Erre, u, i, zeta.' }, { chi: 'Segretaria', it: 'Quanti anni hai?' }, { tu: 'Di tu edad', modello: 'Ho ventotto anni.' }, { chi: 'Segretaria', it: 'Grazie!' }] }
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

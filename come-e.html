@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Com'è? · Italiano</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main></main>
+<script>
+window.CAPITOLO = {
+  id: 'descrivere',
+  titolo: "Com'è?",
+  sub: 'Describir a una persona: el físico, el carácter y la edad.',
+
+  impara: [
+    {
+      titolo: "L'aspetto fisico",
+      voci: [
+        { emoji: '📏', it: 'alto · alta', es: 'alto · alta' },
+        { emoji: '📏', it: 'basso · bassa', es: 'bajo · baja' },
+        { emoji: '🧍', it: 'magro · magra', es: 'delgado · delgada' },
+        { emoji: '💪', it: 'robusto · robusta', es: 'robusto · robusta' },
+        { emoji: '🧒', it: 'giovane', es: 'joven' },
+        { emoji: '🧓', it: 'anziano · anziana', es: 'mayor, anciano · anciana' },
+        { emoji: '😍', it: 'bello · bella', es: 'lindo, guapo · linda, guapa' },
+        { emoji: '🙈', it: 'brutto · brutta', es: 'feo · fea' }
+      ],
+      avviso: 'para hablar de la edad de una persona se dice anziano. Vecchio (viejo) suena descortés.'
+    },
+    {
+      titolo: 'I capelli e gli occhi',
+      nota: 'Se describen con avere y con artículo: ha i capelli…, ha gli occhi…',
+      voci: [
+        { emoji: '💇', it: 'i capelli lunghi · corti', es: 'el pelo largo · corto' },
+        { emoji: '💇', it: 'i capelli ricci · lisci', es: 'el pelo rizado · lacio' },
+        { emoji: '💇', it: 'i capelli biondi · castani', es: 'el pelo rubio · castaño' },
+        { emoji: '💇', it: 'i capelli neri · bianchi', es: 'el pelo negro · blanco' },
+        { emoji: '👀', it: 'gli occhi azzurri · verdi', es: 'los ojos celestes · verdes' },
+        { emoji: '👀', it: 'gli occhi marroni · neri', es: 'los ojos marrones · negros' },
+        { emoji: '🧔', it: 'la barba', es: 'la barba' },
+        { emoji: '🥸', it: 'i baffi', es: 'el bigote' },
+        { emoji: '👓', it: 'gli occhiali', es: 'los anteojos, los lentes' }
+      ],
+      avviso: 'lunghi y bianchi llevan h para conservar el sonido: lungo → lunghi, bianco → bianchi.'
+    },
+    {
+      titolo: 'Il carattere',
+      voci: [
+        { emoji: '😊', it: 'simpatico · simpatica', es: 'simpático · simpática' },
+        { emoji: '😒', it: 'antipatico · antipatica', es: 'antipático · antipática' },
+        { emoji: '🤝', it: 'gentile', es: 'amable' },
+        { emoji: '😳', it: 'timido · timida', es: 'tímido · tímida' },
+        { emoji: '😄', it: 'allegro · allegra', es: 'alegre' },
+        { emoji: '😐', it: 'serio · seria', es: 'serio · seria' },
+        { emoji: '😴', it: 'pigro · pigra', es: 'perezoso · perezosa' },
+        { emoji: '🧠', it: 'intelligente', es: 'inteligente' },
+        { emoji: '😂', it: 'divertente', es: 'divertido · divertida' },
+        { emoji: '😌', it: 'tranquillo · tranquilla', es: 'tranquilo · tranquila' }
+      ],
+      avviso: 'gentile quiere decir amable. Intelligente y tranquillo se escriben con doble l.'
+    },
+    {
+      titolo: "L'accordo dell'aggettivo",
+      nota: 'Los adjetivos en -o tienen cuatro formas (-o, -a, -i, -e). Los que terminan en -e tienen solo dos (-e, -i).',
+      voci: [
+        { emoji: '👦', it: 'Marco è alto', es: 'Marco es alto' },
+        { emoji: '👧', it: 'Anna è alta', es: 'Anna es alta' },
+        { emoji: '👬', it: 'Marco e Luca sono alti', es: 'Marco y Luca son altos' },
+        { emoji: '👭', it: 'Anna e Sara sono alte', es: 'Anna y Sara son altas' },
+        { emoji: '🤝', it: 'Marco è gentile · Anna è gentile', es: 'Marco es amable · Anna es amable' },
+        { emoji: '🤝', it: 'Marco e Anna sono gentili', es: 'Marco y Anna son amables' },
+        { emoji: '😊', it: 'simpatico → simpatici · simpatica → simpatiche', es: 'simpáticos · simpáticas' }
+      ],
+      avviso: 'un grupo mixto va en masculino plural: Marco e Anna sono alti.'
+    },
+    {
+      titolo: 'Essere, avere, portare',
+      nota: 'essere para decir cómo es, avere para el pelo, los ojos, la barba y la edad, portare para lo que lleva puesto.',
+      voci: [
+        { emoji: '🧍', it: 'È alto e magro', es: 'Es alto y delgado' },
+        { emoji: '💇', it: 'Ha i capelli lunghi e ricci', es: 'Tiene el pelo largo y rizado' },
+        { emoji: '👀', it: 'Ha gli occhi marroni', es: 'Tiene los ojos marrones' },
+        { emoji: '🧔', it: 'Ha la barba e i baffi', es: 'Tiene barba y bigote' },
+        { emoji: '👓', it: 'Porta gli occhiali', es: 'Usa anteojos' },
+        { emoji: '🎂', it: 'Quanti anni ha?', es: '¿Cuántos años tiene?' },
+        { emoji: '🎂', it: "Ha circa quarant'anni", es: 'Tiene unos cuarenta años' }
+      ],
+      avviso: 'para el color del pelo hay dos caminos: ha i capelli biondi o è biondo · è bionda.'
+    },
+    {
+      titolo: "Com'è? Molto, abbastanza, un po'",
+      nota: "Delante de un adjetivo, molto, abbastanza y un po' no cambian: molto alta, molto alti.",
+      voci: [
+        { emoji: '❓', it: "Com'è tuo fratello?", es: '¿Cómo es tu hermano?' },
+        { emoji: '⬆️', it: 'È molto simpatico', es: 'Es muy simpático' },
+        { emoji: '↗️', it: 'È abbastanza alto', es: 'Es bastante alto' },
+        { emoji: '➡️', it: "È un po' timido", es: 'Es un poco tímido' },
+        { emoji: '⬇️', it: 'Non è molto alto', es: 'No es muy alto' },
+        { emoji: '🩺', it: 'Come sta tuo fratello?', es: '¿Cómo está tu hermano?' }
+      ],
+      avviso: "Com'è? pide una descripción. Come sta? pregunta por la salud o el ánimo."
+    }
+  ],
+
+  esercizi: [
+    { tipo: 'abbina', consegna: 'Unir cada palabra con su contrario', coppie: [['alto', 'basso'], ['giovane', 'anziano'], ['bello', 'brutto'], ['simpatico', 'antipatico'], ['lunghi', 'corti']] },
+    { tipo: 'scelta', sez: 0, domanda: '«Magro» quiere decir…', opzioni: ['delgado', 'gordo', 'pequeño'], giusta: 0 },
+    { tipo: 'scelta', domanda: 'Anna è ___.', opzioni: ['alto', 'alta', 'alti'], giusta: 1 },
+    { tipo: 'scelta', sez: 3, domanda: 'Le mie sorelle sono ___.', opzioni: ['simpatiche', 'simpatici', 'simpatica'], giusta: 0, nota: 'Simpatica → simpatiche, con h para conservar el sonido.' },
+    { tipo: 'completa', domanda: 'Mis hermanos son amables.', frase: 'I miei fratelli sono ___.', risposte: ['gentili'], nota: 'Los adjetivos en -e hacen el plural en -i.' },
+    { tipo: 'scelta', domanda: 'Paolo ___ i capelli corti.', opzioni: ['è', 'ha', 'sta'], giusta: 1, nota: 'El pelo y los ojos van con avere.' },
+    { tipo: 'scelta', domanda: 'Mia nonna ___ gli occhiali.', opzioni: ['è', 'sta', 'porta'], giusta: 2 },
+    { tipo: 'completa', domanda: 'Es alto y delgado.', frase: '___ alto e magro.', risposte: ['È'] },
+    { tipo: 'scelta', domanda: 'Ha i capelli ___.', opzioni: ['lungo', 'lunghe', 'lunghi'], giusta: 2, nota: 'I capelli es masculino plural.' },
+    { tipo: 'completa', domanda: 'Tiene los ojos celestes.', frase: 'Ha gli occhi ___.', risposte: ['azzurri', 'celesti'] },
+    { tipo: 'scelta', consegna: 'Elegir la respuesta que tiene sentido', domanda: "— Com'è la tua insegnante?", opzioni: ['Sta bene, grazie.', 'È molto gentile.', 'Si chiama Laura.'], giusta: 1, nota: "Com'è? pide una descripción. Come sta? pregunta por la salud." },
+    { tipo: 'scelta', consegna: 'Elegir la respuesta que tiene sentido', domanda: '— Quanti anni ha tuo nonno?', opzioni: ['Ha ottantadue anni.', 'È ottantadue anni.', 'Sta bene.'], giusta: 0, nota: 'La edad va con avere.' },
+    { tipo: 'ordina', domanda: 'Mi hermana tiene el pelo largo y rizado.', parole: ['Mia', 'sorella', 'ha', 'i', 'capelli', 'lunghi', 'e', 'ricci.'] },
+    { tipo: 'scelta', domanda: "Luca non parla molto con le persone nuove: è un po' ___.", opzioni: ['allegro', 'timido', 'alto'], giusta: 1 },
+    { tipo: 'scelta', domanda: 'Sara non studia mai e non lavora: è ___.', opzioni: ['pigra', 'gentile', 'bionda'], giusta: 0 },
+    { tipo: 'ordina', domanda: 'Mi padre es bastante alto y usa anteojos.', parole: ['Mio', 'padre', 'è', 'abbastanza', 'alto', 'e', 'porta', 'gli', 'occhiali.'] },
+    { tipo: 'abbina', coppie: [['pelo rubio', 'capelli biondi'], ['pelo rizado', 'capelli ricci'], ['ojos marrones', 'occhi marroni'], ['el bigote', 'i baffi'], ['los anteojos', 'gli occhiali']] },
+    { tipo: 'completa', domanda: 'Es un poco tímida.', frase: 'È un ___ timida.', risposte: ["po'", 'poco'] },
+    { tipo: 'traduci', domanda: 'Mi madre es alta y tiene el pelo negro.', risposte: ['Mia madre è alta e ha i capelli neri.', 'Mia madre è alta ed ha i capelli neri.', 'Mia mamma è alta e ha i capelli neri.', 'La mia mamma è alta e ha i capelli neri.'] },
+    { tipo: 'traduci', domanda: '¿Cómo es tu hermano?', risposte: ["Com'è tuo fratello?", 'Come è tuo fratello?', "Tuo fratello com'è?"] },
+    { tipo: 'traduci', domanda: 'Es muy simpático.', risposte: ['È molto simpatico.', 'Lui è molto simpatico.'] },
+    { tipo: 'carta', fronte: 'delgado', retro: 'magro' },
+    { tipo: 'carta', fronte: 'amable', retro: 'gentile' },
+    { tipo: 'carta', fronte: 'perezoso', retro: 'pigro' },
+    { tipo: 'carta', fronte: 'el pelo lacio', retro: 'i capelli lisci' },
+    { tipo: 'carta', fronte: 'los anteojos', retro: 'gli occhiali' },
+    { tipo: 'carta', fronte: '¿Cuántos años tiene?', retro: 'Quanti anni ha?' },
+    { tipo: 'carta', fronte: 'Es un poco tímido', retro: "È un po' timido" },
+    { tipo: 'scrivi', domanda: 'Describe a una persona que conoces bien: aspecto físico y carácter.', guida: ['È …', 'Ha i capelli …', 'Ha gli occhi …', 'Porta …'], modello: "La mia amica Laura è alta e magra. Ha i capelli lunghi e castani e gli occhi verdi. Porta gli occhiali. È molto simpatica e allegra, ma è un po' timida." },
+    { tipo: 'dialogo', domanda: 'Una amiga quiere saber cómo es tu hermano.', battute: [{ chi: 'Sara', it: "Hai un fratello, vero? Com'è?" }, { tu: 'Describe su aspecto', modello: 'È alto e ha i capelli neri.' }, { chi: 'Sara', it: 'Quanti anni ha?' }, { tu: 'Di su edad', modello: 'Ha trentacinque anni.' }, { chi: 'Sara', it: "E di carattere com'è?" }, { tu: 'Describe su carácter', modello: "È molto simpatico, ma è un po' pigro." }, { chi: 'Sara', it: 'Porta gli occhiali?' }, { tu: 'Responde', modello: 'Sì, porta gli occhiali.' }] }
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

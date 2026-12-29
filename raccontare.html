@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raccontare · Italiano</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main></main>
+<script>
+window.CAPITOLO = {
+  id: 'raccontare',
+  titolo: 'Raccontare',
+  sub: 'Contar una historia: cuándo va el passato prossimo y cuándo el imperfetto.',
+
+  impara: [
+    {
+      titolo: 'Passato prossimo o imperfetto?',
+      stile: 'frasi',
+      nota: 'Passato prossimo: algo que pasó una vez y terminó. Imperfetto: un hábito, una descripción o cómo estaba alguien.',
+      voci: [
+        { it: 'Ieri ho mangiato una pizza.', es: 'Ayer comí una pizza. (una vez, terminado)' },
+        { it: 'Da bambino mangiavo sempre la pasta.', es: 'De niño comía siempre pasta. (hábito)' },
+        { it: 'Sabato siamo andati al mare.', es: 'El sábado fuimos a la playa. (una vez)' },
+        { it: "D'estate andavamo al mare ogni giorno.", es: 'En verano íbamos a la playa cada día. (hábito)' },
+        { it: "Faceva caldo e c'era molta gente.", es: 'Hacía calor y había mucha gente. (descripción)' },
+        { it: 'Ero stanca e avevo fame.', es: 'Estaba cansada y tenía hambre. (cómo estaba)' },
+        { it: 'Ho lavorato fino alle otto.', es: 'Trabajé hasta las ocho. (terminado)' }
+      ],
+      avviso: 'funciona casi como en español: donde dices «comía» va el imperfetto; donde dices «comí» o «he comido» va el passato prossimo.'
+    },
+    {
+      titolo: 'Quando?',
+      stile: 'parole',
+      nota: 'Las cuatro primeras suelen ir con el passato prossimo. Las otras, con el imperfetto.',
+      voci: [
+        { emoji: '📅', it: 'ieri sera', es: 'anoche' },
+        { emoji: '☝️', it: 'una volta', es: 'una vez' },
+        { emoji: '⚡', it: "all'improvviso", es: 'de repente' },
+        { emoji: '📍', it: 'a un certo punto', es: 'en un momento dado' },
+        { emoji: '🔁', it: 'di solito', es: 'normalmente' },
+        { emoji: '♾️', it: 'sempre', es: 'siempre' },
+        { emoji: '🗓️', it: 'ogni giorno', es: 'cada día, todos los días' },
+        { emoji: '☀️', it: 'ogni estate', es: 'cada verano' },
+        { emoji: '🧒', it: 'da bambino · da bambina', es: 'de niño · de niña' },
+        { emoji: '👶', it: 'da piccolo · da piccola', es: 'de chico · de chica, de pequeño' }
+      ],
+      avviso: 'es da bambino, con da. No «di bambino».'
+    },
+    {
+      titolo: 'Mentre…',
+      stile: 'frasi',
+      nota: 'Mentre + imperfetto es la acción que estaba en curso. El passato prossimo es lo que pasó en ese momento.',
+      voci: [
+        { it: 'Mentre mangiavo, è arrivato Luca.', es: 'Mientras comía, llegó Luca.' },
+        { it: 'Mentre dormivo, ha telefonato mia madre.', es: 'Mientras dormía, llamó mi madre.' },
+        { it: "Mentre aspettavo l'autobus, ho visto Anna.", es: 'Mientras esperaba el autobús, vi a Anna.' },
+        { it: 'Mentre camminavamo, ha cominciato a piovere.', es: 'Mientras caminábamos, empezó a llover.' },
+        { it: 'Quando sono uscita, pioveva.', es: 'Cuando salí, llovía.' },
+        { it: 'Quando mi hai chiamato, facevo la doccia.', es: 'Cuando me llamaste, me estaba duchando.' },
+        { it: 'Mentre io cucinavo, Paolo guardava la TV.', es: 'Mientras yo cocinaba, Paolo miraba la tele. (dos acciones a la vez)' }
+      ],
+      avviso: 'después de mentre va el imperfetto: mentre mangiavo, no «mentre ho mangiato».'
+    },
+    {
+      titolo: 'Prima, poi, alla fine',
+      stile: 'parole',
+      nota: 'Las palabras que ordenan el relato y unen las frases.',
+      voci: [
+        { emoji: '1️⃣', it: 'prima', es: 'primero, antes' },
+        { emoji: '2️⃣', it: 'poi', es: 'luego, después' },
+        { emoji: '⏭️', it: 'dopo', es: 'después' },
+        { emoji: '⏳', it: "dopo un po'", es: 'al rato' },
+        { emoji: '🏁', it: 'alla fine', es: 'al final' },
+        { emoji: '➡️', it: 'quindi', es: 'así que, por eso' },
+        { emoji: '💡', it: 'perché', es: 'porque' },
+        { emoji: '👉', it: 'allora', es: 'entonces' }
+      ],
+      avviso: 'prima es «primero» o «antes». La prima de la familia es la cugina.'
+    },
+    {
+      titolo: "Com'era?",
+      stile: 'frasi',
+      nota: 'El fondo del relato va en imperfetto: el tiempo, la hora, la edad, cómo estabas.',
+      voci: [
+        { it: 'Era una bella giornata.', es: 'Era un lindo día.' },
+        { it: 'Faceva freddo.', es: 'Hacía frío.' },
+        { it: 'Pioveva.', es: 'Llovía.' },
+        { it: "C'era molto traffico.", es: 'Había mucho tráfico.' },
+        { it: 'Erano le otto di sera.', es: 'Eran las ocho de la noche.' },
+        { it: "Avevo vent'anni.", es: 'Tenía veinte años.' },
+        { it: 'Ero in ritardo.', es: 'Estaba llegando tarde.' },
+        { it: "Non c'era nessuno.", es: 'No había nadie.' }
+      ],
+      avviso: 'la edad va con avere: avevo dieci anni, no «ero dieci anni».'
+    },
+    {
+      titolo: 'Raccontare un aneddoto',
+      stile: 'frasi',
+      voci: [
+        { it: 'Ti racconto una cosa.', es: 'Te cuento una cosa.' },
+        { it: 'Sai cosa mi è successo ieri?', es: '¿Sabes qué me pasó ayer?' },
+        { it: 'Una volta ho perso il treno.', es: 'Una vez perdí el tren.' },
+        { it: "All'improvviso è andata via la luce.", es: 'De repente se cortó la luz.' },
+        { it: 'A un certo punto ho sentito un rumore.', es: 'En un momento dado oí un ruido.' },
+        { it: 'Che paura!', es: '¡Qué miedo!' },
+        { it: 'Per fortuna non è successo niente.', es: 'Por suerte no pasó nada.' },
+        { it: 'Alla fine siamo tornati a casa a piedi.', es: 'Al final volvimos a casa a pie.' },
+        { it: 'Davvero? E poi?', es: '¿En serio? ¿Y después?' }
+      ],
+      avviso: 'succedere (pasar, ocurrir) va con essere: è successo. Y il successo es «el éxito», no «el suceso».'
+    }
+  ],
+
+  esercizi: [
+    { tipo: 'scelta', sez: 0, domanda: 'Ieri sera ___ un film molto bello.', opzioni: ['guardavo', 'ho guardato', 'guardo'], giusta: 1, nota: 'Una vez y terminado: passato prossimo.' },
+    { tipo: 'scelta', sez: 0, domanda: 'Da piccolo ___ a calcio tutti i giorni.', opzioni: ['ho giocato', 'gioco', 'giocavo'], giusta: 2, nota: 'Un hábito del pasado: imperfetto.' },
+    { tipo: 'completa', sez: 0, domanda: 'fare → imperfetto', frase: 'Quel giorno ___ molto freddo e pioveva.', risposte: ['faceva'] },
+    { tipo: 'ordina', sez: 0, domanda: 'Ayer estudié hasta las ocho.', parole: ['Ieri', 'ho', 'studiato', 'fino', 'alle', 'otto.'] },
+    { tipo: 'scelta', sez: 1, domanda: "«All'improvviso» significa…", opzioni: ['de repente', 'de vez en cuando', 'por la tarde'], giusta: 0 },
+    { tipo: 'abbina', sez: 1, coppie: [['una volta', 'una vez'], ['di solito', 'normalmente'], ['ogni giorno', 'cada día'], ['da bambino', 'de niño'], ['a un certo punto', 'en un momento dado']] },
+    { tipo: 'scelta', sez: 1, domanda: 'Quando ero piccolo, di solito la domenica ___ dai nonni.', opzioni: ['siamo andati', 'andavamo', 'andiamo'], giusta: 1, nota: 'Di solito marca un hábito: imperfetto.' },
+    { tipo: 'scelta', sez: 2, domanda: 'Mentre ___ la doccia, è arrivato un messaggio.', opzioni: ['facevo', 'ho fatto', 'faccio'], giusta: 0 },
+    { tipo: 'completa', sez: 2, domanda: 'arrivare → passato prossimo', frase: 'Mentre guardavamo la TV, è ___ Marta.', risposte: ['arrivata'] },
+    { tipo: 'ordina', sez: 2, domanda: 'Mientras volvía a casa, perdí las llaves.', parole: ['Mentre', 'tornavo', 'a', 'casa,', 'ho', 'perso', 'le', 'chiavi.'] },
+    { tipo: 'scelta', sez: 3, domanda: 'Prima ho fatto la spesa, ___ ho preparato la cena.', opzioni: ['perché', 'poi', 'mentre'], giusta: 1 },
+    { tipo: 'completa', sez: 3, domanda: 'No salí porque estaba cansada.', frase: 'Non sono uscita ___ ero stanca.', risposte: ['perché'] },
+    { tipo: 'scelta', sez: 3, domanda: "L'autobus non arrivava, ___ ho preso un taxi.", opzioni: ['perché', 'prima', 'quindi'], giusta: 2 },
+    { tipo: 'scelta', sez: 4, domanda: "Quando ho conosciuto Marco, ___ trent'anni.", opzioni: ['ho avuto', 'ero', 'avevo'], giusta: 2, nota: 'La edad en el pasado: imperfetto de avere.' },
+    { tipo: 'completa', sez: 4, domanda: 'essere → imperfetto', frase: '___ le sette di mattina e avevo sonno.', risposte: ['Erano'] },
+    { tipo: 'ordina', sez: 4, domanda: 'Era un lindo día y hacía calor.', parole: ['Era', 'una', 'bella', 'giornata', 'e', 'faceva', 'caldo.'] },
+    { tipo: 'scelta', sez: 5, consegna: 'Elegir la respuesta que tiene sentido', domanda: '— Sai cosa mi è successo stamattina?', opzioni: ['No, racconta!', 'Sì, volentieri.', 'Alle otto.'], giusta: 0 },
+    { tipo: 'completa', sez: 5, domanda: 'Por suerte el tren estaba todavía en la estación.', frase: 'Per ___ il treno era ancora in stazione.', risposte: ['fortuna'] },
+    { tipo: 'scelta', sez: 5, domanda: 'Ieri mi ___ una cosa strana.', opzioni: ['ha successo', 'è successa', 'è successo'], giusta: 1, nota: 'Succedere va con essere y el participio concuerda: una cosa → successa.' },
+    { tipo: 'traduci', domanda: 'Mientras dormía, llegó Anna.', risposte: ['Mentre dormivo, è arrivata Anna.', 'Mentre dormivo, Anna è arrivata.', 'Mentre io dormivo, è arrivata Anna.', 'Mentre io dormivo, Anna è arrivata.', 'Anna è arrivata mentre dormivo.', 'È arrivata Anna mentre dormivo.'] },
+    { tipo: 'traduci', domanda: 'De niña vivía en el campo.', risposte: ['Da bambina abitavo in campagna.', 'Da bambina vivevo in campagna.', 'Da piccola abitavo in campagna.', 'Da piccola vivevo in campagna.', 'Da bambina io abitavo in campagna.', 'Da bambina io vivevo in campagna.'] },
+    { tipo: 'traduci', domanda: 'Ayer hacía frío y me quedé en casa.', risposte: ['Ieri faceva freddo e sono restato a casa.', 'Ieri faceva freddo e sono restata a casa.', 'Ieri faceva freddo e sono rimasto a casa.', 'Ieri faceva freddo e sono rimasta a casa.', 'Ieri faceva freddo e sono rimasto in casa.', 'Ieri faceva freddo e sono rimasta in casa.', 'Ieri faceva freddo e sono stato a casa.', 'Ieri faceva freddo e sono stata a casa.'] },
+    { tipo: 'traduci', domanda: 'Al final tomamos un taxi.', risposte: ['Alla fine abbiamo preso un taxi.', 'Alla fine noi abbiamo preso un taxi.', 'Abbiamo preso un taxi alla fine.', 'Alla fine abbiamo preso un tassì.'] },
+    { tipo: 'carta', fronte: 'de repente', retro: "all'improvviso" },
+    { tipo: 'carta', fronte: 'en un momento dado', retro: 'a un certo punto' },
+    { tipo: 'carta', fronte: 'de niño · de niña', retro: 'da bambino · da bambina' },
+    { tipo: 'carta', fronte: 'normalmente', retro: 'di solito' },
+    { tipo: 'carta', fronte: '¿Sabes qué me pasó?', retro: 'Sai cosa mi è successo?' },
+    { tipo: 'carta', fronte: 'por suerte', retro: 'per fortuna' },
+    { tipo: 'carta', fronte: 'Tenía diez años', retro: 'Avevo dieci anni' },
+    { tipo: 'carta', fronte: 'así que, por eso', retro: 'quindi' },
+    { tipo: 'scrivi', domanda: 'Cuenta una anécdota corta: algo que te pasó en un viaje, en la calle o en el trabajo. Describe la situación y di qué pasó.', guida: ['Una volta …', 'Era … e faceva …', 'Mentre …, …', 'Alla fine …'], modello: "Una volta ho perso il treno per Venezia. Era domenica mattina e faceva molto freddo. Mentre compravo un caffè al bar della stazione, il treno è partito. All'improvviso ho visto la mia amica Carla: anche lei era in ritardo! Alla fine abbiamo preso il treno delle dieci e siamo arrivate a Venezia a mezzogiorno." },
+    { tipo: 'dialogo', domanda: 'Una amiga te pregunta por tu fin de semana.', battute: [{ chi: 'Giulia', it: "Ciao! Com'è andato il fine settimana?" }, { tu: 'Bien: el sábado fuiste a la montaña con dos amigos', modello: 'Bene! Sabato sono andato (andata) in montagna con due amici.' }, { chi: 'Giulia', it: "Che bello! E com'era il tempo?" }, { tu: 'Por la mañana había sol y hacía calor', modello: "La mattina c'era il sole e faceva caldo." }, { chi: 'Giulia', it: 'E poi?' }, { tu: 'Mientras caminaban, de repente empezó a llover', modello: "Mentre camminavamo, all'improvviso ha cominciato a piovere." }, { chi: 'Giulia', it: 'Oh no! E cosa avete fatto?' }, { tu: 'Al final volvieron al auto y comieron en un restaurante', modello: 'Alla fine siamo tornati alla macchina e abbiamo mangiato in un ristorante.' }] }
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

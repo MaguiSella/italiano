@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>In viaggio · Italiano</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main></main>
+<script>
+window.CAPITOLO = {
+  id: 'viaggio',
+  titolo: 'In viaggio',
+  sub: 'Viajar en tren y en avión: comprar el pasaje, preguntar horarios y entender los anuncios.',
+
+  impara: [
+    {
+      titolo: 'In stazione',
+      stile: 'parole',
+      voci: [
+        { emoji: '🎫', it: 'la biglietteria', es: 'la boletería, la taquilla' },
+        { emoji: '🚉', it: 'il binario', es: 'el andén, la vía' },
+        { emoji: '🕒', it: "l'orario", es: 'el horario' },
+        { emoji: '🛫', it: 'la partenza', es: 'la salida' },
+        { emoji: '🛬', it: "l'arrivo", es: 'la llegada' },
+        { emoji: '⏰', it: 'il ritardo', es: 'el retraso, la demora' },
+        { emoji: '🔀', it: 'la coincidenza', es: 'la combinación, el enlace' },
+        { emoji: '💺', it: 'il posto', es: 'el asiento' },
+        { emoji: '🚃', it: 'la carrozza', es: 'el vagón, el coche' },
+        { emoji: '👮', it: 'il controllore', es: 'el inspector, el revisor' }
+      ],
+      avviso: 'en la estación la coincidenza es el tren con el que combinas, no una casualidad.'
+    },
+    {
+      titolo: 'Il biglietto',
+      stile: 'parole',
+      nota: 'En los trenes regionales el pasaje de papel se sella en una máquina antes de subir. Sin sello hay multa.',
+      voci: [
+        { emoji: '🔁', it: 'un biglietto di andata e ritorno', es: 'un pasaje de ida y vuelta' },
+        { emoji: '➡️', it: 'un biglietto di sola andata', es: 'un pasaje solo de ida' },
+        { emoji: '🥇', it: 'prima classe', es: 'primera clase' },
+        { emoji: '🥈', it: 'seconda classe', es: 'segunda clase' },
+        { emoji: '📝', it: 'prenotare un posto', es: 'reservar un asiento' },
+        { emoji: '✅', it: 'convalidare · timbrare il biglietto', es: 'validar, sellar el pasaje' },
+        { emoji: '🔀', it: 'cambiare treno', es: 'cambiar de tren' },
+        { emoji: '🏃', it: 'perdere il treno', es: 'perder el tren' },
+        { emoji: '🚄', it: 'un treno diretto', es: 'un tren directo' },
+        { emoji: '💸', it: 'la multa', es: 'la multa' }
+      ],
+      avviso: 'cambiare treno va sin preposición: no «cambiare di treno». Y reservar es prenotare.'
+    },
+    {
+      titolo: 'Alla biglietteria',
+      stile: 'frasi',
+      voci: [
+        { it: 'Vorrei un biglietto di andata e ritorno per Bologna.', es: 'Quisiera un pasaje de ida y vuelta a Bolonia.' },
+        { it: 'A che ora parte il prossimo treno per Napoli?', es: '¿A qué hora sale el próximo tren a Nápoles?' },
+        { it: 'A che ora arriva a Milano?', es: '¿A qué hora llega a Milán?' },
+        { it: 'Quanto costa il biglietto?', es: '¿Cuánto cuesta el pasaje?' },
+        { it: 'È diretto o devo cambiare?', es: '¿Es directo o tengo que cambiar?' },
+        { it: 'In prima o in seconda classe?', es: '¿En primera o en segunda clase?' },
+        { it: 'Posso prenotare un posto vicino al finestrino?', es: '¿Puedo reservar un asiento junto a la ventanilla?' },
+        { it: "C'è un treno più tardi?", es: '¿Hay un tren más tarde?' }
+      ]
+    },
+    {
+      titolo: 'Gli annunci',
+      stile: 'frasi',
+      nota: 'No hace falta entender todo: busca la ciudad, el número de andén y los minutos de retraso.',
+      voci: [
+        { it: 'Il treno per Roma è in partenza dal binario 3.', es: 'El tren a Roma está por salir del andén 3.' },
+        { it: 'Il treno da Torino è in arrivo al binario 7.', es: 'El tren de Turín está llegando al andén 7.' },
+        { it: 'Il treno viaggia con 10 minuti di ritardo.', es: 'El tren viene con 10 minutos de retraso.' },
+        { it: 'Il treno è in orario.', es: 'El tren llega a horario, es puntual.' },
+        { it: 'Il treno per Pisa è cancellato.', es: 'El tren a Pisa está cancelado.' },
+        { it: 'Prossima fermata: Firenze.', es: 'Próxima parada: Florencia.' },
+        { it: 'Ci scusiamo per il disagio.', es: 'Disculpen las molestias.' }
+      ],
+      avviso: 'per es el destino y da es el origen: il treno per Roma va a Roma, il treno da Roma viene de Roma.'
+    },
+    {
+      titolo: 'Ci vuole, ci vogliono',
+      stile: 'frasi',
+      nota: 'Para decir cuánto se tarda: ci vuole con singular, ci vogliono con plural.',
+      voci: [
+        { it: "Ci vuole un'ora.", es: 'Se tarda una hora.' },
+        { it: "Ci vuole mezz'ora.", es: 'Se tarda media hora.' },
+        { it: 'Ci vogliono due ore.', es: 'Se tarda dos horas.' },
+        { it: 'Ci vogliono venti minuti a piedi.', es: 'Se tarda veinte minutos a pie.' },
+        { it: 'Quanto tempo ci vuole?', es: '¿Cuánto tiempo se tarda?' },
+        { it: 'Quanto ci vuole da Roma a Napoli?', es: '¿Cuánto se tarda de Roma a Nápoles?' },
+        { it: 'In treno ci vuole poco.', es: 'En tren se tarda poco.' }
+      ],
+      avviso: 'el verbo concuerda con el tiempo: ci vogliono tre ore, no «ci vuole tre ore».'
+    },
+    {
+      titolo: "All'aeroporto",
+      stile: 'parole',
+      voci: [
+        { emoji: '✈️', it: 'il volo', es: 'el vuelo' },
+        { emoji: '🚪', it: "l'imbarco", es: 'el embarque' },
+        { emoji: '🎟️', it: "la carta d'imbarco", es: 'la tarjeta de embarque' },
+        { emoji: '🧳', it: 'il bagaglio', es: 'el equipaje' },
+        { emoji: '🎒', it: 'il bagaglio a mano', es: 'el equipaje de mano' },
+        { emoji: '💼', it: 'la valigia', es: 'la valija, la maleta' },
+        { emoji: '🛂', it: 'il passaporto', es: 'el pasaporte' },
+        { emoji: '🔢', it: "l'uscita · il gate", es: 'la puerta de embarque' },
+        { emoji: '🛡️', it: 'il controllo di sicurezza', es: 'el control de seguridad' }
+      ],
+      avviso: 'la valigia es la valija o maleta. Todo junto es il bagaglio.'
+    },
+    {
+      titolo: 'Salire e scendere',
+      stile: 'frasi',
+      voci: [
+        { it: 'Sono salita sul treno a Bologna.', es: 'Subí al tren en Bolonia.' },
+        { it: 'Devo scendere alla prossima fermata.', es: 'Tengo que bajar en la próxima parada.' },
+        { it: 'Siamo scesi dal treno a Pisa.', es: 'Bajamos del tren en Pisa. (scendere → sceso)' },
+        { it: 'Parto per Venezia domani mattina.', es: 'Salgo para Venecia mañana por la mañana.' },
+        { it: 'Il treno parte da Milano alle nove.', es: 'El tren sale de Milán a las nueve.' },
+        { it: 'Abbiamo perso la coincidenza.', es: 'Perdimos la combinación.' },
+        { it: "L'aereo è partito in orario.", es: 'El avión salió a horario.' }
+      ],
+      avviso: 'salire es «subir», no «salir». Salir de viaje es partire y salir de un lugar es uscire.'
+    }
+  ],
+
+  esercizi: [
+    { tipo: 'abbina', sez: 0, coppie: [['el andén', 'il binario'], ['la boletería', 'la biglietteria'], ['el asiento', 'il posto'], ['el retraso', 'il ritardo'], ['la llegada', "l'arrivo"]] },
+    { tipo: 'scelta', sez: 0, domanda: 'In stazione, «la coincidenza» è…', opzioni: ['una casualidad', 'el tren con el que combinas', 'el vagón restaurante'], giusta: 1 },
+    { tipo: 'completa', sez: 0, domanda: 'El inspector controla los pasajes.', frase: 'Il ___ controlla i biglietti.', risposte: ['controllore'] },
+    { tipo: 'scelta', sez: 1, domanda: 'Prima di salire sul treno regionale devi ___ il biglietto.', opzioni: ['perdere', 'cambiare', 'convalidare'], giusta: 2 },
+    { tipo: 'completa', sez: 1, domanda: 'Tengo que cambiar de tren en Bolonia.', frase: 'Devo ___ treno a Bologna.', risposte: ['cambiare'] },
+    { tipo: 'ordina', sez: 1, domanda: 'Quisiera un pasaje de segunda clase.', parole: ['Vorrei', 'un', 'biglietto', 'di', 'seconda', 'classe.'] },
+    { tipo: 'scelta', sez: 2, consegna: 'Elegir la respuesta que tiene sentido', domanda: '— A che ora parte il prossimo treno per Verona?', opzioni: ['Costa venti euro.', 'In seconda classe.', 'Alle 10:40, dal binario 6.'], giusta: 2 },
+    { tipo: 'completa', sez: 2, domanda: '¿Cuánto cuesta un pasaje a Turín?', frase: 'Quanto ___ un biglietto per Torino?', risposte: ['costa'] },
+    { tipo: 'ordina', sez: 2, domanda: '¿Es directo o tengo que cambiar de tren?', parole: ['È', 'diretto', 'o', 'devo', 'cambiare', 'treno?'] },
+    { tipo: 'scelta', sez: 3, domanda: '«Il treno per Genova è in partenza dal binario 9.» El tren…', opzioni: ['llega de Génova', 'está por salir hacia Génova', 'está cancelado'], giusta: 1 },
+    { tipo: 'scelta', sez: 3, domanda: '«Il treno viaggia con 25 minuti di ritardo.» El tren…', opzioni: ['llega 25 minutos tarde', 'llega 25 minutos antes', 'sale del andén 25'], giusta: 0 },
+    { tipo: 'completa', sez: 3, domanda: 'El tren que viene de Bari está llegando al andén 2.', frase: 'Il treno ___ Bari è in arrivo al binario 2.', risposte: ['da'], nota: 'Da es el origen; per es el destino.' },
+    { tipo: 'scelta', sez: 4, domanda: "In aereo ___ solo un'ora.", opzioni: ['ci vuole', 'ci vogliono', 'ci sono'], giusta: 0 },
+    { tipo: 'scelta', sez: 4, domanda: 'Per arrivare in centro ___ quindici minuti.', opzioni: ['ci vuole', 'ci va', 'ci vogliono'], giusta: 2, nota: 'Quindici minuti es plural: ci vogliono.' },
+    { tipo: 'completa', sez: 4, domanda: '¿Cuánto tiempo se tarda en auto?', frase: 'Quanto tempo ci ___ in macchina?', risposte: ['vuole'] },
+    { tipo: 'abbina', sez: 5, coppie: [['el vuelo', 'il volo'], ['el embarque', "l'imbarco"], ['el equipaje', 'il bagaglio'], ['la valija, la maleta', 'la valigia'], ['el pasaporte', 'il passaporto']] },
+    { tipo: 'scelta', sez: 5, domanda: "All'imbarco devi mostrare…", opzioni: ["la carta d'imbarco", 'il binario', 'la coincidenza'], giusta: 0 },
+    { tipo: 'scelta', sez: 6, domanda: '«Salire sul treno» significa…', opzioni: ['salir del tren', 'subir al tren', 'perder el tren'], giusta: 1, nota: 'Falso amigo: salire es subir.' },
+    { tipo: 'completa', sez: 6, domanda: 'scendere → participio', frase: "Sono ___ dall'autobus davanti alla stazione.", risposte: ['sceso', 'scesa'] },
+    { tipo: 'scelta', sez: 6, domanda: 'Abito a Milano. Domani parto ___ Palermo.', opzioni: ['per', 'da', 'in'], giusta: 0 },
+    { tipo: 'traduci', domanda: 'Quisiera un pasaje de ida y vuelta.', risposte: ['Vorrei un biglietto di andata e ritorno.', 'Vorrei un biglietto andata e ritorno.', 'Io vorrei un biglietto di andata e ritorno.', "Vorrei un biglietto d'andata e ritorno."] },
+    { tipo: 'traduci', domanda: 'El tren tiene diez minutos de retraso.', risposte: ['Il treno ha dieci minuti di ritardo.', 'Il treno ha 10 minuti di ritardo.', 'Il treno viaggia con dieci minuti di ritardo.', 'Il treno viaggia con 10 minuti di ritardo.', 'Il treno è in ritardo di dieci minuti.', 'Il treno è in ritardo di 10 minuti.'] },
+    { tipo: 'traduci', domanda: 'En tren se tarda dos horas.', risposte: ['In treno ci vogliono due ore.', 'Ci vogliono due ore in treno.', 'In treno ci vogliono 2 ore.', 'Ci vogliono 2 ore in treno.', 'Con il treno ci vogliono due ore.', 'Ci vogliono due ore con il treno.', 'Col treno ci vogliono due ore.'] },
+    { tipo: 'traduci', domanda: 'Ayer perdimos el tren de las ocho.', risposte: ['Ieri abbiamo perso il treno delle otto.', 'Ieri abbiamo perso il treno delle 8.', 'Abbiamo perso il treno delle otto ieri.', 'Ieri noi abbiamo perso il treno delle otto.', 'Ieri abbiamo perduto il treno delle otto.'] },
+    { tipo: 'carta', fronte: 'el andén', retro: 'il binario' },
+    { tipo: 'carta', fronte: 'validar el pasaje', retro: 'convalidare il biglietto · timbrare il biglietto' },
+    { tipo: 'carta', fronte: 'reservar un asiento', retro: 'prenotare un posto' },
+    { tipo: 'carta', fronte: 'El tren llega a horario', retro: 'Il treno è in orario' },
+    { tipo: 'carta', fronte: 'Se tarda una hora', retro: "Ci vuole un'ora" },
+    { tipo: 'carta', fronte: 'Se tarda tres horas', retro: 'Ci vogliono tre ore' },
+    { tipo: 'carta', fronte: 'el equipaje de mano', retro: 'il bagaglio a mano' },
+    { tipo: 'carta', fronte: 'bajar del tren', retro: 'scendere dal treno' },
+    { tipo: 'scrivi', domanda: 'Escribe un mensaje a una amiga que te espera en otra ciudad: a qué hora sale tu tren, si tienes que cambiar, cuánto se tarda y a qué hora llegas.', guida: ['Domani parto da … alle …', 'Il treno è diretto. / Devo cambiare a …', 'Ci vuole … / Ci vogliono …', 'Arrivo a … alle …'], modello: 'Ciao Marta! Domani parto da Roma con il treno delle 9:10. Non è diretto: devo cambiare a Bologna. Ci vogliono quasi quattro ore. Arrivo a Verona alle 13:05, se il treno è in orario. Ci vediamo in stazione?' },
+    { tipo: 'dialogo', domanda: 'En la boletería de la estación.', battute: [{ chi: 'Impiegato', it: 'Buongiorno, mi dica.' }, { tu: 'Pide un pasaje a Florencia para hoy', modello: 'Buongiorno. Vorrei un biglietto per Firenze, per oggi.' }, { chi: 'Impiegato', it: 'Solo andata o andata e ritorno?' }, { tu: 'Ida y vuelta, en segunda clase', modello: 'Andata e ritorno, in seconda classe.' }, { chi: 'Impiegato', it: "C'è un treno alle 11:20. Va bene?" }, { tu: 'Sí. Pregunta cuánto se tarda', modello: 'Sì, va bene. Quanto tempo ci vuole?' }, { chi: 'Impiegato', it: "Un'ora e mezza. Sono 45 euro." }, { tu: 'Pregunta de qué andén sale', modello: 'Da che binario parte?' }, { chi: 'Impiegato', it: 'Dal binario 8. Buon viaggio!' }, { tu: 'Agradece y despídete', modello: 'Grazie mille, arrivederci!' }] }
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mi, ti, gli, le · Italiano</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main></main>
+<script>
+window.CAPITOLO = {
+  id: 'indiretti',
+  titolo: 'Mi, ti, gli, le',
+  sub: 'Los pronombres indirectos: decir a quién le escribes, le hablas o le gusta algo.',
+
+  impara: [
+    {
+      titolo: 'I pronomi indiretti',
+      stile: 'regole',
+      nota: 'Reemplazan a «a + persona»: scrivo a Marco → gli scrivo. Responden a la pregunta «¿a quién?».',
+      voci: [
+        { it: 'a me → mi', es: 'me' },
+        { it: 'a te → ti', es: 'te' },
+        { it: 'a lui → gli', es: 'le (a él)' },
+        { it: 'a lei → le', es: 'le (a ella)' },
+        { it: 'a Lei → Le', es: 'le (a usted)' },
+        { it: 'a noi → ci', es: 'nos' },
+        { it: 'a voi → vi', es: 'les (a ustedes)' },
+        { it: 'a loro → gli', es: 'les (a ellos, a ellas)' }
+      ],
+      avviso: 'el español usa «le» para él y para ella. El italiano los separa: gli es «a él» y le es «a ella». En plural, gli vale para todos: «a ellos» y «a ellas».'
+    },
+    {
+      titolo: 'Dove va il pronome',
+      stile: 'frasi',
+      nota: 'Va delante del verbo conjugado. Con un infinitivo se puede pegar al final, y el infinitivo pierde la -e: telefonare + gli → telefonargli.',
+      voci: [
+        { it: 'Gli scrivo una mail.', es: 'Le escribo un mail (a él).' },
+        { it: 'Non le telefono mai.', es: 'Nunca la llamo por teléfono (a ella).' },
+        { it: 'Ti ho mandato una foto.', es: 'Te mandé una foto.' },
+        { it: 'Non ci hanno risposto.', es: 'No nos respondieron.' },
+        { it: 'Voglio telefonargli.', es: 'Quiero llamarlo por teléfono.' },
+        { it: 'Gli voglio telefonare.', es: 'Lo quiero llamar por teléfono.' },
+        { it: 'Devo dirti una cosa.', es: 'Tengo que decirte una cosa.' },
+        { it: 'Puoi darmi una mano?', es: '¿Puedes darme una mano?' }
+      ],
+      avviso: 'con los pronombres indirectos el participio no cambia: le ho scritto (a ella), no «le ho scritta». La concordancia es solo con lo, la, li, le directos.'
+    },
+    {
+      titolo: 'Verbi con a',
+      stile: 'regole',
+      nota: 'Estos verbos llevan a + persona, así que piden pronombre indirecto.',
+      voci: [
+        { it: 'telefonare a: Gli telefono domani.', es: 'Lo llamo por teléfono mañana (a él).' },
+        { it: 'scrivere a: Le scrivo un messaggio.', es: 'Le escribo un mensaje (a ella).' },
+        { it: 'dire a: Ti dico la verità.', es: 'Te digo la verdad.' },
+        { it: 'chiedere a: Gli chiedo un favore.', es: 'Le pido un favor (a él).' },
+        { it: 'rispondere a: Vi rispondo subito.', es: 'Les respondo enseguida (a ustedes).' },
+        { it: 'dare a: Mi dai il tuo numero?', es: '¿Me das tu número?' },
+        { it: 'regalare a: Le regalo un libro.', es: 'Le regalo un libro (a ella).' },
+        { it: 'mandare a: Ci mandano una cartolina.', es: 'Nos mandan una postal.' }
+      ],
+      avviso: 'telefonare va siempre con a: telefono a Marco → gli telefono. Nunca «lo telefono», aunque en español se diga «lo llamo». Con chiamare sí va el directo: lo chiamo.'
+    },
+    {
+      titolo: 'Diretto o indiretto?',
+      stile: 'regole',
+      nota: 'Si el verbo va sin preposición, el pronombre es directo (lo, la, li, le). Si va con a, es indirecto.',
+      voci: [
+        { it: 'Vedo Marco. → Lo vedo.', es: 'Lo veo.' },
+        { it: 'Telefono a Marco. → Gli telefono.', es: 'Lo llamo por teléfono.' },
+        { it: 'Chiamo Anna. → La chiamo.', es: 'La llamo.' },
+        { it: 'Scrivo ad Anna. → Le scrivo.', es: 'Le escribo.' },
+        { it: 'Invito i miei amici. → Li invito.', es: 'Los invito.' },
+        { it: 'Rispondo ai miei amici. → Gli rispondo.', es: 'Les respondo.' },
+        { it: 'Saluto le ragazze. → Le saluto.', es: 'Las saludo.' },
+        { it: 'Telefono alle ragazze. → Gli telefono.', es: 'Las llamo por teléfono.' }
+      ],
+      avviso: 'le tiene dos valores: «a ella» (le scrivo) y «las» (le saluto). El verbo dice cuál es: con a es indirecto.'
+    },
+    {
+      titolo: 'Piacere e verbi simili',
+      stile: 'frasi',
+      nota: 'Funcionan como «gustar»: la persona va con pronombre indirecto y el verbo concuerda con la cosa.',
+      voci: [
+        { it: 'Gli piace il calcio.', es: 'Le gusta el fútbol (a él).' },
+        { it: 'Le piacciono i gatti.', es: 'Le gustan los gatos (a ella).' },
+        { it: 'Ci piace viaggiare.', es: 'Nos gusta viajar.' },
+        { it: 'Mi sembra una buona idea.', es: 'Me parece una buena idea.' },
+        { it: 'Ti serve aiuto?', es: '¿Necesitas ayuda?' },
+        { it: 'Mi servono due uova.', es: 'Necesito dos huevos.' },
+        { it: 'Mi manca la mia famiglia.', es: 'Extraño a mi familia, echo de menos a mi familia.' },
+        { it: 'Mi mancano i miei amici.', es: 'Extraño a mis amigos.' },
+        { it: "Vi interessa l'arte?", es: '¿Les interesa el arte? (a ustedes)' }
+      ],
+      avviso: 'mi manca Anna quiere decir «extraño a Anna». La persona que falta es el sujeto, igual que con piacere. Y servire aquí es «hacer falta», no «servir».'
+    },
+    {
+      titolo: 'Con il Lei',
+      stile: 'frasi',
+      nota: 'Para tratar de usted se usa Le, tanto con un hombre como con una mujer. Se suele escribir con mayúscula.',
+      voci: [
+        { it: 'Signora, Le telefono domani.', es: 'Señora, la llamo mañana.' },
+        { it: 'Signor Rossi, Le piace Roma?', es: 'Señor Rossi, ¿le gusta Roma?' },
+        { it: 'Dottore, Le posso chiedere una cosa?', es: 'Doctor, ¿le puedo preguntar algo?' },
+        { it: 'Le serve qualcosa?', es: '¿Necesita algo?' },
+        { it: 'Le mando una mail oggi.', es: 'Le mando un mail hoy.' },
+        { it: 'Le do il mio numero.', es: 'Le doy mi número.' },
+        { it: 'Che cosa Le ha detto il medico?', es: '¿Qué le dijo el médico?' }
+      ],
+      avviso: 'con usted siempre Le, aunque hables con un hombre: Signor Rossi, Le telefono domani. Gli sería «a él», otra persona.'
+    }
+  ],
+
+  esercizi: [
+    { tipo: 'abbina', sez: 0, consegna: 'Unir cada forma con su pronombre', coppie: [['a me', 'mi'], ['a te', 'ti'], ['a lui', 'gli'], ['a lei', 'le'], ['a noi', 'ci']] },
+    { tipo: 'scelta', sez: 0, domanda: 'Domani è il compleanno di Paolo: ___ regalo un libro.', opzioni: ['le', 'gli', 'lo'], giusta: 1, nota: 'Regalare a Paolo → gli (a él).' },
+    { tipo: 'scelta', sez: 0, domanda: 'Maria aspetta una risposta: ___ scrivo subito.', opzioni: ['gli', 'la', 'le'], giusta: 2, nota: 'Scrivere a Maria → le (a ella).' },
+    { tipo: 'ordina', sez: 1, domanda: 'Tengo que decirte una cosa importante.', parole: ['Devo', 'dirti', 'una', 'cosa', 'importante.'] },
+    { tipo: 'scelta', sez: 1, domanda: '¿Cuál es la frase correcta?', opzioni: ['Voglio gli telefonare.', 'Voglio telefonargli.', 'Voglio telefonare gli.'], giusta: 1, nota: 'Delante del verbo conjugado (gli voglio telefonare) o pegado al infinitivo (voglio telefonargli).' },
+    { tipo: 'ordina', sez: 1, domanda: 'Ayer te mandé una foto.', parole: ['Ieri', 'ti', 'ho', 'mandato', 'una', 'foto.'] },
+    { tipo: 'scelta', sez: 1, domanda: 'Anna? Ieri le ho ___.', opzioni: ['scritta', 'scritto', 'scritte'], giusta: 1, nota: 'Con el pronombre indirecto el participio no concuerda.' },
+    { tipo: 'scelta', sez: 2, domanda: '«Lo llamo por teléfono mañana» (a Marco) se dice…', opzioni: ['Lo telefono domani.', 'Le telefono domani.', 'Gli telefono domani.'], giusta: 2, nota: 'Telefonare a qualcuno: pronombre indirecto.' },
+    { tipo: 'completa', sez: 2, domanda: 'Le pido un consejo (a él).', frase: 'Luca sa tutto: ___ chiedo un consiglio.', risposte: ['gli'] },
+    { tipo: 'abbina', sez: 2, consegna: 'Unir cada frase con su traducción', coppie: [['Ti dico la verità', 'Te digo la verdad'], ['Mi dai il tuo numero?', '¿Me das tu número?'], ['Ci mandano una cartolina', 'Nos mandan una postal'], ['Vi rispondo domani', 'Les respondo mañana (a ustedes)'], ['Le regalo dei fiori', 'Le regalo flores (a ella)']] },
+    { tipo: 'scelta', sez: 3, domanda: 'Conosci Marta? — Sì, ___ vedo ogni giorno.', opzioni: ['le', 'gli', 'la'], giusta: 2, nota: 'Vedere va sin preposición: pronombre directo.' },
+    { tipo: 'scelta', sez: 3, domanda: 'I miei amici? ___ telefono stasera.', opzioni: ['Li', 'Gli', 'Le'], giusta: 1, nota: 'Telefonare a: gli también vale para «a ellos».' },
+    { tipo: 'abbina', sez: 3, consegna: 'Unir cada frase con su versión con pronombre', coppie: [['Vedo Marco', 'Lo vedo'], ['Telefono a Marco', 'Gli telefono'], ['Chiamo Anna', 'La chiamo'], ['Scrivo ad Anna', 'Le scrivo'], ['Invito i colleghi', 'Li invito']] },
+    { tipo: 'completa', sez: 3, domanda: 'Saludo a Paola y le doy el libro.', frase: 'Saluto Paola e ___ do il libro.', risposte: ['le'] },
+    { tipo: 'scelta', sez: 4, domanda: 'Mio fratello? Non gli ___ i film romantici.', opzioni: ['piace', 'piacciono', 'piacciamo'], giusta: 1 },
+    { tipo: 'completa', sez: 4, domanda: 'Extraño a mi hermana.', frase: 'Mi ___ mia sorella.', risposte: ['manca'] },
+    { tipo: 'scelta', sez: 4, domanda: '«Ti serve una mano?» significa…', opzioni: ['¿Necesitas una mano?', '¿Te sirvo algo?', '¿Me das la mano?'], giusta: 0 },
+    { tipo: 'scelta', sez: 5, domanda: 'Signor Bianchi, ___ telefono domani mattina.', opzioni: ['gli', 'ti', 'Le'], giusta: 2, nota: 'Con usted siempre Le, también con un hombre.' },
+    { tipo: 'completa', sez: 5, domanda: 'Señora, ¿le gusta la ciudad?', frase: 'Signora, ___ piace la città?', risposte: ['Le', 'le'] },
+    { tipo: 'ordina', sez: 5, domanda: 'Profesora, ¿le puedo hacer una pregunta?', parole: ['Professoressa,', 'Le', 'posso', 'fare', 'una', 'domanda?'] },
+    { tipo: 'traduci', domanda: 'Le escribo un mensaje (a ella).', risposte: ['Le scrivo un messaggio.', 'Io le scrivo un messaggio.', 'Le mando un messaggio.', 'Le scrivo un sms.'] },
+    { tipo: 'traduci', domanda: 'Lo llamo por teléfono esta noche (a él).', risposte: ['Gli telefono stasera.', 'Stasera gli telefono.', 'Io gli telefono stasera.', 'Gli telefono questa sera.', 'Lo chiamo stasera.', 'Stasera lo chiamo.'] },
+    { tipo: 'traduci', domanda: 'No nos gusta el invierno.', risposte: ["Non ci piace l'inverno.", "A noi non piace l'inverno.", "L'inverno non ci piace."] },
+    { tipo: 'traduci', domanda: '¿Puedes darme tu número?', risposte: ['Puoi darmi il tuo numero?', 'Mi puoi dare il tuo numero?', 'Puoi darmi il tuo numero di telefono?', 'Mi puoi dare il tuo numero di telefono?', 'Mi dai il tuo numero?'] },
+    { tipo: 'carta', fronte: 'Lo llamo por teléfono (a él)', retro: 'Gli telefono' },
+    { tipo: 'carta', fronte: 'Le escribo (a ella)', retro: 'Le scrivo' },
+    { tipo: 'carta', fronte: 'Quiero decirte una cosa', retro: 'Voglio dirti una cosa · Ti voglio dire una cosa' },
+    { tipo: 'carta', fronte: 'Nos parece caro', retro: 'Ci sembra caro' },
+    { tipo: 'carta', fronte: 'Extraño a mis amigos', retro: 'Mi mancano i miei amici' },
+    { tipo: 'carta', fronte: '¿Necesitas ayuda?', retro: 'Ti serve aiuto?' },
+    { tipo: 'carta', fronte: 'Les respondo mañana (a ellos)', retro: 'Gli rispondo domani' },
+    { tipo: 'carta', fronte: 'Señora, le mando un mail', retro: 'Signora, Le mando una mail' },
+    { tipo: 'scrivi', domanda: 'Cuenta qué les regalas a tres o cuatro personas de tu familia para Navidad y por qué.', guida: ['A mia madre piace … : le regalo …', 'Mio padre … : gli regalo …', 'Ai miei nipoti … : gli regalo …'], modello: 'A mia madre piacciono i fiori: le regalo una pianta per il balcone. Mio padre legge molto, quindi gli regalo un libro di storia. A mia sorella serve una borsa nuova: le compro una borsa rossa. Ai miei nipoti piace giocare: gli regalo un pallone. Domani gli telefono e gli chiedo cosa vogliono mangiare a Natale.' },
+    { tipo: 'dialogo', domanda: 'Un amigo te pregunta por el cumpleaños de Chiara.', battute: [{ chi: 'Luca', it: 'Sabato è il compleanno di Chiara. Le hai telefonato?' }, { tu: 'No, pero le escribiste un mensaje', modello: 'No, ma le ho scritto un messaggio.' }, { chi: 'Luca', it: 'E cosa le regali?' }, { tu: 'Le regalas un libro, porque le gusta leer', modello: 'Le regalo un libro, perché le piace leggere.' }, { chi: 'Luca', it: 'Buona idea! Viene anche Paolo alla festa?' }, { tu: 'No lo sabes: lo llamas por teléfono esta noche', modello: 'Non lo so: gli telefono stasera.' }, { chi: 'Luca', it: 'Mi dici cosa ti risponde?' }, { tu: 'Sí, le mandas un mensaje mañana (a Luca)', modello: 'Sì, ti mando un messaggio domani.' }] }
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

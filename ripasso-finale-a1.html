@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ripasso finale A1 · Italiano</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main></main>
+<script>
+window.CAPITOLO = {
+  id: 'ripassoA1',
+  titolo: 'Ripasso finale A1',
+  sub: 'Repaso de todo el nivel A1, con tareas como las de un examen.',
+
+  impara: [
+    {
+      titolo: "Un'e-mail di Marta",
+      nota: 'Un texto para leer antes de practicar. Las primeras preguntas son sobre esto.',
+      voci: [
+        { emoji: '👋', it: 'Ciao Luca, come stai? Io sto bene.', es: 'Hola Luca, ¿cómo estás? Yo estoy bien.' },
+        { emoji: '🏙️', it: 'Adesso abito a Torino con mia sorella.', es: 'Ahora vivo en Turín con mi hermana.' },
+        { emoji: '👗', it: 'Lavoro in un negozio di vestiti dal lunedì al venerdì.', es: 'Trabajo en una tienda de ropa de lunes a viernes.' },
+        { emoji: '🕖', it: 'Il lavoro mi piace, ma finisco tardi: alle sette di sera.', es: 'El trabajo me gusta, pero termino tarde: a las siete de la tarde.' },
+        { emoji: '🏖️', it: 'Sabato scorso sono andata al mare con due amiche.', es: 'El sábado pasado fui al mar con dos amigas.' },
+        { emoji: '😴', it: 'Ieri invece sono restata a casa e ho dormito molto.', es: 'Ayer, en cambio, me quedé en casa y dormí mucho.' },
+        { emoji: '🚆', it: 'Vuoi venire a Torino il mese prossimo?', es: '¿Quieres venir a Turín el mes que viene?' },
+        { emoji: '🍕', it: 'Possiamo visitare il museo e mangiare una pizza insieme. A presto, Marta', es: 'Podemos visitar el museo y comer una pizza juntos. Hasta pronto, Marta' }
+      ]
+    },
+    {
+      titolo: 'In breve: gli articoli',
+      nota: 'El artículo depende del género y de cómo empieza la palabra.',
+      voci: [
+        { emoji: '📘', it: 'il libro · i libri', es: 'masculino delante de consonante' },
+        { emoji: '🎒', it: 'lo studente · gli studenti', es: 'masculino delante de s + consonante o z' },
+        { emoji: '🧑', it: "l'amico · gli amici", es: 'masculino delante de vocal' },
+        { emoji: '🏠', it: 'la casa · le case', es: 'femenino delante de consonante' },
+        { emoji: '👩', it: "l'amica · le amiche", es: 'femenino delante de vocal' },
+        { emoji: '1️⃣', it: "un libro · uno zaino · una casa · un'amica", es: 'un, una' },
+        { emoji: '👪', it: 'mio padre · i miei genitori', es: 'familiar en singular: posesivo sin artículo' }
+      ]
+    },
+    {
+      titolo: 'In breve: i verbi',
+      voci: [
+        { emoji: '🙂', it: 'essere: sono, sei, è, siamo, siete, sono', es: 'ser, estar' },
+        { emoji: '🤲', it: 'avere: ho, hai, ha, abbiamo, avete, hanno', es: 'tener' },
+        { emoji: '🗣️', it: 'parlo · prendo · dormo', es: 'el presente: verbos en -are, -ere, -ire' },
+        { emoji: '🛏️', it: 'mi alzo · ti alzi · si alza', es: 'los reflexivos: el pronombre va delante' },
+        { emoji: '🔑', it: 'posso · devo · voglio + infinito', es: 'puedo · tengo que · quiero + infinitivo' },
+        { emoji: '❤️', it: 'mi piace il mare · mi piacciono i gatti', es: 'piace con singular, piacciono con plural' },
+        { emoji: '☝️', it: 'Apri! · Non aprire!', es: 'el imperativo de tú: el negativo va con infinitivo' },
+        { emoji: '⏪', it: 'ho mangiato · sono andato · sono andata', es: 'el passato prossimo con avere o con essere' }
+      ],
+      avviso: 'con essere el participio concuerda: Marta è andata, i ragazzi sono andati.'
+    },
+    {
+      titolo: 'In breve: le domande',
+      voci: [
+        { emoji: '🧑', it: 'Chi è?', es: '¿Quién es?' },
+        { emoji: '❓', it: 'Che cosa fai?', es: '¿Qué haces?' },
+        { emoji: '📍', it: 'Dove abiti?', es: '¿Dónde vives?' },
+        { emoji: '🌍', it: 'Di dove sei?', es: '¿De dónde eres?' },
+        { emoji: '📅', it: 'Quando parti?', es: '¿Cuándo sales de viaje?' },
+        { emoji: '🙂', it: 'Come stai?', es: '¿Cómo estás?' },
+        { emoji: '🤔', it: 'Perché studi italiano?', es: '¿Por qué estudias italiano?' },
+        { emoji: '💶', it: 'Quanto costa?', es: '¿Cuánto cuesta?' },
+        { emoji: '🎂', it: 'Quanti anni hai?', es: '¿Cuántos años tienes?' },
+        { emoji: '🕒', it: 'A che ora comincia?', es: '¿A qué hora empieza?' },
+        { emoji: '💼', it: 'Che lavoro fai?', es: '¿En qué trabajas?' }
+      ],
+      avviso: 'perché sirve para preguntar y para responder: Perché studi italiano? Perché mi piace.'
+    },
+    {
+      titolo: 'In breve: da non dimenticare',
+      nota: 'Las trampas más comunes para quien habla español.',
+      voci: [
+        { emoji: '🏠', it: "C'è un letto · Ci sono due letti", es: "c'è con singular, ci sono con plural" },
+        { emoji: '🕒', it: "È l'una · Sono le due", es: 'la hora: è solo con la una' },
+        { emoji: '🚫', it: 'Non lavoro mai la domenica', es: 'mai siempre con non delante del verbo' },
+        { emoji: '🗺️', it: 'Abito a Roma · Abito in Italia', es: 'a con ciudad, in con país' },
+        { emoji: '🌦️', it: "Fa freddo · C'è il sole", es: 'el tiempo: fa para frío y calor, c\'è para el sol' },
+        { emoji: '☕', it: 'Vorrei un caffè, per favore', es: 'para pedir con cortesía: vorrei' },
+        { emoji: '🤕', it: 'Mi fa male la testa · Mi fanno male i piedi', es: 'me duele · me duelen' },
+        { emoji: '💼', it: 'Sono cameriere · Faccio il cameriere', es: 'la profesión: essere sin artículo, fare con artículo' }
+      ]
+    }
+  ],
+
+  esercizi: [
+    { tipo: 'scelta', consegna: 'Sobre el e-mail de Marta', domanda: 'Dove abita Marta adesso?', opzioni: ['A Roma', 'A Torino', 'Al mare'], giusta: 1 },
+    { tipo: 'scelta', consegna: 'Sobre el e-mail de Marta', domanda: 'Con chi abita?', opzioni: ['Con sua sorella', 'Con due amiche', 'Con Luca'], giusta: 0 },
+    { tipo: 'scelta', consegna: 'Sobre el e-mail de Marta', domanda: 'Dove lavora?', opzioni: ['In un museo', 'In una pizzeria', 'In un negozio di vestiti'], giusta: 2 },
+    { tipo: 'scelta', consegna: 'Sobre el e-mail de Marta', domanda: 'Cosa ha fatto sabato scorso?', opzioni: ['È andata al mare', 'È restata a casa', 'Ha visitato il museo'], giusta: 0 },
+    { tipo: 'scelta', consegna: 'Entender un cartel', domanda: '¿Qué significa «Vietato fumare»?', opzioni: ['Zona de fumadores', 'Prohibido fumar', 'Venta de cigarrillos'], giusta: 1 },
+    { tipo: 'scelta', consegna: 'Entender un cartel', domanda: 'En la puerta de una tienda: «Chiuso per ferie dal 10 al 20 agosto». ¿Qué significa?', opzioni: ['Hay rebajas del 10 al 20 de agosto', 'La tienda abre solo en agosto', 'La tienda está cerrada por vacaciones'], giusta: 2 },
+    { tipo: 'scelta', consegna: 'Entender un cartel', domanda: '«Bar Roma: aperto dalle 7 alle 20. Chiuso la domenica.» ¿Cuándo no puedes tomar un café ahí?', opzioni: ['El domingo por la mañana', 'El lunes a las 8 de la mañana', 'El sábado a las 10 de la mañana'], giusta: 0 },
+    { tipo: 'scelta', consegna: 'Elegir la respuesta que tiene sentido', domanda: '— Di dove sei?', opzioni: ['Ho due fratelli.', 'Sono argentino, di Rosario.', 'Sto bene, grazie.'], giusta: 1 },
+    { tipo: 'scelta', consegna: 'Elegir la respuesta que tiene sentido', domanda: '— Quanto costa questa maglietta?', opzioni: ['Alle venti.', "Ha vent'anni.", 'Venti euro.'], giusta: 2 },
+    { tipo: 'scelta', consegna: 'Elegir la respuesta que tiene sentido', domanda: '— Vuoi venire al cinema stasera?', opzioni: ['Sì, volentieri! A che ora?', 'Di niente.', 'Ho trentadue anni.'], giusta: 0 },
+    { tipo: 'scelta', domanda: '___ studenti sono in classe.', opzioni: ['I', 'Gli', 'Le'], giusta: 1, nota: 'Delante de s + consonante: lo studente, gli studenti.' },
+    { tipo: 'completa', domanda: 'Mis padres viven en Italia.', frase: 'I miei genitori abitano ___ Italia.', risposte: ['in'] },
+    { tipo: 'completa', domanda: 'alzarsi → io', frase: 'La mattina mi ___ alle sette.', risposte: ['alzo'] },
+    { tipo: 'scelta', domanda: 'Mi ___ i film italiani.', opzioni: ['piace', 'piaccio', 'piacciono'], giusta: 2 },
+    { tipo: 'scelta', domanda: 'Ieri Anna ___ a Milano.', opzioni: ['è andata', 'ha andato', 'è andato'], giusta: 0 },
+    { tipo: 'scelta', domanda: 'Stasera io non ___ uscire: devo studiare.', opzioni: ['possono', 'posso', 'potere'], giusta: 1 },
+    { tipo: 'ordina', domanda: 'Quisiera un café y un vaso de agua.', parole: ['Vorrei', 'un', 'caffè', 'e', 'un', 'bicchiere', "d'acqua."] },
+    { tipo: 'ordina', domanda: '¿A qué hora empieza la clase?', parole: ['A', 'che', 'ora', 'comincia', 'la', 'lezione?'] },
+    { tipo: 'abbina', consegna: 'Unir cada pregunta con su respuesta', coppie: [['Come ti chiami?', 'Mi chiamo Sara'], ['Quanti anni hai?', 'Ventotto'], ['Che lavoro fai?', 'Faccio la cuoca'], ['Che ore sono?', 'Sono le dieci'], ['Dove abiti?', 'A Napoli']] },
+    { tipo: 'traduci', domanda: 'Me llamo Ana y tengo treinta años.', risposte: ["Mi chiamo Ana e ho trent'anni.", 'Mi chiamo Ana e ho trenta anni.', 'Mi chiamo Ana e ho 30 anni.', "Mi chiamo Anna e ho trent'anni.", 'Mi chiamo Anna e ho trenta anni.', 'Mi chiamo Anna e ho 30 anni.', "Mi chiamo Ana ed ho trent'anni.", "Io mi chiamo Ana e ho trent'anni."] },
+    { tipo: 'traduci', domanda: 'Ayer fui al supermercado.', risposte: ['Ieri sono andato al supermercato.', 'Ieri sono andata al supermercato.', 'Sono andato al supermercato ieri.', 'Sono andata al supermercato ieri.', 'Ieri sono stato al supermercato.', 'Ieri sono stata al supermercato.'] },
+    { tipo: 'traduci', domanda: 'Hoy no puedo salir porque tengo que trabajar.', risposte: ['Oggi non posso uscire perché devo lavorare.', 'Non posso uscire oggi perché devo lavorare.', 'Oggi io non posso uscire perché devo lavorare.'] },
+    { tipo: 'carta', fronte: '¿De dónde eres?', retro: 'Di dove sei?' },
+    { tipo: 'carta', fronte: 'Quisiera un café, por favor', retro: 'Vorrei un caffè, per favore' },
+    { tipo: 'carta', fronte: 'mis padres', retro: 'i miei genitori' },
+    { tipo: 'carta', fronte: 'Me gustan los gatos', retro: 'Mi piacciono i gatti' },
+    { tipo: 'carta', fronte: '¡No abras la puerta! (tú)', retro: 'Non aprire la porta!' },
+    { tipo: 'carta', fronte: 'Ayer me quedé en casa', retro: 'Ieri sono restato a casa · sono restata a casa' },
+    { tipo: 'carta', fronte: '¿Quieres venir al cine?', retro: 'Vuoi venire al cinema?' },
+    { tipo: 'scrivi', domanda: 'Responde el e-mail de Marta: cuenta cómo estás, qué hiciste el fin de semana y si puedes ir a Turín.', modello: 'Ciao Marta, grazie per la tua e-mail! Io sto bene. Lavoro molto, ma il mio lavoro mi piace. Sabato scorso sono andata a una festa e domenica ho dormito fino a tardi. Il mese prossimo posso venire a Torino: voglio visitare il museo e mangiare una pizza con te. A presto!' },
+    { tipo: 'dialogo', domanda: 'Primer día en una escuela de italiano en Roma.', battute: [{ chi: 'Paolo', it: 'Ciao! Come ti chiami e di dove sei?' }, { tu: 'Preséntate', modello: 'Ciao, mi chiamo Marta e sono argentina.' }, { chi: 'Paolo', it: 'Da quanto tempo sei a Roma?' }, { tu: 'Desde hace dos semanas', modello: 'Sono a Roma da due settimane.' }, { chi: 'Paolo', it: 'Che lavoro fai?' }, { tu: 'Di tu trabajo', modello: "Faccio l'insegnante, ma adesso studio l'italiano." }, { chi: 'Paolo', it: 'Cosa hai fatto ieri?' }, { tu: 'Cuenta dos cosas', modello: 'Ho visitato il centro e ho mangiato un gelato.' }, { chi: 'Paolo', it: 'Vuoi prendere un caffè dopo la lezione?' }, { tu: 'Acepta', modello: 'Sì, volentieri!' }] }
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cosa hai fatto ieri? · Italiano</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main></main>
+<script>
+window.CAPITOLO = {
+  id: 'passato',
+  titolo: 'Cosa hai fatto ieri?',
+  sub: 'Contar lo que pasó: el passato prossimo con avere y con essere.',
+
+  impara: [
+    {
+      titolo: 'Il passato prossimo con avere',
+      nota: 'Presente de avere + participio. El participio se forma así: -are → -ato, -ere → -uto, -ire → -ito.',
+      voci: [
+        { emoji: '🗣️', it: 'parlare → ho parlato', es: 'hablé, he hablado' },
+        { emoji: '🍝', it: 'mangiare → hai mangiato', es: 'comiste, has comido' },
+        { emoji: '💼', it: 'lavorare → ha lavorato', es: 'trabajó, ha trabajado' },
+        { emoji: '😴', it: 'dormire → abbiamo dormito', es: 'dormimos, hemos dormido' },
+        { emoji: '💡', it: 'capire → avete capito', es: 'ustedes entendieron, han entendido' },
+        { emoji: '🏷️', it: 'vendere → hanno venduto', es: 'vendieron, han vendido' },
+        { emoji: '📩', it: 'ricevere → ho ricevuto', es: 'recibí, he recibido' }
+      ],
+      avviso: 'donde el español dice «comí», el italiano de todos los días dice ho mangiato. Sirve para «comí» y para «he comido».'
+    },
+    {
+      titolo: 'Il passato prossimo con essere',
+      nota: 'Los verbos de movimiento y de estado van con essere. El participio cambia como un adjetivo: -o, -a, -i, -e.',
+      voci: [
+        { emoji: '🚶', it: 'sono andato · sono andata', es: 'fui (un hombre · una mujer)' },
+        { emoji: '👥', it: 'siamo andati · siamo andate', es: 'fuimos (nosotros · nosotras)' },
+        { emoji: '🛬', it: 'arrivare → sono arrivato · arrivata', es: 'llegué' },
+        { emoji: '🛫', it: 'partire → sono partito · partita', es: 'partí, salí de viaje' },
+        { emoji: '🏠', it: 'tornare → sono tornato · tornata', es: 'volví' },
+        { emoji: '➡️', it: 'entrare → sono entrato · entrata', es: 'entré' },
+        { emoji: '🚪', it: 'uscire → sono uscito · uscita', es: 'salí' },
+        { emoji: '🛋️', it: 'restare → sono restato · restata', es: 'me quedé' },
+        { emoji: '📍', it: 'essere, stare → sono stato · stata', es: 'fui, estuve' },
+        { emoji: '👋', it: 'venire → sono venuto · venuta', es: 'vine (participio irregular)' },
+        { emoji: '👶', it: 'nascere → sono nato · nata', es: 'nací (participio irregular)' }
+      ],
+      avviso: 'en español es «he ido», con haber. En italiano nunca «ho andato»: sono andato, sono andata.'
+    },
+    {
+      titolo: 'Participi irregolari',
+      nota: 'Los más comunes. Todos estos van con avere.',
+      voci: [
+        { emoji: '🛠️', it: 'fare → ho fatto', es: 'hice' },
+        { emoji: '💬', it: 'dire → ho detto', es: 'dije' },
+        { emoji: '📖', it: 'leggere → ho letto', es: 'leí' },
+        { emoji: '✏️', it: 'scrivere → ho scritto', es: 'escribí' },
+        { emoji: '👀', it: 'vedere → ho visto', es: 'vi' },
+        { emoji: '🚌', it: 'prendere → ho preso', es: 'tomé' },
+        { emoji: '🥤', it: 'bere → ho bevuto', es: 'bebí, tomé' },
+        { emoji: '📦', it: 'mettere → ho messo', es: 'puse' },
+        { emoji: '🚪', it: 'aprire → ho aperto', es: 'abrí' },
+        { emoji: '🔒', it: 'chiudere → ho chiuso', es: 'cerré' }
+      ]
+    },
+    {
+      titolo: 'Quando?',
+      voci: [
+        { emoji: '📅', it: 'ieri', es: 'ayer' },
+        { emoji: '🌙', it: 'ieri sera', es: 'anoche, ayer por la noche' },
+        { emoji: '🌅', it: 'stamattina', es: 'esta mañana' },
+        { emoji: '🗓️', it: 'la settimana scorsa', es: 'la semana pasada' },
+        { emoji: '🗓️', it: 'il mese scorso', es: 'el mes pasado' },
+        { emoji: '🗓️', it: "l'anno scorso", es: 'el año pasado' },
+        { emoji: '⏪', it: 'due giorni fa', es: 'hace dos días' },
+        { emoji: '📆', it: 'sabato scorso', es: 'el sábado pasado' }
+      ],
+      avviso: 'fa va después del tiempo: due giorni fa, un anno fa. Es al revés que «hace dos días».'
+    },
+    {
+      titolo: 'Domande e negazioni',
+      nota: 'Non va delante del auxiliar. Mai va entre el auxiliar y el participio.',
+      voci: [
+        { emoji: '❓', it: 'Cosa hai fatto ieri?', es: '¿Qué hiciste ayer?' },
+        { emoji: '❓', it: 'Dove sei andato? · Dove sei andata?', es: '¿Adónde fuiste?' },
+        { emoji: '🚫', it: 'Non ho mangiato', es: 'No comí' },
+        { emoji: '🚫', it: 'Non sono uscito · Non sono uscita', es: 'No salí' },
+        { emoji: '🏛️', it: 'Non ho mai visto Roma', es: 'Nunca vi Roma' },
+        { emoji: '🇮🇹', it: 'Non sono mai stato in Italia · mai stata', es: 'Nunca estuve en Italia' }
+      ]
+    }
+  ],
+
+  esercizi: [
+    { tipo: 'abbina', consegna: 'Unir cada verbo con su participio', coppie: [['parlare', 'parlato'], ['vendere', 'venduto'], ['dormire', 'dormito'], ['fare', 'fatto'], ['vedere', 'visto']] },
+    { tipo: 'scelta', sez: 0, domanda: 'Ieri io ___ una pizza.', opzioni: ['sono mangiato', 'ho mangiato', 'mangiato'], giusta: 1 },
+    { tipo: 'scelta', sez: 1, domanda: 'Ieri Marco ___ al cinema.', opzioni: ['è andato', 'ha andato', 'è andata'], giusta: 0, nota: 'Andare va con essere, y Marco es masculino: è andato.' },
+    { tipo: 'completa', domanda: 'Ayer trabajé mucho.', frase: 'Ieri ___ lavorato molto.', risposte: ['ho'] },
+    { tipo: 'completa', domanda: 'Anna llegó a las ocho.', frase: 'Anna è ___ alle otto.', risposte: ['arrivata'] },
+    { tipo: 'scelta', domanda: 'Maria e Giulia ___ a casa.', opzioni: ['sono tornati', 'hanno tornato', 'sono tornate'], giusta: 2, nota: 'Dos mujeres: participio en -e.' },
+    { tipo: 'scelta', domanda: 'El participio de «scrivere» es…', opzioni: ['scritto', 'scrivuto', 'scrivato'], giusta: 0 },
+    { tipo: 'completa', domanda: 'leggere → participio', frase: 'Ieri sera ho ___ un libro.', risposte: ['letto'] },
+    { tipo: 'ordina', domanda: 'Hace dos días fuimos a Roma.', parole: ['Due', 'giorni', 'fa', 'siamo', 'andati', 'a', 'Roma.'] },
+    { tipo: 'scelta', domanda: '«Due giorni fa» significa…', opzioni: ['en dos días', 'hace dos días', 'cada dos días'], giusta: 1 },
+    { tipo: 'abbina', consegna: 'Unir cada persona con su forma', coppie: [['io', 'ho capito'], ['tu', 'hai capito'], ['lei', 'ha capito'], ['noi', 'abbiamo capito'], ['loro', 'hanno capito']] },
+    { tipo: 'scelta', domanda: 'Noi ___ il treno delle otto.', opzioni: ['siamo presi', 'abbiamo prenduto', 'abbiamo preso'], giusta: 2 },
+    { tipo: 'completa', domanda: 'No vi la película.', frase: 'Non ho ___ il film.', risposte: ['visto', 'veduto'] },
+    { tipo: 'scelta', domanda: 'Io ___ in Argentina. (nascere)', opzioni: ['sono nato', 'ho nato', 'sono nasciuto'], giusta: 0 },
+    { tipo: 'ordina', domanda: 'Ayer no salí de casa.', parole: ['Ieri', 'non', 'sono', 'uscito', 'di', 'casa.'] },
+    { tipo: 'scelta', domanda: 'Cosa ___ ieri sera? (tu, fare)', opzioni: ['sei fatto', 'hai fatto', 'hai fato'], giusta: 1 },
+    { tipo: 'scelta', consegna: 'Elegir la respuesta que tiene sentido', domanda: '— Dove sei stata sabato scorso?', opzioni: ['Domani vado al mare.', 'Sto bene, grazie.', 'Sono andata al mare.'], giusta: 2 },
+    { tipo: 'completa', domanda: 'Nunca comí sushi.', frase: 'Non ho ___ mangiato il sushi.', risposte: ['mai'] },
+    { tipo: 'traduci', domanda: 'Ayer comí una pizza.', risposte: ['Ieri ho mangiato una pizza.', 'Ho mangiato una pizza ieri.', 'Ieri io ho mangiato una pizza.'] },
+    { tipo: 'traduci', domanda: 'El sábado pasado fui al cine.', risposte: ['Sabato scorso sono andato al cinema.', 'Sabato scorso sono andata al cinema.', 'Sabato scorso sono stato al cinema.', 'Sabato scorso sono stata al cinema.', 'Lo scorso sabato sono andato al cinema.', 'Lo scorso sabato sono andata al cinema.', 'Sono andato al cinema sabato scorso.', 'Sono andata al cinema sabato scorso.'] },
+    { tipo: 'traduci', domanda: '¿Qué hiciste ayer?', risposte: ['Cosa hai fatto ieri?', 'Che cosa hai fatto ieri?', 'Che hai fatto ieri?', 'Ieri cosa hai fatto?', 'Ieri che cosa hai fatto?'] },
+    { tipo: 'carta', fronte: 'Fui (un hombre)', retro: 'Sono andato' },
+    { tipo: 'carta', fronte: 'Fuimos (nosotras)', retro: 'Siamo andate' },
+    { tipo: 'carta', fronte: 'Hice', retro: 'Ho fatto' },
+    { tipo: 'carta', fronte: 'Vi', retro: 'Ho visto' },
+    { tipo: 'carta', fronte: 'el año pasado', retro: "l'anno scorso" },
+    { tipo: 'carta', fronte: 'hace dos días', retro: 'due giorni fa' },
+    { tipo: 'carta', fronte: 'Nunca estuve en Italia', retro: 'Non sono mai stato in Italia · mai stata' },
+    { tipo: 'scrivi', domanda: 'Cuenta qué hiciste ayer o el fin de semana pasado.', guida: ['Sono andato / andata …', 'Ho mangiato …', 'Ho visto …'], modello: "Sabato scorso sono andata al mercato e ho comprato frutta e verdura. Poi ho mangiato con un'amica. La sera abbiamo visto un film. Domenica sono restata a casa e ho dormito molto." },
+    { tipo: 'dialogo', domanda: 'Un amigo te pregunta por anoche.', battute: [{ chi: 'Luca', it: 'Cosa hai fatto ieri sera?' }, { tu: 'Fuiste al cine con un amigo', modello: 'Sono andato (andata) al cinema con un amico.' }, { chi: 'Luca', it: 'Che film avete visto?' }, { tu: 'Una película italiana', modello: 'Abbiamo visto un film italiano.' }, { chi: 'Luca', it: 'E dopo?' }, { tu: 'Comieron una pizza', modello: 'Dopo abbiamo mangiato una pizza.' }, { chi: 'Luca', it: 'A che ora siete tornati a casa?' }, { tu: 'A medianoche', modello: 'Siamo tornati a mezzanotte.' }] }
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gli interrogativi · Italiano</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main></main>
+<script>
+window.CAPITOLO = {
+  id: 'interrogativi',
+  titolo: 'Gli interrogativi',
+  sub: 'Quién, qué, cómo, dónde, cuándo, por qué y cuánto: cómo hacer preguntas y responderlas.',
+
+  impara: [
+    {
+      titolo: 'Chi, che cosa, come, dove',
+      voci: [
+        { emoji: '🧑', it: 'Chi?', es: '¿Quién? ¿Quiénes?' },
+        { emoji: '🧑', it: 'Chi è?', es: '¿Quién es?' },
+        { emoji: '📦', it: 'Che cosa? · Cosa? · Che?', es: '¿Qué? (las tres formas valen)' },
+        { emoji: '📦', it: "Che cos'è?", es: '¿Qué es?' },
+        { emoji: '🙂', it: 'Come?', es: '¿Cómo?' },
+        { emoji: '🙂', it: 'Come ti chiami?', es: '¿Cómo te llamas?' },
+        { emoji: '🏙️', it: "Com'è Roma?", es: '¿Cómo es Roma?' },
+        { emoji: '📍', it: 'Dove?', es: '¿Dónde?' },
+        { emoji: '🏠', it: 'Dove abiti?', es: '¿Dónde vives?' },
+        { emoji: '🚻', it: "Dov'è il bagno?", es: '¿Dónde está el baño?' }
+      ],
+      avviso: 'chi se pronuncia «qui» y no cambia en plural: Chi è? ¿Quién es? · Chi sono? ¿Quiénes son?'
+    },
+    {
+      titolo: 'Quando e perché',
+      nota: 'Perché sirve para preguntar y para responder: es «por qué» y «porque» a la vez.',
+      voci: [
+        { emoji: '📅', it: 'Quando?', es: '¿Cuándo?' },
+        { emoji: '📅', it: 'Quando è la lezione?', es: '¿Cuándo es la clase?' },
+        { emoji: '🤔', it: 'Perché?', es: '¿Por qué?' },
+        { emoji: '🤔', it: 'Perché parli italiano?', es: '¿Por qué hablas italiano?' },
+        { emoji: '💬', it: 'Perché ho amici italiani', es: 'Porque tengo amigos italianos' },
+        { emoji: '🕘', it: 'A che ora?', es: '¿A qué hora?' },
+        { emoji: '🕘', it: 'A che ora è la lezione?', es: '¿A qué hora es la clase?' }
+      ],
+      avviso: 'perché se escribe siempre en una sola palabra y con acento, en la pregunta y en la respuesta.'
+    },
+    {
+      titolo: 'Quanto e quale',
+      nota: 'Quanto concuerda con el sustantivo, como «cuánto» en español. Quale solo cambia en plural: quali.',
+      voci: [
+        { emoji: '🔢', it: 'quanto · quanta', es: 'cuánto · cuánta' },
+        { emoji: '🔢', it: 'quanti · quante', es: 'cuántos · cuántas' },
+        { emoji: '🎂', it: 'Quanti anni hai?', es: '¿Cuántos años tienes?' },
+        { emoji: '🗣️', it: 'Quante lingue parli?', es: '¿Cuántos idiomas hablas?' },
+        { emoji: '💶', it: 'Quanto costa?', es: '¿Cuánto cuesta?' },
+        { emoji: '👉', it: 'quale · quali', es: 'cuál, qué · cuáles, qué' },
+        { emoji: '🗣️', it: 'Quali lingue parli?', es: '¿Qué idiomas hablas?' },
+        { emoji: '📱', it: 'Qual è il tuo numero di telefono?', es: '¿Cuál es tu número de teléfono?' },
+        { emoji: '🇮🇹', it: "Qual è la capitale d'Italia?", es: '¿Cuál es la capital de Italia?' }
+      ],
+      avviso: 'delante de è, quale pierde la e y se escribe qual è, sin apóstrofo.'
+    },
+    {
+      titolo: 'Con le preposizioni',
+      nota: 'La preposición va delante del interrogativo, igual que en español.',
+      voci: [
+        { emoji: '🌍', it: 'Di dove sei?', es: '¿De dónde eres?' },
+        { emoji: '🌍', it: "Di dov'è Marco?", es: '¿De dónde es Marco?' },
+        { emoji: '👥', it: 'Con chi abiti?', es: '¿Con quién vives?' },
+        { emoji: '📖', it: 'Di chi è il libro?', es: '¿De quién es el libro?' },
+        { emoji: '🏙️', it: 'In quale città abiti?', es: '¿En qué ciudad vives?' }
+      ]
+    },
+    {
+      titolo: 'Domande sì / no',
+      nota: 'La pregunta tiene las mismas palabras y el mismo orden que la afirmación: cambia solo la entonación, que sube al final. Al escribir, un solo signo ? al final.',
+      voci: [
+        { emoji: '💬', it: 'Sei italiano.', es: 'Eres italiano.' },
+        { emoji: '❓', it: 'Sei italiano?', es: '¿Eres italiano?' },
+        { emoji: '❓', it: 'Parli spagnolo?', es: '¿Hablas español?' },
+        { emoji: '✅', it: 'Sì, parlo spagnolo', es: 'Sí, hablo español' },
+        { emoji: '🚫', it: 'No, non parlo spagnolo', es: 'No, no hablo español' },
+        { emoji: '❓', it: 'Abiti a Roma?', es: '¿Vives en Roma?' },
+        { emoji: '🚫', it: 'No, abito a Milano', es: 'No, vivo en Milán' },
+        { emoji: '❓', it: 'Hai fratelli?', es: '¿Tienes hermanos?' }
+      ],
+      avviso: 'para negar se pone non delante del verbo: No, non sono italiano. El primer no responde y el non niega.'
+    },
+    {
+      titolo: 'Domande per conoscersi',
+      voci: [
+        { emoji: '🙂', it: 'Come ti chiami?', es: '¿Cómo te llamas?' },
+        { emoji: '🎂', it: 'Quanti anni hai?', es: '¿Cuántos años tienes?' },
+        { emoji: '🌍', it: 'Di dove sei?', es: '¿De dónde eres?' },
+        { emoji: '🏠', it: 'Dove abiti?', es: '¿Dónde vives?' },
+        { emoji: '💼', it: 'Che lavoro fai?', es: '¿De qué trabajas?' },
+        { emoji: '🗣️', it: 'Che lingue parli?', es: '¿Qué idiomas hablas?' },
+        { emoji: '👉', it: 'E tu?', es: '¿Y tú?' }
+      ]
+    }
+  ],
+
+  esercizi: [
+    { tipo: 'abbina', coppie: [['Chi?', '¿Quién?'], ['Dove?', '¿Dónde?'], ['Quando?', '¿Cuándo?'], ['Come?', '¿Cómo?'], ['Perché?', '¿Por qué?']] },
+    { tipo: 'scelta', domanda: '___ ti chiami?', opzioni: ['Come', 'Chi', 'Quale'], giusta: 0 },
+    { tipo: 'scelta', domanda: '___ anni hai?', opzioni: ['Quanti', 'Quante', 'Quanto'], giusta: 0, nota: 'Anni es masculino plural: quanti.' },
+    { tipo: 'scelta', domanda: '— ___ abiti? — A Valencia.', opzioni: ['Dove', 'Quando', 'Chi'], giusta: 0 },
+    { tipo: 'scelta', consegna: 'Elegir la respuesta que tiene sentido', domanda: '— Di dove sei?', opzioni: ['Sono di Lima.', "Ho vent'anni.", 'Mi chiamo Sara.'], giusta: 0 },
+    { tipo: 'completa', domanda: '¿Quién es?', frase: '___ è?', risposte: ['Chi'] },
+    { tipo: 'completa', domanda: '¿Cuántos idiomas hablas?', frase: '___ lingue parli?', risposte: ['Quante'], nota: 'Lingue es femenino plural: quante.' },
+    { tipo: 'completa', domanda: '¿Por qué hablas italiano?', frase: '___ parli italiano?', risposte: ['Perché'] },
+    { tipo: 'scelta', domanda: '«Perché» significa…', opzioni: ['por qué y también porque', 'solo por qué', 'cuándo'], giusta: 0 },
+    { tipo: 'scelta', domanda: '¿Cuál está bien escrita?', opzioni: ['Qual è il tuo numero?', "Qual'è il tuo numero?", 'Cual è il tuo numero?'], giusta: 0, nota: 'Qual è va sin apóstrofo.' },
+    { tipo: 'scelta', domanda: '— ___ è il libro? — È di Anna.', opzioni: ['Di chi', 'Con chi', 'Quando'], giusta: 0 },
+    { tipo: 'scelta', consegna: 'Elegir la respuesta que tiene sentido', domanda: '— Parli spagnolo?', opzioni: ['Sì, parlo spagnolo.', 'No, non ho fratelli.', "Ho trent'anni."], giusta: 0 },
+    { tipo: 'scelta', domanda: '«¿Tienes hermanos?» en italiano se escribe…', opzioni: ['Hai fratelli?', '¿Hai fratelli?', 'Fai hai fratelli?'], giusta: 0, nota: 'Mismo orden que la afirmación, y sin ¿ al principio.' },
+    { tipo: 'ordina', domanda: '¿En qué ciudad vives?', parole: ['In', 'quale', 'città', 'abiti?'] },
+    { tipo: 'ordina', domanda: 'No, no soy italiano.', parole: ['No,', 'non', 'sono', 'italiano.'] },
+    { tipo: 'abbina', consegna: 'Unir cada pregunta con su respuesta', coppie: [['Come ti chiami?', 'Mi chiamo Luca.'], ['Quanti anni hai?', "Ho vent'anni."], ['Dove abiti?', 'Abito a Torino.'], ['Che lavoro fai?', 'Sono medico.'], ['Di dove sei?', 'Sono di Napoli.']] },
+    { tipo: 'completa', domanda: '¿Dónde está el baño?', frase: '___ il bagno?', risposte: ["Dov'è", 'Dove è'] },
+    { tipo: 'scelta', domanda: '«A che ora?» pregunta por…', opzioni: ['la hora', 'el lugar', 'el motivo'], giusta: 0 },
+    { tipo: 'traduci', domanda: '¿Dónde vives?', risposte: ['Dove abiti?', 'Tu dove abiti?', 'Dove abiti tu?', 'E tu dove abiti?', 'Dove vivi?', 'Tu dove vivi?', 'Dove vivi tu?'] },
+    { tipo: 'traduci', domanda: '¿De qué trabajas?', risposte: ['Che lavoro fai?', 'Tu che lavoro fai?', 'Che lavoro fai tu?', 'Cosa fai di lavoro?', 'Che cosa fai di lavoro?', 'Che fai di lavoro?'] },
+    { tipo: 'traduci', domanda: '¿Qué idiomas hablas?', risposte: ['Che lingue parli?', 'Quali lingue parli?', 'Tu che lingue parli?', 'Tu quali lingue parli?', 'Che lingue parli tu?', 'Quali lingue parli tu?'] },
+    { tipo: 'carta', fronte: '¿Quién es?', retro: 'Chi è?' },
+    { tipo: 'carta', fronte: '¿Qué es?', retro: "Che cos'è?" },
+    { tipo: 'carta', fronte: '¿Por qué?', retro: 'Perché?' },
+    { tipo: 'carta', fronte: '¿De dónde eres?', retro: 'Di dove sei?' },
+    { tipo: 'carta', fronte: '¿Con quién vives?', retro: 'Con chi abiti?' },
+    { tipo: 'carta', fronte: '¿Cuál es tu número?', retro: 'Qual è il tuo numero?' },
+    { tipo: 'carta', fronte: '¿Cuánto cuesta?', retro: 'Quanto costa?' },
+    { tipo: 'scrivi', domanda: 'Escribe cinco preguntas para conocer a un compañero nuevo.', modello: "Come ti chiami? Di dove sei? Dove abiti? Quanti anni hai? Che lavoro fai? Perché studi l'italiano?" },
+    { tipo: 'dialogo', domanda: 'Ahora preguntas tú: haz la pregunta que corresponde a cada respuesta de Sara.', battute: [{ tu: 'Pregunta el nombre', modello: 'Come ti chiami?' }, { chi: 'Sara', it: 'Mi chiamo Sara.' }, { tu: 'Pregunta de dónde es', modello: 'Di dove sei?' }, { chi: 'Sara', it: 'Sono di Napoli.' }, { tu: 'Pregunta dónde vive', modello: 'Dove abiti?' }, { chi: 'Sara', it: 'Abito a Torino.' }, { tu: 'Pregunta por qué vive en Turín', modello: 'Perché abiti a Torino?' }, { chi: 'Sara', it: 'Perché lavoro qui.' }] }
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ripasso finale A2 · Italiano</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main></main>
+<script>
+window.CAPITOLO = {
+  id: 'ripassoA2',
+  titolo: 'Ripasso finale A2',
+  sub: 'Repaso de todo el nivel A2, con tareas como las de un examen.',
+
+  impara: [
+    {
+      titolo: 'Una cartolina da Napoli',
+      stile: 'frasi',
+      nota: 'Un texto para leer antes de practicar. Las primeras preguntas son sobre esta postal.',
+      voci: [
+        { it: 'Cara Giulia, sono a Napoli in vacanza con mia cugina Sara.', es: 'Querida Giulia: estoy en Nápoles de vacaciones con mi prima Sara.' },
+        { it: 'Siamo arrivate lunedì con il treno delle nove.', es: 'Llegamos el lunes con el tren de las nueve.' },
+        { it: "L'albergo è piccolo ma pulito, ed è vicino al mare.", es: 'El hotel es pequeño pero limpio, y está cerca del mar.' },
+        { it: 'Ieri faceva molto caldo, quindi siamo andate in spiaggia.', es: 'Ayer hacía mucho calor, así que fuimos a la playa.' },
+        { it: 'Mentre facevamo il bagno, è arrivato un temporale!', es: 'Mientras nos bañábamos, ¡llegó una tormenta!' },
+        { it: 'La sera abbiamo mangiato una pizza: qui si mangia bene e si spende poco.', es: 'A la noche comimos una pizza: aquí se come bien y se gasta poco.' },
+        { it: "Domani, se c'è il sole, visitiamo Pompei.", es: 'Mañana, si hay sol, visitamos Pompeya.' },
+        { it: 'Torno a Milano domenica sera. Un abbraccio, Elena', es: 'Vuelvo a Milán el domingo a la noche. Un abrazo, Elena' }
+      ]
+    },
+    {
+      titolo: 'In breve: preposizioni e pronomi',
+      stile: 'regole',
+      nota: 'La preposición se une con el artículo. Y lo, la, li, le reemplazan a la cosa de la que ya se habló.',
+      voci: [
+        { it: 'a + il → al · di + la → della', es: 'al · de la' },
+        { it: 'da + il → dal · in + la → nella · su + il → sul', es: 'del, desde el · en la · sobre el' },
+        { it: 'Vado al mercato · Torno dalla stazione', es: 'Voy al mercado · Vuelvo de la estación' },
+        { it: 'il pane → lo compro', es: 'lo compro' },
+        { it: 'la pasta → la compro', es: 'la compro' },
+        { it: 'i pomodori → li compro', es: 'los compro' },
+        { it: 'le mele → le compro', es: 'las compro' },
+        { it: "Li ho comprati · Le ho comprate · L'ho comprata", es: 'Los compré · Las compré · La compré' }
+      ],
+      avviso: 'con avere el participio solo cambia cuando delante hay lo, la, li, le: ho comprato le mele, pero le ho comprate.'
+    },
+    {
+      titolo: 'In breve: il passato',
+      stile: 'regole',
+      nota: 'Passato prossimo para un hecho puntual y terminado. Imperfetto para describir, para hábitos y para lo que estaba pasando.',
+      voci: [
+        { it: 'ho fatto · ho detto · ho preso · ho visto', es: 'hice · dije · tomé · vi' },
+        { it: 'sono stato · sono venuto · sono rimasto', es: 'estuve · vine · me quedé' },
+        { it: 'Anna è partita · I ragazzi sono partiti', es: 'con essere el participio concuerda con el sujeto' },
+        { it: 'parlavo · prendevo · dormivo', es: 'hablaba · tomaba · dormía' },
+        { it: 'ero · avevo · facevo', es: 'era, estaba · tenía · hacía' },
+        { it: 'Ieri ho giocato a calcio.', es: 'Ayer jugué al fútbol. (hecho puntual)' },
+        { it: 'Da bambino giocavo a calcio.', es: 'De niño jugaba al fútbol. (hábito)' },
+        { it: 'Era tardi e pioveva.', es: 'Era tarde y llovía. (descripción)' },
+        { it: 'Mentre cucinavo, è arrivato Paolo.', es: 'Mientras cocinaba, llegó Paolo.' }
+      ],
+      avviso: 'después de mentre va el imperfetto. La acción que interrumpe va en passato prossimo.'
+    },
+    {
+      titolo: 'In breve: in viaggio',
+      stile: 'frasi',
+      voci: [
+        { it: 'Un biglietto di andata e ritorno per Firenze, per favore.', es: 'Un boleto, un billete, de ida y vuelta a Florencia, por favor.' },
+        { it: 'Da quale binario parte il treno?', es: '¿De qué andén sale el tren?' },
+        { it: 'Il treno è in ritardo di dieci minuti.', es: 'El tren tiene diez minutos de retraso.' },
+        { it: 'Devo cambiare a Bologna?', es: '¿Tengo que cambiar de tren en Bolonia?' },
+        { it: 'Il treno per Roma è in partenza dal binario 3.', es: 'El tren a Roma está por salir del andén 3.' },
+        { it: 'Vorrei prenotare una camera doppia per due notti.', es: 'Quisiera reservar una habitación doble por dos noches.' },
+        { it: 'La colazione è compresa nel prezzo?', es: '¿El desayuno está incluido en el precio?' },
+        { it: 'Cari saluti da Venezia! Un abbraccio e a presto.', es: '¡Saludos desde Venecia! Un abrazo y hasta pronto.' }
+      ],
+      avviso: 'camera es la habitación, no la cámara de fotos. Y binario es el andén o la vía.'
+    },
+    {
+      titolo: 'In breve: al ristorante e opinioni',
+      stile: 'frasi',
+      nota: 'Si + verbo en tercera persona para hablar en general. Secondo me para opinar, y los conectores para unir ideas.',
+      voci: [
+        { it: 'In Italia si cena verso le otto.', es: 'En Italia se cena a eso de las ocho.' },
+        { it: 'Vorrei prenotare un tavolo per due.', es: 'Quisiera reservar una mesa para dos.' },
+        { it: 'Il conto, per favore.', es: 'La cuenta, por favor.' },
+        { it: 'Secondo me, questo ristorante è troppo caro.', es: 'En mi opinión, este restaurante es demasiado caro.' },
+        { it: 'Io prendo il pesce; Marta, invece, prende la carne.', es: 'Yo pido pescado; Marta, en cambio, pide carne.' },
+        { it: 'Mi piace la cucina italiana, infatti mangio spesso la pasta.', es: 'Me gusta la cocina italiana; en efecto, como pasta seguido.' },
+        { it: "Non ho fame, quindi prendo solo un'insalata.", es: 'No tengo hambre, así que pido solo una ensalada.' },
+        { it: 'Non solo è buono, ma è anche economico.', es: 'No solo es rico, sino que también es barato.' }
+      ],
+      avviso: 'infatti confirma lo que se acaba de decir («en efecto»). No sirve para contradecir, como a veces «de hecho».'
+    },
+    {
+      titolo: 'In breve: frasi utili',
+      stile: 'frasi',
+      nota: 'Che para decir de quién o de qué hablas, se + presente para una condición, prima di + infinitivo, y las fórmulas para disculparse y pedir.',
+      voci: [
+        { it: 'La ragazza che parla con Luca è mia sorella.', es: 'La chica que habla con Luca es mi hermana.' },
+        { it: "Nella foto c'è un uomo che legge il giornale.", es: 'En la foto hay un hombre que lee el diario.' },
+        { it: 'Se piove, resto a casa.', es: 'Si llueve, me quedo en casa.' },
+        { it: 'Se vuoi, ti aiuto.', es: 'Si quieres, te ayudo.' },
+        { it: 'Prima di uscire, chiudo la finestra.', es: 'Antes de salir, cierro la ventana.' },
+        { it: "Scusa il ritardo! Ho perso l'autobus.", es: '¡Perdón por el retraso! Perdí el autobús.' },
+        { it: 'Mi dispiace, non posso venire.', es: 'Lo siento, no puedo ir.' },
+        { it: 'Mi può aiutare, per favore?', es: '¿Me puede ayudar, por favor?' },
+        { it: "Potrei avere un bicchiere d'acqua?", es: '¿Podría darme un vaso de agua?' }
+      ],
+      avviso: 'prima di va con infinitivo: prima di mangiare, prima di partire. Nunca con el verbo conjugado.'
+    },
+    {
+      titolo: 'In breve: lavoro, studio e salute',
+      stile: 'frasi',
+      voci: [
+        { it: 'primo · secondo · terzo · quarto · quinto', es: 'primero · segundo · tercero · cuarto · quinto' },
+        { it: "L'ufficio è al terzo piano.", es: 'La oficina está en el tercer piso.' },
+        { it: 'qualcuno · qualcosa · nessuno · niente', es: 'alguien · algo · nadie · nada' },
+        { it: 'ogni giorno · qualche volta · alcuni colleghi', es: 'cada día · alguna vez, a veces · algunos colegas' },
+        { it: "In ufficio non c'è nessuno.", es: 'En la oficina no hay nadie.' },
+        { it: 'Lunedì ho un colloquio di lavoro.', es: 'El lunes tengo una entrevista de trabajo.' },
+        { it: 'Ho mal di gola e la febbre.', es: 'Me duele la garganta y tengo fiebre.' },
+        { it: 'Vorrei qualcosa per la tosse.', es: 'Quisiera algo para la tos.' },
+        { it: 'Vorrei prendere un appuntamento per giovedì.', es: 'Quisiera pedir un turno, una cita, para el jueves.' },
+        { it: 'Deve compilare questo modulo e firmare qui.', es: 'Tiene que completar este formulario y firmar aquí.' }
+      ],
+      avviso: 'qualche y ogni van siempre con singular: qualche volta, ogni giorno. Alcuni, en cambio, va con plural: alcuni giorni.'
+    }
+  ],
+
+  esercizi: [
+    { tipo: 'scelta', sez: 0, consegna: 'Sobre la postal de Elena', domanda: 'Con chi è in vacanza Elena?', opzioni: ['Con Giulia', 'Con sua cugina', 'Da sola'], giusta: 1 },
+    { tipo: 'scelta', sez: 0, consegna: 'Sobre la postal de Elena', domanda: 'Perché ieri sono andate in spiaggia?', opzioni: ['Perché faceva molto caldo', 'Perché pioveva', "Perché l'albergo era chiuso"], giusta: 0 },
+    { tipo: 'scelta', sez: 0, consegna: 'Sobre la postal de Elena', domanda: "Cosa fanno domani, se c'è il sole?", opzioni: ['Tornano a Milano', 'Mangiano una pizza', 'Visitano Pompei'], giusta: 2 },
+    { tipo: 'completa', sez: 1, domanda: 'Las llaves están en el bolso.', frase: 'Le chiavi sono ___ borsa.', risposte: ['nella'] },
+    { tipo: 'scelta', sez: 1, domanda: '— Hai comprato le arance? — Sì, ___ al mercato.', opzioni: ['le ho comprate', 'li ho comprati', 'le ho comprato'], giusta: 0, nota: 'Con le delante, el participio va en femenino plural.' },
+    { tipo: 'scelta', sez: 1, domanda: 'Il supermercato è vicino ___ stazione.', opzioni: ['della', 'alla', 'nella'], giusta: 1, nota: 'Vicino a + la → vicino alla.' },
+    { tipo: 'scelta', sez: 2, domanda: 'Da piccola, Laura ___ sempre con le bambole.', opzioni: ['ha giocato', 'giocava', 'gioca'], giusta: 1, nota: 'Un hábito del pasado: imperfetto.' },
+    { tipo: 'completa', sez: 2, domanda: 'rimanere → participio (nosotros)', frase: 'Ieri sera siamo ___ a casa.', risposte: ['rimasti', 'rimaste'] },
+    { tipo: 'ordina', sez: 2, domanda: 'Mientras estudiaba, llegaron mis amigos.', parole: ['Mentre', 'studiavo,', 'sono', 'arrivati', 'i', 'miei', 'amici.'] },
+    { tipo: 'scelta', sez: 3, consegna: 'Entender un anuncio', domanda: '«Il treno regionale per Pisa viaggia con un ritardo di 20 minuti.» ¿Qué pasa?', opzioni: ['El tren a Pisa sale 20 minutos antes', 'El tren a Pisa llega 20 minutos tarde', 'El tren a Pisa fue cancelado'], giusta: 1 },
+    { tipo: 'scelta', sez: 3, consegna: 'Entender un cartel', domanda: 'En un hotel: «La colazione è servita dalle 7 alle 10. Si prega di lasciare la camera entro le 11.» ¿Qué tienes que hacer antes de las 11?', opzioni: ['Desayunar', 'Reservar otra noche', 'Dejar la habitación'], giusta: 2 },
+    { tipo: 'abbina', sez: 3, consegna: 'Unir cada pregunta con su respuesta', coppie: [['Da quale binario parte?', 'Dal binario 4'], ['Solo andata?', 'No, andata e ritorno'], ['Per quante notti?', 'Per tre notti'], ['La colazione è compresa?', 'Sì, è compresa nel prezzo'], ['A che ora arriva il treno?', 'Alle 18:40']] },
+    { tipo: 'scelta', sez: 4, domanda: 'In questo bar ___ un ottimo caffè.', opzioni: ['si beve', 'si bevono', 'beve si'], giusta: 0 },
+    { tipo: 'completa', sez: 4, domanda: 'Estoy cansado, así que me voy a dormir.', frase: 'Sono stanco, ___ vado a dormire.', risposte: ['quindi', 'perciò', 'allora', 'dunque', 'così'] },
+    { tipo: 'scelta', sez: 4, consegna: 'Elegir el conector', domanda: 'A Luca piace il mare; sua moglie, ___, preferisce la montagna.', opzioni: ['infatti', 'quindi', 'invece'], giusta: 2 },
+    { tipo: 'completa', sez: 5, domanda: 'Antes de salir, apaga la luz.', frase: '___ di uscire, spegni la luce.', risposte: ['Prima'] },
+    { tipo: 'ordina', sez: 5, domanda: 'El chico que trabaja aquí es mi primo.', parole: ['Il', 'ragazzo', 'che', 'lavora', 'qui', 'è', 'mio', 'cugino.'] },
+    { tipo: 'scelta', sez: 5, consegna: 'Elegir la respuesta que tiene sentido', domanda: '— Scusa il ritardo! Il treno è partito tardi.', opzioni: ['Volentieri, grazie.', 'Non fa niente, tranquillo.', 'Prego, si accomodi.'], giusta: 1 },
+    { tipo: 'abbina', sez: 6, consegna: 'Unir cada número con su ordinal', coppie: [['1º', 'primo'], ['2º', 'secondo'], ['3º', 'terzo'], ['4º', 'quarto'], ['5º', 'quinto']] },
+    { tipo: 'scelta', sez: 6, consegna: 'Entender un cartel', domanda: '«Studio medico: il dottore riceve solo su appuntamento, dal lunedì al giovedì.» ¿Qué significa?', opzioni: ['Puedes ir sin turno cualquier día', 'El doctor atiende solo los viernes', 'Tienes que pedir turno (cita) antes de ir'], giusta: 2 },
+    { tipo: 'completa', sez: 6, domanda: 'Hoy en la farmacia no hay nadie.', frase: "Oggi in farmacia non c'è ___.", risposte: ['nessuno'] },
+    { tipo: 'traduci', domanda: 'Cuando era niño, yo vivía en el campo.', risposte: ['Quando ero bambino abitavo in campagna.', 'Quando ero bambina abitavo in campagna.', 'Da bambino abitavo in campagna.', 'Da bambina abitavo in campagna.', 'Quando ero bambino vivevo in campagna.', 'Quando ero bambina vivevo in campagna.', 'Da bambino vivevo in campagna.', 'Da bambina vivevo in campagna.'] },
+    { tipo: 'traduci', domanda: 'Si hace frío, me quedo en casa.', risposte: ['Se fa freddo, resto a casa.', 'Se fa freddo, rimango a casa.', 'Se fa freddo, sto a casa.', 'Se fa freddo, io resto a casa.', 'Resto a casa se fa freddo.', 'Rimango a casa se fa freddo.'] },
+    { tipo: 'traduci', domanda: 'Quisiera un billete (un boleto) de ida y vuelta.', risposte: ['Vorrei un biglietto di andata e ritorno.', 'Vorrei un biglietto andata e ritorno.', 'Vorrei un biglietto di andata e di ritorno.'] },
+    { tipo: 'traduci', domanda: 'Las compré ayer (las manzanas).', risposte: ['Le ho comprate ieri.', 'Ieri le ho comprate.', 'Io le ho comprate ieri.'] },
+    { tipo: 'carta', fronte: '¿De qué andén sale?', retro: 'Da quale binario parte?' },
+    { tipo: 'carta', fronte: 'una habitación doble', retro: 'una camera doppia' },
+    { tipo: 'carta', fronte: 'En mi opinión', retro: 'Secondo me' },
+    { tipo: 'carta', fronte: 'en cambio', retro: 'invece' },
+    { tipo: 'carta', fronte: 'Antes de comer', retro: 'Prima di mangiare' },
+    { tipo: 'carta', fronte: 'Perdón por el retraso', retro: 'Scusa il ritardo · Scusi il ritardo' },
+    { tipo: 'carta', fronte: 'Me duele la garganta', retro: 'Ho mal di gola' },
+    { tipo: 'carta', fronte: 'Quisiera pedir un turno (una cita)', retro: 'Vorrei prendere un appuntamento' },
+    { tipo: 'scrivi', domanda: 'Eres Giulia. Responde la postal de Elena con un mail: agradécele, cuenta cómo estás y qué hiciste esta semana, y proponle verse cuando vuelva.', guida: ['Cara Elena, grazie per …', 'Questa settimana ho …', 'Se vuoi, sabato …', 'Un abbraccio,'], modello: 'Cara Elena, grazie per la cartolina! Napoli è una città molto bella. Io sto bene, ma questa settimana ho lavorato molto. Martedì sono andata dal medico perché avevo mal di gola; adesso sto bene. Se vuoi, sabato prossimo ci vediamo e mi racconti tutto. Un abbraccio, Giulia' },
+    { tipo: 'scrivi', domanda: 'Cuenta un viaje o unas vacaciones que recuerdas: adónde fuiste, cómo era el lugar, qué hacías cada día y algo que pasó.', guida: ['Due anni fa sono andato / andata …', 'Il posto era …', 'Ogni giorno …', 'Un giorno, mentre …'], modello: "Due anni fa sono andata in Sicilia con due amiche. L'albergo era piccolo ma molto carino, e dalla camera si vedeva il mare. Ogni mattina facevamo colazione in terrazza e poi andavamo in spiaggia. Un giorno, mentre visitavamo Palermo, abbiamo perso il treno e siamo tornate in autobus. È stata una vacanza molto bella!" },
+    { tipo: 'dialogo', domanda: 'Llamas a un consultorio médico para pedir turno.', battute: [{ chi: 'Segretaria', it: 'Studio medico, buongiorno.' }, { tu: 'Saluda y di que quieres pedir un turno con el doctor', modello: 'Buongiorno, vorrei prendere un appuntamento con il dottore.' }, { chi: 'Segretaria', it: 'Certo. Che problema ha?' }, { tu: 'Desde hace tres días tienes tos y dolor de garganta', modello: 'Da tre giorni ho la tosse e mal di gola.' }, { chi: 'Segretaria', it: 'Va bene giovedì alle dieci?' }, { tu: 'El jueves trabajas: pregunta si es posible el viernes', modello: 'Giovedì lavoro. È possibile venerdì?' }, { chi: 'Segretaria', it: 'Sì, venerdì alle nove e mezza. Mi dice il suo nome?' }, { tu: 'Di tu nombre y agradece', modello: 'Mi chiamo Marta Rossi. Grazie mille!' }, { chi: 'Segretaria', it: 'Prego. A venerdì!' }, { tu: 'Despídete hasta el viernes', modello: 'A venerdì, arrivederci!' }] }
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

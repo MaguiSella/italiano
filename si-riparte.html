@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Si riparte! · Italiano</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main></main>
+<script>
+window.CAPITOLO = {
+  id: 'riparte',
+  titolo: 'Si riparte!',
+  sub: 'Un repaso de lo esencial del A1 para empezar el A2 con la base firme.',
+
+  impara: [
+    {
+      titolo: 'Presentarsi: essere e avere',
+      stile: 'regole',
+      nota: 'Essere para el nombre, el origen y la profesión. Avere para la edad y para lo que se tiene.',
+      voci: [
+        { it: 'io sono · tu sei · lui / lei è', es: 'soy · eres · es' },
+        { it: 'noi siamo · voi siete · loro sono', es: 'somos · son (ustedes) · son (ellos)' },
+        { it: 'io ho · tu hai · lui / lei ha', es: 'tengo · tienes · tiene' },
+        { it: 'noi abbiamo · voi avete · loro hanno', es: 'tenemos · tienen (ustedes) · tienen (ellos)' },
+        { it: 'Mi chiamo Anna e sono argentina.', es: 'Me llamo Anna y soy argentina.' },
+        { it: 'Sono di Rosario, ma abito a Torino.', es: 'Soy de Rosario, pero vivo en Turín.' },
+        { it: 'Ho trentadue anni.', es: 'Tengo treinta y dos años.' },
+        { it: 'Ho due fratelli e un cane.', es: 'Tengo dos hermanos y un perro.' }
+      ],
+      avviso: 'la edad va con avere, como en español: ho trentadue anni. También ho fame, ho sete, ho freddo, ho sonno.'
+    },
+    {
+      titolo: 'Il presente',
+      stile: 'regole',
+      nota: 'Tres conjugaciones regulares, los verbos en -isc- y cuatro irregulares que se usan todo el tiempo.',
+      voci: [
+        { it: 'parlare: parlo, parli, parla, parliamo, parlate, parlano', es: 'hablar' },
+        { it: 'prendere: prendo, prendi, prende, prendiamo, prendete, prendono', es: 'tomar' },
+        { it: 'dormire: dormo, dormi, dorme, dormiamo, dormite, dormono', es: 'dormir' },
+        { it: 'capire: capisco, capisci, capisce, capiamo, capite, capiscono', es: 'entender' },
+        { it: 'fare: faccio, fai, fa, facciamo, fate, fanno', es: 'hacer' },
+        { it: 'andare: vado, vai, va, andiamo, andate, vanno', es: 'ir' },
+        { it: 'venire: vengo, vieni, viene, veniamo, venite, vengono', es: 'venir' },
+        { it: 'uscire: esco, esci, esce, usciamo, uscite, escono', es: 'salir' }
+      ],
+      avviso: 'los verbos como capire, finire y preferire meten -isc- en io, tu, lui y loro, pero no en noi ni en voi: capisco, pero capiamo.'
+    },
+    {
+      titolo: 'Articoli e plurale',
+      stile: 'regole',
+      nota: 'El plural se hace cambiando la vocal final, nunca con -s: -o → -i, -a → -e, -e → -i.',
+      voci: [
+        { it: 'il libro → i libri', es: 'el libro → los libros' },
+        { it: 'lo studente → gli studenti', es: 'el estudiante → los estudiantes' },
+        { it: "l'amico → gli amici", es: 'el amigo → los amigos' },
+        { it: 'la casa → le case', es: 'la casa → las casas' },
+        { it: "l'amica → le amiche", es: 'la amiga → las amigas' },
+        { it: 'la chiave → le chiavi', es: 'la llave → las llaves' },
+        { it: 'il problema → i problemi', es: 'el problema → los problemas' },
+        { it: 'la città → le città · il bar → i bar', es: 'no cambian: palabras con acento final o terminadas en consonante' },
+        { it: "un libro · uno zaino · una casa · un'amica", es: 'un libro · una mochila · una casa · una amiga' }
+      ],
+      avviso: 'lo, gli y uno van delante de s + consonante y de z: lo studente, gli zaini, uno sport.'
+    },
+    {
+      titolo: 'La giornata e i riflessivi',
+      stile: 'frasi',
+      nota: 'El pronombre cambia con la persona (mi, ti, si, ci, vi, si) y va delante del verbo.',
+      voci: [
+        { it: 'Mi sveglio alle sette.', es: 'Me despierto a las siete.' },
+        { it: 'Ti alzi presto?', es: '¿Te levantas temprano?' },
+        { it: 'Marta si fa la doccia la sera.', es: 'Marta se ducha por la noche.' },
+        { it: 'Ci vestiamo in fretta.', es: 'Nos vestimos rápido.' },
+        { it: 'Vi alzate tardi la domenica?', es: '¿Ustedes se levantan tarde los domingos?' },
+        { it: 'I bambini si addormentano alle nove.', es: 'Los niños se duermen a las nueve.' },
+        { it: 'Di solito faccio colazione al bar.', es: 'Normalmente desayuno en el bar.' },
+        { it: 'Non mi sveglio mai presto.', es: 'Nunca me despierto temprano.' }
+      ],
+      avviso: 'non va delante del pronombre: non mi alzo. Y con mai hace falta el non: non mi sveglio mai presto.'
+    },
+    {
+      titolo: 'Mi piace e i verbi modali',
+      stile: 'frasi',
+      nota: 'mi piace + singular o infinitivo, mi piacciono + plural. Potere, dovere y volere van seguidos de infinitivo.',
+      voci: [
+        { it: 'Mi piace il caffè.', es: 'Me gusta el café.' },
+        { it: 'Mi piacciono i film italiani.', es: 'Me gustan las películas italianas.' },
+        { it: 'Ti piace cucinare?', es: '¿Te gusta cocinar?' },
+        { it: 'Non mi piace il pesce.', es: 'No me gusta el pescado.' },
+        { it: 'Posso entrare?', es: '¿Puedo entrar?' },
+        { it: 'Devo studiare stasera.', es: 'Tengo que estudiar esta noche.' },
+        { it: "Voglio imparare bene l'italiano.", es: 'Quiero aprender bien italiano.' },
+        { it: 'Vorrei un caffè, per favore.', es: 'Quisiera un café, por favor.' },
+        { it: 'Non possiamo venire domani.', es: 'No podemos venir mañana.' }
+      ],
+      avviso: 'dovere va directo con el infinitivo, sin «que»: devo studiare, no «devo che studiare».'
+    },
+    {
+      titolo: 'Il passato prossimo',
+      stile: 'regole',
+      nota: 'Presente de avere o de essere + participio (-ato, -uto, -ito). Con essere van los verbos de movimiento y de estado.',
+      voci: [
+        { it: 'parlare → ho parlato', es: 'hablé, he hablado' },
+        { it: 'ricevere → ho ricevuto', es: 'recibí, he recibido' },
+        { it: 'dormire → ho dormito', es: 'dormí, he dormido' },
+        { it: 'andare → sono andato · sono andata', es: 'fui (un hombre · una mujer)' },
+        { it: 'tornare → siamo tornati · siamo tornate', es: 'volvimos (nosotros · nosotras)' },
+        { it: 'fare → ho fatto', es: 'hice' },
+        { it: 'vedere → ho visto', es: 'vi' },
+        { it: 'prendere → ho preso', es: 'tomé' },
+        { it: 'scrivere → ho scritto', es: 'escribí' }
+      ],
+      avviso: 'con essere el participio concuerda con el sujeto: Anna è andata, i ragazzi sono andati. Con avere no cambia.'
+    }
+  ],
+
+  esercizi: [
+    { tipo: 'scelta', sez: 0, domanda: 'Noi ___ di Córdoba, in Argentina.', opzioni: ['siamo', 'abbiamo', 'siete'], giusta: 0 },
+    { tipo: 'completa', sez: 0, domanda: 'Mi hermano tiene veinte años.', frase: 'Mio fratello ___ venti anni.', risposte: ['ha'] },
+    { tipo: 'abbina', sez: 0, consegna: 'Unir cada pregunta con su respuesta', coppie: [['Come ti chiami?', 'Mi chiamo Paolo.'], ['Di dove sei?', 'Sono di Lima.'], ['Quanti anni hai?', "Ho quarant'anni."], ['Dove abiti?', 'Abito a Bologna.'], ['Che lavoro fai?', 'Faccio il cuoco.']] },
+    { tipo: 'scelta', sez: 1, domanda: 'Loro non ___ il tedesco.', opzioni: ['capiamo', 'capiscono', 'capisce'], giusta: 1, nota: 'Capire lleva -isc- en loro: capiscono.' },
+    { tipo: 'completa', sez: 1, domanda: 'andare → noi', frase: 'Stasera noi ___ al cinema.', risposte: ['andiamo'] },
+    { tipo: 'ordina', sez: 1, domanda: 'Mis amigos salen todos los sábados.', parole: ['I', 'miei', 'amici', 'escono', 'ogni', 'sabato.'] },
+    { tipo: 'scelta', sez: 2, domanda: '___ studenti sono in classe.', opzioni: ['I', 'Le', 'Gli'], giusta: 2, nota: 'Delante de s + consonante: lo studente, gli studenti.' },
+    { tipo: 'completa', sez: 2, domanda: 'la chiave → plural', frase: 'Dove sono le ___ di casa?', risposte: ['chiavi'] },
+    { tipo: 'abbina', sez: 2, consegna: 'Unir cada singular con su plural', coppie: [['il libro', 'i libri'], ["l'amica", 'le amiche'], ['lo zaino', 'gli zaini'], ['la notte', 'le notti'], ['il bar', 'i bar']] },
+    { tipo: 'scelta', sez: 3, domanda: 'La domenica noi ___ alle dieci.', opzioni: ['si alzano', 'ci alziamo', 'vi alzate'], giusta: 1 },
+    { tipo: 'completa', sez: 3, domanda: 'Me ducho por la mañana.', frase: 'Mi ___ la doccia la mattina.', risposte: ['faccio'] },
+    { tipo: 'ordina', sez: 3, domanda: 'Paola se despierta a las seis y media.', parole: ['Paola', 'si', 'sveglia', 'alle', 'sei', 'e', 'mezza.'] },
+    { tipo: 'scelta', sez: 4, domanda: 'Mi ___ gli spaghetti al pomodoro.', opzioni: ['piace', 'piaccio', 'piacciono'], giusta: 2, nota: 'Gli spaghetti es plural: mi piacciono.' },
+    { tipo: 'completa', sez: 4, domanda: 'potere → tu', frase: 'Scusa, ___ aprire la finestra?', risposte: ['puoi'] },
+    { tipo: 'ordina', sez: 4, domanda: 'Quisiera un café y un vaso de agua.', parole: ['Vorrei', 'un', 'caffè', 'e', 'un', 'bicchiere', "d'acqua."] },
+    { tipo: 'scelta', sez: 5, domanda: 'Sabato Giulia ___ a Firenze.', opzioni: ['è andata', 'ha andato', 'è andato'], giusta: 0, nota: 'Andare va con essere, y Giulia es femenino: è andata.' },
+    { tipo: 'completa', sez: 5, domanda: 'scrivere → participio', frase: 'Ho ___ una mail a Marta.', risposte: ['scritto'] },
+    { tipo: 'abbina', sez: 5, consegna: 'Unir cada verbo con su participio', coppie: [['fare', 'fatto'], ['prendere', 'preso'], ['leggere', 'letto'], ['aprire', 'aperto'], ['mettere', 'messo']] },
+    { tipo: 'scelta', sez: 5, domanda: 'Ieri sera noi ___ una pizza con gli amici.', opzioni: ['siamo mangiati', 'abbiamo mangiati', 'abbiamo mangiato'], giusta: 2 },
+    { tipo: 'traduci', domanda: '¿A qué hora empieza la película?', risposte: ['A che ora comincia il film?', 'A che ora inizia il film?', 'Il film a che ora comincia?', 'Il film a che ora inizia?'] },
+    { tipo: 'traduci', domanda: 'Mi hermana vive en Roma.', risposte: ['Mia sorella abita a Roma.', 'Mia sorella vive a Roma.', 'Mia sorella sta a Roma.'] },
+    { tipo: 'traduci', domanda: 'Hoy hace frío y llueve.', risposte: ['Oggi fa freddo e piove.', 'Oggi piove e fa freddo.', 'Fa freddo e piove oggi.'] },
+    { tipo: 'traduci', domanda: 'Ayer compré pan y leche.', risposte: ['Ieri ho comprato pane e latte.', 'Ieri ho comprato il pane e il latte.', 'Ieri ho comprato del pane e del latte.', 'Ho comprato pane e latte ieri.', 'Ieri ho preso pane e latte.', 'Ieri ho preso il pane e il latte.'] },
+    { tipo: 'carta', fronte: 'Me duele la cabeza', retro: 'Ho mal di testa' },
+    { tipo: 'carta', fronte: '¿Dónde está la estación?', retro: "Dov'è la stazione?" },
+    { tipo: 'carta', fronte: 'Son las tres y media', retro: 'Sono le tre e mezza' },
+    { tipo: 'carta', fronte: 'La cuenta, por favor', retro: 'Il conto, per favore' },
+    { tipo: 'carta', fronte: 'Dobla a la derecha', retro: 'Gira a destra' },
+    { tipo: 'carta', fronte: 'Trabajo en un hospital', retro: 'Lavoro in un ospedale' },
+    { tipo: 'carta', fronte: 'mi madre · mis padres', retro: 'mia madre · i miei genitori' },
+    { tipo: 'carta', fronte: 'siempre · a menudo · nunca', retro: 'sempre · spesso · mai' },
+    { tipo: 'scrivi', domanda: 'Escribe un mensaje para presentarte a un nuevo compañero del curso: quién eres, dónde vives, cómo es un día normal, qué te gusta y qué hiciste el fin de semana pasado.', guida: ['Mi chiamo … e sono di …', 'Di solito mi alzo alle …', 'Mi piace … / Mi piacciono …', 'Sabato scorso sono andato / andata …'], modello: 'Ciao! Mi chiamo Lucía, ho trentacinque anni e sono di Mendoza, ma abito a Valencia. Lavoro in una scuola. Di solito mi alzo alle sette e vado al lavoro in autobus. Mi piace cucinare e mi piacciono i film italiani. Sabato scorso sono andata al mare con due amiche e abbiamo mangiato il pesce.' },
+    { tipo: 'dialogo', domanda: 'Primer día del curso A2: una compañera nueva quiere conocerte.', battute: [{ chi: 'Chiara', it: 'Ciao, io sono Chiara. E tu, come ti chiami?' }, { tu: 'Di tu nombre y de dónde eres', modello: 'Piacere, mi chiamo Diego. Sono di Montevideo.' }, { chi: 'Chiara', it: 'Che lavoro fai?' }, { tu: 'Trabajas en una oficina, en el centro', modello: 'Lavoro in un ufficio, in centro.' }, { chi: 'Chiara', it: 'E cosa ti piace fare quando non lavori?' }, { tu: 'Te gusta leer y salir con los amigos', modello: 'Mi piace leggere e uscire con gli amici.' }, { chi: 'Chiara', it: 'Cosa hai fatto ieri sera?' }, { tu: 'Te quedaste en casa y viste una película', modello: 'Sono restato (restata) a casa e ho visto un film.' }] }
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

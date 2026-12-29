@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inviti, scuse e richieste · Italiano</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main></main>
+<script>
+window.CAPITOLO = {
+  id: 'scuse',
+  titolo: 'Inviti, scuse e richieste',
+  sub: 'Disculparse, pedir algo con cortesía, pedir permiso, ofrecer ayuda e invitar por escrito.',
+
+  impara: [
+    {
+      titolo: 'Scusarsi',
+      stile: 'frasi',
+      nota: 'scusa es para tú, scusi para Lei (usted) y scusate para varias personas. Mi dispiace sirve siempre.',
+      voci: [
+        { it: 'Scusa! · Scusi! · Scusate!', es: '¡Perdona! · ¡Perdone! · ¡Perdonen!' },
+        { it: 'Scusa il ritardo.', es: 'Perdona la tardanza.' },
+        { it: 'Scusa se ti disturbo.', es: 'Perdona que te moleste.' },
+        { it: 'Mi dispiace molto.', es: 'Lo siento mucho.' },
+        { it: 'Mi dispiace, ho sbagliato.', es: 'Lo siento, me equivoqué.' },
+        { it: 'Scusi, ho sbagliato numero.', es: 'Perdone, me equivoqué de número.' },
+        { it: 'È colpa mia.', es: 'Es culpa mía.' },
+        { it: "Scusami, non l'ho fatto apposta.", es: 'Perdóname, no lo hice a propósito.' }
+      ],
+      avviso: 'mi dispiace no es «me disgusta»: quiere decir «lo siento». Y «lo siento» no se traduce palabra por palabra.'
+    },
+    {
+      titolo: 'Giustificarsi',
+      stile: 'frasi',
+      nota: 'Después de la disculpa viene el motivo: purtroppo…, perché…, non ho potuto + infinitivo.',
+      voci: [
+        { it: 'Purtroppo ho perso il treno.', es: 'Lamentablemente perdí el tren.' },
+        { it: 'Non ho potuto telefonare perché ho lavorato fino a tardi.', es: 'No pude llamar porque trabajé hasta tarde.' },
+        { it: "C'era molto traffico.", es: 'Había mucho tráfico.' },
+        { it: "Ho dimenticato l'appuntamento.", es: 'Me olvidé de la cita.' },
+        { it: "Sono in ritardo perché l'autobus non è passato.", es: 'Llego tarde porque el autobús no pasó.' },
+        { it: 'Non stavo bene.', es: 'No estaba bien.' },
+        { it: 'Ho avuto un problema al lavoro.', es: 'Tuve un problema en el trabajo.' }
+      ],
+      avviso: 'dimenticare va directo, sin «me» y sin «de»: ho dimenticato le chiavi (me olvidé de las llaves).'
+    },
+    {
+      titolo: 'Accettare le scuse',
+      stile: 'frasi',
+      nota: 'Para decir que no es grave. Con Lei cambian dos formas: si figuri, non si preoccupi.',
+      voci: [
+        { it: 'Non fa niente.', es: 'No pasa nada.' },
+        { it: 'Figurati! · Si figuri!', es: '¡Faltaba más! (tú · usted)' },
+        { it: 'Non ti preoccupare. · Non si preoccupi.', es: 'No te preocupes. · No se preocupe.' },
+        { it: 'Non importa.', es: 'No importa.' },
+        { it: 'Nessun problema.', es: 'Ningún problema.' },
+        { it: 'Tranquillo! · Tranquilla!', es: '¡Tranquilo! · ¡Tranquila!' },
+        { it: 'Può capitare.', es: 'Puede pasar.' }
+      ],
+      avviso: 'non fa niente es «no pasa nada», no «no hace nada». Y figurati no es «figúrate»: quiere decir «no es nada, faltaba más».'
+    },
+    {
+      titolo: 'Chiedere con cortesia',
+      stile: 'frasi',
+      nota: 'Con tú: potresti…?, mi puoi…?, ti dispiace se…? Con Lei (usted): potrebbe…?, mi può…?, Le dispiace se…? Son fórmulas: se aprenden enteras.',
+      voci: [
+        { it: 'Potresti aiutarmi?', es: '¿Podrías ayudarme?' },
+        { it: 'Potrebbe ripetere, per favore?', es: '¿Podría repetir, por favor?' },
+        { it: 'Mi puoi prestare una penna?', es: '¿Me puedes prestar una lapicera, un bolígrafo?' },
+        { it: "Mi può dire dov'è la stazione?", es: '¿Me puede decir dónde está la estación?' },
+        { it: 'Ti dispiace se apro la finestra?', es: '¿Te molesta si abro la ventana?' },
+        { it: 'Le dispiace se mi siedo qui?', es: '¿Le molesta si me siento aquí?' },
+        { it: 'Potresti parlare più piano?', es: '¿Podrías hablar más despacio?' },
+        { it: 'Mi passi il sale, per favore?', es: '¿Me pasas la sal, por favor?' }
+      ],
+      avviso: '«usted» es Lei, con el verbo en tercera persona: Lei può, potrebbe. Voi es solo para varias personas, nunca para una sola.'
+    },
+    {
+      titolo: 'Permesso e aiuto',
+      stile: 'frasi',
+      nota: 'posso + infinitivo para pedir permiso; è possibile + infinitivo para preguntar si algo se puede. Para ofrecer ayuda alcanza el presente: ti aiuto?',
+      voci: [
+        { it: 'Posso entrare?', es: '¿Puedo entrar?' },
+        { it: 'Posso usare il bagno?', es: '¿Puedo usar el baño?' },
+        { it: 'È possibile pagare con la carta?', es: '¿Se puede pagar con tarjeta?' },
+        { it: 'Sì, certo! · Prego!', es: '¡Sí, claro! · ¡Adelante!' },
+        { it: 'Fai pure. · Faccia pure.', es: 'Adelante, hazlo. · Adelante, hágalo.' },
+        { it: 'Mi dispiace, non è possibile.', es: 'Lo siento, no es posible.' },
+        { it: 'Ti aiuto?', es: '¿Te ayudo?' },
+        { it: 'Vuoi una mano?', es: '¿Te doy una mano?' },
+        { it: 'Ha bisogno di aiuto?', es: '¿Necesita ayuda? (usted)' },
+        { it: 'Grazie, molto gentile!', es: '¡Gracias, muy amable!' },
+        { it: 'No, grazie, faccio da solo. · da sola.', es: 'No, gracias, puedo solo. · sola.' }
+      ],
+      avviso: 'permesso? se dice solo para pasar entre la gente o al entrar en una casa. Para pedir permiso de hacer algo va posso…?'
+    },
+    {
+      titolo: 'Inviti per iscritto',
+      stile: 'frasi',
+      nota: 'Un mensaje o un mail corto lleva saludo, la invitación con día, hora y lugar, y despedida. Para responder: agradecer y aceptar, o disculparse con un motivo.',
+      voci: [
+        { it: 'Cara Giulia, · Caro Marco,', es: 'Querida Giulia: · Querido Marco:' },
+        { it: 'Gentile signora Rossi,', es: 'Estimada señora Rossi: (formal)' },
+        { it: 'Ti scrivo per invitarti alla mia festa.', es: 'Te escribo para invitarte a mi fiesta.' },
+        { it: 'Sabato faccio una cena a casa mia: vieni?', es: 'El sábado hago una cena en casa: ¿vienes?' },
+        { it: 'Fammi sapere se puoi venire.', es: 'Avísame si puedes venir.' },
+        { it: "Grazie dell'invito, vengo volentieri!", es: 'Gracias por la invitación, ¡voy con gusto!' },
+        { it: 'Grazie mille, ma purtroppo non posso venire.', es: 'Muchas gracias, pero lamentablemente no puedo ir.' },
+        { it: 'Mi dispiace, sabato ho già un impegno.', es: 'Lo siento, el sábado ya tengo un compromiso.' },
+        { it: 'A presto! · Un abbraccio.', es: '¡Hasta pronto! · Un abrazo.' },
+        { it: 'Cordiali saluti.', es: 'Saludos cordiales. (formal)' }
+      ],
+      avviso: 'al empezar una carta, caro y cara quieren decir «querido, querida», no «caro» de precio. En un mail formal se usa Gentile.'
+    }
+  ],
+
+  esercizi: [
+    { tipo: 'scelta', sez: 0, domanda: '___, signora, è libero questo posto?', opzioni: ['Scusa', 'Scusate', 'Scusi'], giusta: 2, nota: 'A una señora que no conoces le hablas de Lei: scusi.' },
+    { tipo: 'completa', sez: 0, domanda: 'Lo siento, llego tarde.', frase: 'Mi ___, sono in ritardo.', risposte: ['dispiace'] },
+    { tipo: 'scelta', sez: 0, domanda: '«Mi dispiace» quiere decir…', opzioni: ['Lo siento', 'Me disgusta', 'No me gusta'], giusta: 0 },
+    { tipo: 'ordina', sez: 1, domanda: 'Lamentablemente olvidé las llaves en casa.', parole: ['Purtroppo', 'ho', 'dimenticato', 'le', 'chiavi', 'a', 'casa.'] },
+    { tipo: 'completa', sez: 1, domanda: 'potere → participio', frase: 'Non ho ___ studiare perché stavo male.', risposte: ['potuto'] },
+    { tipo: 'scelta', sez: 1, consegna: 'Elegir la respuesta que tiene sentido', domanda: '— Perché non hai risposto al telefono?', opzioni: ['Figurati!', 'Scusa, ho avuto un problema al lavoro.', 'Sì, volentieri.'], giusta: 1 },
+    { tipo: 'scelta', sez: 2, consegna: 'Elegir la respuesta que tiene sentido', domanda: '— Scusa il ritardo!', opzioni: ['Grazie mille.', 'Purtroppo.', 'Non fa niente.'], giusta: 2 },
+    { tipo: 'abbina', sez: 2, coppie: [['Non fa niente', 'No pasa nada'], ['Non ti preoccupare', 'No te preocupes'], ['Nessun problema', 'Ningún problema'], ['Non importa', 'No importa'], ['Figurati', 'Faltaba más']] },
+    { tipo: 'scelta', sez: 2, domanda: 'A tu jefa, de usted: «Non ___ preoccupi, signora.»', opzioni: ['ti', 'si', 'mi'], giusta: 1 },
+    { tipo: 'scelta', sez: 3, domanda: 'A un amigo: «___ chiudere la porta, per favore?»', opzioni: ['Potrebbe', 'Potresti', 'Può'], giusta: 1, nota: 'Potrebbe y può son para Lei (usted).' },
+    { tipo: 'scelta', sez: 3, domanda: 'A un señor, por la calle: «Mi ___ dire che ore sono?»', opzioni: ['può', 'puoi', 'posso'], giusta: 0 },
+    { tipo: 'ordina', sez: 3, domanda: '¿Te molesta si cierro la ventana?', parole: ['Ti', 'dispiace', 'se', 'chiudo', 'la', 'finestra?'] },
+    { tipo: 'completa', sez: 3, domanda: 'A un amigo: ¿podrías esperar un momento?', frase: '___ aspettare un momento?', risposte: ['Potresti'] },
+    { tipo: 'scelta', sez: 4, domanda: 'Para ofrecer ayuda a un amigo…', opzioni: ['Posso entrare?', 'È possibile?', 'Vuoi una mano?'], giusta: 2 },
+    { tipo: 'completa', sez: 4, domanda: '¿Es posible reservar una mesa?', frase: 'È ___ prenotare un tavolo?', risposte: ['possibile'] },
+    { tipo: 'scelta', sez: 4, consegna: 'Elegir la respuesta que tiene sentido', domanda: '— Posso usare il tuo telefono?', opzioni: ['Scusa il ritardo.', 'Sì, certo, fai pure.', 'Ti aiuto?'], giusta: 1 },
+    { tipo: 'scelta', sez: 5, domanda: 'Un mail formal empieza con…', opzioni: ['Ciao Rossi,', 'Gentile signor Rossi,', 'Un abbraccio, Rossi'], giusta: 1 },
+    { tipo: 'ordina', sez: 5, domanda: 'Te escribo para invitarte a cenar.', parole: ['Ti', 'scrivo', 'per', 'invitarti', 'a', 'cena.'] },
+    { tipo: 'completa', sez: 5, domanda: 'Gracias, pero lamentablemente el domingo no puedo ir.', frase: 'Grazie, ma ___ domenica non posso venire.', risposte: ['purtroppo'] },
+    { tipo: 'traduci', domanda: 'Perdona, hoy llego tarde.', risposte: ['Scusa, oggi sono in ritardo.', 'Scusa, oggi arrivo in ritardo.', 'Scusa, oggi arrivo tardi.', 'Scusami, oggi sono in ritardo.', 'Scusami, oggi arrivo in ritardo.', 'Scusami, oggi arrivo tardi.', 'Scusa, sono in ritardo oggi.'] },
+    { tipo: 'traduci', domanda: '¿Puedo abrir la ventana?', risposte: ['Posso aprire la finestra?', 'È possibile aprire la finestra?', 'Ti dispiace se apro la finestra?', 'Le dispiace se apro la finestra?'] },
+    { tipo: 'traduci', domanda: '¿Podrías ayudarme, por favor?', risposte: ['Potresti aiutarmi, per favore?', 'Mi potresti aiutare, per favore?', 'Potresti aiutarmi, per piacere?', 'Mi puoi aiutare, per favore?', 'Puoi aiutarmi, per favore?', 'Per favore, potresti aiutarmi?'] },
+    { tipo: 'traduci', domanda: 'No pasa nada, no te preocupes.', risposte: ['Non fa niente, non ti preoccupare.', 'Non fa niente, non preoccuparti.', 'Non fa nulla, non ti preoccupare.', 'Non fa nulla, non preoccuparti.', 'Non importa, non ti preoccupare.', 'Non importa, non preoccuparti.'] },
+    { tipo: 'carta', fronte: 'Perdona la tardanza', retro: 'Scusa il ritardo' },
+    { tipo: 'carta', fronte: 'Lo siento mucho', retro: 'Mi dispiace molto' },
+    { tipo: 'carta', fronte: 'No pasa nada', retro: 'Non fa niente' },
+    { tipo: 'carta', fronte: '¡Faltaba más! (tú)', retro: 'Figurati!' },
+    { tipo: 'carta', fronte: '¿Te doy una mano?', retro: 'Vuoi una mano?' },
+    { tipo: 'carta', fronte: '¿Podría repetir? (usted)', retro: 'Potrebbe ripetere?' },
+    { tipo: 'carta', fronte: 'Avísame si puedes venir', retro: 'Fammi sapere se puoi venire' },
+    { tipo: 'carta', fronte: 'Gracias por la invitación', retro: "Grazie dell'invito" },
+    { tipo: 'scrivi', domanda: 'Un amigo te invitó a su fiesta de cumpleaños el sábado. Respóndele por mensaje: agradece, discúlpate porque no puedes ir, explica por qué y propón otro día.', guida: ["Grazie dell'invito, …", 'Purtroppo sabato …', 'Mi dispiace …', 'Ti va di … ?'], modello: "Ciao Luca! Grazie dell'invito, sei molto gentile. Purtroppo sabato non posso venire perché lavoro fino a tardi. Mi dispiace molto! Ti va di prendere un caffè domenica pomeriggio? Così ti porto il regalo. Buon compleanno e a presto!" },
+    { tipo: 'dialogo', domanda: 'Llegas tarde a una cita con la señora Bianchi, una clienta. Háblale de usted (Lei).', battute: [{ chi: 'Signora Bianchi', it: 'Buongiorno! Finalmente!' }, { tu: 'Saluda y pide disculpas por la tardanza', modello: 'Buongiorno, signora. Scusi il ritardo!' }, { chi: 'Signora Bianchi', it: 'Non fa niente. Ha avuto un problema?' }, { tu: 'Lamentablemente había mucho tráfico', modello: "Purtroppo c'era molto traffico." }, { chi: 'Signora Bianchi', it: 'Capisco, può capitare. Vuole un caffè?' }, { tu: 'Acepta y pregunta si le molesta que abras la ventana', modello: 'Sì, grazie. Le dispiace se apro la finestra?' }, { chi: 'Signora Bianchi', it: 'No, faccia pure. Fa molto caldo oggi.' }, { tu: 'Agradece', modello: 'Grazie, molto gentile.' }] }
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

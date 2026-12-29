@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>I possessivi · Italiano</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main></main>
+<script>
+window.CAPITOLO = {
+  id: 'possessivi',
+  titolo: 'I possessivi',
+  sub: 'Todas las formas de los posesivos, cuándo llevan artículo y cómo decir «es mío».',
+
+  impara: [
+    {
+      titolo: 'Tutte le forme',
+      nota: 'Cada posesivo tiene cuatro formas y casi siempre lleva artículo delante. Loro no cambia nunca: cambia solo el artículo.',
+      voci: [
+        { emoji: '📘', it: 'il mio libro · i miei libri', es: 'mi libro · mis libros' },
+        { emoji: '👩', it: 'la mia amica · le mie amiche', es: 'mi amiga · mis amigas' },
+        { emoji: '📘', it: 'il tuo libro · i tuoi libri', es: 'tu libro · tus libros' },
+        { emoji: '🔑', it: 'la tua chiave · le tue chiavi', es: 'tu llave · tus llaves' },
+        { emoji: '📘', it: 'il suo libro · i suoi libri', es: 'su libro · sus libros (de él, de ella)' },
+        { emoji: '🏠', it: 'il nostro giardino · la nostra casa', es: 'nuestro jardín · nuestra casa' },
+        { emoji: '🧑‍🤝‍🧑', it: 'i nostri amici · le nostre amiche', es: 'nuestros amigos · nuestras amigas' },
+        { emoji: '🏠', it: 'il vostro giardino · la vostra casa', es: 'su jardín · su casa (de ustedes)' },
+        { emoji: '🧑‍🤝‍🧑', it: 'i vostri amici · le vostre amiche', es: 'sus amigos · sus amigas (de ustedes)' },
+        { emoji: '🐶', it: 'il loro cane · la loro casa', es: 'su perro · su casa (de ellos, de ellas)' },
+        { emoji: '🐶', it: 'i loro cani · le loro case', es: 'sus perros · sus casas (de ellos, de ellas)' }
+      ],
+      avviso: 'el masculino plural es irregular: miei, tuoi, suoi.'
+    },
+    {
+      titolo: 'Di chi è? Il suo, la sua',
+      nota: 'El posesivo concuerda con la cosa poseída, no con el dueño. Il suo libro puede ser de él o de ella.',
+      voci: [
+        { emoji: '📘', it: 'il libro di Marco → il suo libro', es: 'el libro de Marco → su libro' },
+        { emoji: '📘', it: 'il libro di Anna → il suo libro', es: 'el libro de Anna → su libro' },
+        { emoji: '🚗', it: 'la macchina di Marco → la sua macchina', es: 'el auto de Marco → su auto' },
+        { emoji: '🧑‍🤝‍🧑', it: 'gli amici di Anna → i suoi amici', es: 'los amigos de Anna → sus amigos' },
+        { emoji: '🔑', it: 'le chiavi di Marco → le sue chiavi', es: 'las llaves de Marco → sus llaves' },
+        { emoji: '🏠', it: 'la casa di Marco e Anna → la loro casa', es: 'la casa de Marco y Anna → su casa' },
+        { emoji: '👶', it: 'i figli di Marco e Anna → i loro figli', es: 'los hijos de Marco y Anna → sus hijos' }
+      ],
+      avviso: 'el «su» del español se reparte en dos: suo cuando el dueño es uno (él, ella) y loro cuando son varios (ellos, ellas).'
+    },
+    {
+      titolo: 'Il Suo: la forma di cortesia',
+      nota: 'Con Lei (usted) se usa Suo, la misma forma que para él o ella. A veces se escribe con mayúscula.',
+      voci: [
+        { emoji: '👜', it: 'Signora, è Sua questa borsa?', es: 'Señora, ¿es suyo este bolso?' },
+        { emoji: '📞', it: 'Qual è il Suo numero di telefono?', es: '¿Cuál es su número de teléfono?' },
+        { emoji: '💍', it: 'Come si chiama Suo marito?', es: '¿Cómo se llama su marido?' },
+        { emoji: '☕', it: 'Ecco il Suo caffè', es: 'Aquí tiene su café' },
+        { emoji: '🧑', it: 'Qual è il tuo numero di telefono?', es: '¿Cuál es tu número de teléfono? (informal)' }
+      ]
+    },
+    {
+      titolo: 'Possessivi e famiglia',
+      nota: 'Con un familiar en singular no hay artículo. El artículo vuelve en plural, con loro, con las formas afectivas y cuando hay un adjetivo.',
+      voci: [
+        { emoji: '☝️', it: 'mia madre · tuo fratello · sua zia', es: 'mi madre · tu hermano · su tía' },
+        { emoji: '☝️', it: 'nostro nonno · vostra cugina', es: 'nuestro abuelo · su prima (de ustedes)' },
+        { emoji: '✌️', it: 'i miei genitori · le tue sorelle', es: 'mis padres · tus hermanas' },
+        { emoji: '👥', it: 'il loro padre · la loro figlia', es: 'su padre · su hija (de ellos)' },
+        { emoji: '❤️', it: 'la mia mamma · il mio papà', es: 'mi mamá · mi papá' },
+        { emoji: '❤️', it: 'la mia sorellina · il mio fratellino', es: 'mi hermanita · mi hermanito' },
+        { emoji: '➕', it: 'il mio fratello maggiore', es: 'mi hermano mayor' },
+        { emoji: '💑', it: 'il mio ragazzo · la mia ragazza', es: 'mi novio · mi novia' }
+      ],
+      avviso: 'ragazzo y ragazza no son nombres de parentesco, por eso llevan artículo. Y con mamma y papà también se oye sin artículo: mia mamma, mio papà.'
+    },
+    {
+      titolo: 'È mio! Il possessivo da solo',
+      nota: 'Sin sustantivo equivale a «mío, tuyo, suyo». Después de essere puede ir con o sin artículo.',
+      voci: [
+        { emoji: '❓', it: 'Di chi è questo libro?', es: '¿De quién es este libro?' },
+        { emoji: '🙋', it: 'È mio', es: 'Es mío' },
+        { emoji: '🙋', it: 'È il mio', es: 'Es el mío' },
+        { emoji: '📱', it: 'Questo telefono è tuo?', es: '¿Este teléfono es tuyo?' },
+        { emoji: '🙅', it: 'No, non è mio: è di Paolo', es: 'No, no es mío: es de Paolo' },
+        { emoji: '🔑', it: 'Le chiavi sono sue', es: 'Las llaves son suyas' },
+        { emoji: '🚗', it: 'La mia macchina è rossa. E la tua?', es: 'Mi auto es rojo. ¿Y el tuyo?' }
+      ],
+      avviso: '«de quién» se dice di chi. Cuando se responde con un nombre también va di: è di Paolo.'
+    },
+    {
+      titolo: 'Espressioni fisse',
+      nota: 'En algunas expresiones el posesivo va detrás del sustantivo y sin artículo.',
+      voci: [
+        { emoji: '🏠', it: 'a casa mia', es: 'en mi casa, a mi casa' },
+        { emoji: '🏠', it: 'a casa tua', es: 'en tu casa, a tu casa' },
+        { emoji: '❤️', it: 'Amore mio!', es: '¡Mi amor!' },
+        { emoji: '😱', it: 'Mamma mia!', es: '¡Madre mía!' },
+        { emoji: '🎁', it: 'da parte mia', es: 'de mi parte' },
+        { emoji: '😬', it: 'È colpa mia', es: 'Es culpa mía' }
+      ]
+    }
+  ],
+
+  esercizi: [
+    { tipo: 'abbina', coppie: [['mi libro', 'il mio libro'], ['mis libros', 'i miei libri'], ['tu amiga', 'la tua amica'], ['tus amigas', 'le tue amiche'], ['nuestra casa', 'la nostra casa']] },
+    { tipo: 'scelta', domanda: 'Il plurale di «il tuo amico» è…', opzioni: ['i tuoi amici', 'i tui amici', 'le tue amici'], giusta: 0, nota: 'Miei, tuoi, suoi: el masculino plural es irregular.' },
+    { tipo: 'scelta', domanda: 'Anna ha un libro. È ___ libro.', opzioni: ['la sua', 'il suo', 'il loro'], giusta: 1, nota: 'Concuerda con libro (masculino), no con Anna.' },
+    { tipo: 'scelta', domanda: 'Marco ha una macchina nuova. ___ macchina è rossa.', opzioni: ['Il suo', 'La loro', 'La sua'], giusta: 2, nota: 'Concuerda con macchina (femenino), no con Marco.' },
+    { tipo: 'completa', domanda: 'Los amigos de Paolo son simpáticos.', frase: 'Paolo ha molti amici. I ___ amici sono simpatici.', risposte: ['suoi'] },
+    { tipo: 'scelta', domanda: 'Marco e Anna hanno un cane. ___ cane si chiama Leo.', opzioni: ['Il suo', 'Il loro', 'Loro'], giusta: 1, nota: 'Los dueños son varios: loro, siempre con artículo.' },
+    { tipo: 'completa', domanda: 'Nuestros padres viven en Milán.', frase: 'I ___ genitori abitano a Milano.', risposte: ['nostri'] },
+    { tipo: 'scelta', domanda: 'A una señora a la que tratas de Lei: «Signora, è ___ questa borsa?»', opzioni: ['tua', 'vostra', 'Sua'], giusta: 2, nota: 'Con Lei, el posesivo es Suo / Sua.' },
+    { tipo: 'scelta', domanda: '___ zio abita a Torino.', opzioni: ['Il mio', 'Mio', 'Mia'], giusta: 1, nota: 'Familiar en singular: sin artículo.' },
+    { tipo: 'scelta', domanda: 'Paolo e Sara sono fratelli. ___ padre è molto gentile.', opzioni: ['Loro', 'Il suo', 'Il loro'], giusta: 2, nota: 'Loro lleva artículo también con la familia en singular.' },
+    { tipo: 'completa', domanda: 'Mi hermanita tiene cinco años.', frase: '___ mia sorellina ha cinque anni.', risposte: ['La'], nota: 'Sorellina es una forma afectiva: lleva artículo.' },
+    { tipo: 'scelta', domanda: '«Mi novio» se dice…', opzioni: ['il mio ragazzo', 'mio ragazzo', 'la mia ragazzo'], giusta: 0, nota: 'Ragazzo no es un nombre de parentesco: lleva artículo.' },
+    { tipo: 'ordina', domanda: 'El hermano de ellos se llama Luca.', parole: ['Il', 'loro', 'fratello', 'si', 'chiama', 'Luca.'] },
+    { tipo: 'scelta', consegna: 'Elegir la respuesta que tiene sentido', domanda: '— Di chi è questa giacca?', opzioni: ['È mio.', 'È mia.', 'Sono miei.'], giusta: 1, nota: 'Giacca es femenino singular: mia.' },
+    { tipo: 'completa', domanda: '¿De quién es este libro?', frase: '___ chi è questo libro?', risposte: ['Di'] },
+    { tipo: 'ordina', domanda: 'Esta noche cenamos en mi casa.', parole: ['Stasera', 'ceniamo', 'a', 'casa', 'mia.'] },
+    { tipo: 'scelta', domanda: 'La mia macchina è vecchia. E ___?', opzioni: ['il tuo', 'la tua', 'i tuoi'], giusta: 1, nota: 'Se refiere a la macchina: femenino singular.' },
+    { tipo: 'abbina', coppie: [['el libro de Anna', 'il suo libro'], ['la casa de Marco y Anna', 'la loro casa'], ['los hijos de Paolo', 'i suoi figli'], ['las amigas de Sara', 'le sue amiche'], ['los amigos de mis padres', 'i loro amici']] },
+    { tipo: 'traduci', domanda: 'Sus padres son italianos. (los de ella)', risposte: ['I suoi genitori sono italiani.'] },
+    { tipo: 'traduci', domanda: 'Este libro es mío.', risposte: ['Questo libro è mio.', 'Questo libro è il mio.', 'Questo è il mio libro.'] },
+    { tipo: 'traduci', domanda: 'Nuestra casa es grande.', risposte: ['La nostra casa è grande.', 'Casa nostra è grande.'] },
+    { tipo: 'carta', fronte: 'mis amigos', retro: 'i miei amici' },
+    { tipo: 'carta', fronte: 'su casa (de ellos)', retro: 'la loro casa' },
+    { tipo: 'carta', fronte: 'mi mamá', retro: 'la mia mamma' },
+    { tipo: 'carta', fronte: '¿De quién es?', retro: 'Di chi è?' },
+    { tipo: 'carta', fronte: 'Es mío', retro: 'È mio' },
+    { tipo: 'carta', fronte: 'en mi casa', retro: 'a casa mia' },
+    { tipo: 'carta', fronte: 'su marido (de usted)', retro: 'Suo marito' },
+    { tipo: 'scrivi', domanda: 'Escribe sobre tus cosas y tu gente: tu casa, un amigo o amiga, tus padres, tu ciudad.', modello: 'La mia casa è piccola ma bella. La mia amica Laura abita a Madrid. I miei genitori abitano in Argentina. La mia città è grande. Mio fratello e sua moglie hanno un cane: il loro cane si chiama Leo.' },
+    { tipo: 'dialogo', domanda: 'Después de clase quedan cosas sobre la mesa.', battute: [{ chi: 'Marco', it: 'Di chi è questo zaino? È tuo?' }, { tu: 'Sí, es tuyo', modello: 'Sì, è mio, grazie.' }, { chi: 'Marco', it: 'E queste chiavi sono tue?' }, { tu: 'No: son de Anna', modello: 'No, non sono mie: sono di Anna.' }, { chi: 'Marco', it: 'E il libro?' }, { tu: 'Es de Paolo: es su libro', modello: 'È di Paolo: è il suo libro.' }, { chi: 'Marco', it: 'Dove sono i tuoi quaderni?' }, { tu: 'Tus cuadernos están en casa', modello: 'I miei quaderni sono a casa.' }] }
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gli articoli · Italiano</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main></main>
+<script>
+window.CAPITOLO = {
+  id: 'articoli',
+  titolo: 'Gli articoli',
+  sub: 'El, la, los, las, un y una: cuál va según cómo empieza la palabra.',
+
+  impara: [
+    {
+      titolo: "Il · lo · l' · la",
+      nota: 'En singular el artículo depende del género y de la primera letra de la palabra que sigue.',
+      voci: [
+        { emoji: '📖', it: 'il libro', es: 'el libro' },
+        { emoji: '🚆', it: 'il treno', es: 'el tren' },
+        { emoji: '🎓', it: 'lo studente', es: 'el estudiante' },
+        { emoji: '🎒', it: 'lo zaino', es: 'la mochila' },
+        { emoji: '🥛', it: 'lo yogurt', es: 'el yogur' },
+        { emoji: '🧠', it: 'lo psicologo', es: 'el psicólogo' },
+        { emoji: '🧑', it: "l'amico", es: 'el amigo' },
+        { emoji: '🌳', it: "l'albero", es: 'el árbol' },
+        { emoji: '🏠', it: 'la casa', es: 'la casa' },
+        { emoji: '🎓', it: 'la studentessa', es: 'la estudiante' },
+        { emoji: '👩', it: "l'amica", es: 'la amiga' },
+        { emoji: '🕐', it: "l'ora", es: 'la hora' }
+      ],
+      avviso: 'lo existe solo en masculino. En femenino va la aunque la palabra empiece con s + consonante o con z: la studentessa, la scuola, la zia.'
+    },
+    {
+      titolo: 'I · gli · le',
+      nota: "En plural: il pasa a i, lo y l' masculino pasan a gli, la y l' femenino pasan a le.",
+      voci: [
+        { emoji: '📚', it: 'il libro → i libri', es: 'los libros' },
+        { emoji: '🚆', it: 'il treno → i treni', es: 'los trenes' },
+        { emoji: '🎓', it: 'lo studente → gli studenti', es: 'los estudiantes' },
+        { emoji: '🎒', it: 'lo zaino → gli zaini', es: 'las mochilas' },
+        { emoji: '🧑', it: "l'amico → gli amici", es: 'los amigos' },
+        { emoji: '🌳', it: "l'albero → gli alberi", es: 'los árboles' },
+        { emoji: '🏠', it: 'la casa → le case', es: 'las casas' },
+        { emoji: '🎓', it: 'la studentessa → le studentesse', es: 'las estudiantes' },
+        { emoji: '👩', it: "l'amica → le amiche", es: 'las amigas' },
+        { emoji: '🕐', it: "l'ora → le ore", es: 'las horas' }
+      ],
+      avviso: 'en plural no hay apóstrofo: gli amici, le amiche.'
+    },
+    {
+      titolo: "Un · uno · una · un'",
+      nota: 'Siguen la misma lógica: uno va donde iría lo.',
+      voci: [
+        { emoji: '📖', it: 'un libro', es: 'un libro' },
+        { emoji: '🧑', it: 'un amico', es: 'un amigo' },
+        { emoji: '🎓', it: 'uno studente', es: 'un estudiante' },
+        { emoji: '🎒', it: 'uno zaino', es: 'una mochila' },
+        { emoji: '🥛', it: 'uno yogurt', es: 'un yogur' },
+        { emoji: '🏠', it: 'una casa', es: 'una casa' },
+        { emoji: '🎓', it: 'una studentessa', es: 'una estudiante' },
+        { emoji: '👩', it: "un'amica", es: 'una amiga' },
+        { emoji: '🕐', it: "un'ora", es: 'una hora' }
+      ],
+      avviso: "un' con apóstrofo es solo femenino: un'amica. En masculino va sin apóstrofo: un amico."
+    },
+    {
+      titolo: 'Quale articolo?',
+      nota: 'La regla completa, según cómo empieza la palabra.',
+      voci: [
+        { it: 'lo studente · uno sport · gli spaghetti', es: 'masculino delante de s + consonante' },
+        { it: 'lo zio · uno zaino · gli zii', es: 'masculino delante de z' },
+        { it: 'lo gnomo · gli gnocchi', es: 'masculino delante de gn' },
+        { it: 'lo psicologo · uno psicologo', es: 'masculino delante de ps' },
+        { it: 'lo yogurt · uno yogurt', es: 'masculino delante de y' },
+        { it: "l'amico · un amico · gli amici", es: 'masculino delante de vocal' },
+        { it: 'il libro · un libro · i libri', es: 'masculino en todos los demás casos' },
+        { it: "l'amica · un'amica · le amiche", es: 'femenino delante de vocal' },
+        { it: 'la casa · una casa · le case', es: 'femenino delante de consonante' }
+      ]
+    },
+    {
+      titolo: 'Italiano e spagnolo',
+      nota: 'No existe «unos, unas» como tal: en plural se usa dei, degli, delle, o directamente nada.',
+      voci: [
+        { emoji: '📚', it: 'un libro → dei libri', es: 'un libro → unos libros' },
+        { emoji: '🖊️', it: 'una penna → delle penne', es: 'un bolígrafo → unos bolígrafos' },
+        { emoji: '💧', it: "l'acqua", es: 'el agua (en italiano es femenino y lleva el artículo de siempre)' },
+        { emoji: '🇮🇹', it: "l'Italia · la Spagna · l'Argentina", es: 'Italia · España · Argentina' },
+        { emoji: '🌎', it: 'il Messico · il Perù · gli Stati Uniti', es: 'México · Perú · Estados Unidos' },
+        { emoji: '🏠', it: 'Abito in Italia', es: 'Vivo en Italia' }
+      ],
+      avviso: 'los países llevan artículo (la Spagna è bella), pero después de in no: abito in Spagna.'
+    }
+  ],
+
+  esercizi: [
+    { tipo: 'abbina', consegna: 'Unir cada palabra con su artículo', coppie: [['libro', 'il'], ['studente', 'lo'], ['casa', 'la'], ['amico', "l'"]] },
+    { tipo: 'scelta', domanda: '___ zaino è nuovo.', opzioni: ['Lo', 'Il', 'La'], giusta: 0, nota: 'Masculino delante de z: lo.' },
+    { tipo: 'scelta', sez: 0, domanda: '___ studentessa è italiana.', opzioni: ['La', 'Lo', "L'"], giusta: 0, nota: 'Lo es solo masculino. En femenino, la.' },
+    { tipo: 'scelta', domanda: '___ amici di Paolo sono spagnoli.', opzioni: ['Gli', 'I', 'Le'], giusta: 0, nota: 'Masculino plural delante de vocal: gli.' },
+    { tipo: 'scelta', domanda: '___ di Sara è francese.', opzioni: ["L'amica", 'La amica', 'Lamica'], giusta: 0, nota: "Delante de vocal: l' con apóstrofo y pegado a la palabra." },
+    { tipo: 'completa', domanda: 'Los libros son nuevos.', frase: '___ libri sono nuovi.', risposte: ['I'] },
+    { tipo: 'scelta', domanda: 'Ho ___ a Roma.', opzioni: ["un'amica", 'un amica', 'uno amica'], giusta: 0, nota: "Femenino delante de vocal: un' con apóstrofo." },
+    { tipo: 'scelta', domanda: 'Marco è ___ studente.', opzioni: ['uno', 'un', "un'"], giusta: 0 },
+    { tipo: 'scelta', domanda: 'Ho ___ amico italiano.', opzioni: ['un', "un'", 'uno'], giusta: 0, nota: 'En masculino delante de vocal va un, sin apóstrofo.' },
+    { tipo: 'abbina', consegna: 'Unir el singular con su plural', coppie: [['il libro', 'i libri'], ['lo zio', 'gli zii'], ["l'amica", 'le amiche'], ['la casa', 'le case'], ["l'albero", 'gli alberi']] },
+    { tipo: 'scelta', domanda: "El plural de «l'ora» es…", opzioni: ['le ore', "l'ore", 'gli ore'], giusta: 0, nota: 'Le no lleva apóstrofo.' },
+    { tipo: 'ordina', domanda: 'El estudiante tiene una mochila.', parole: ['Lo', 'studente', 'ha', 'uno', 'zaino.'] },
+    { tipo: 'ordina', domanda: 'Las amigas de Anna son italianas.', parole: ['Le', 'amiche', 'di', 'Anna', 'sono', 'italiane.'] },
+    { tipo: 'completa', domanda: 'El psicólogo es argentino.', frase: '___ psicologo è argentino.', risposte: ['Lo'] },
+    { tipo: 'scelta', domanda: '___ gnocchi sono buoni.', opzioni: ['Gli', 'I', 'Le'], giusta: 0, nota: 'Delante de gn: lo en singular, gli en plural.' },
+    { tipo: 'scelta', domanda: '«El agua» en italiano es…', opzioni: ["l'acqua", 'il acqua', 'lo acqua'], giusta: 0 },
+    { tipo: 'scelta', domanda: '___ Italia è bella.', opzioni: ["L'", 'La', 'Il'], giusta: 0, nota: 'Los países llevan artículo.' },
+    { tipo: 'scelta', domanda: "C'è ___ yogurt.", opzioni: ['uno', 'un', 'una'], giusta: 0 },
+    { tipo: 'traduci', domanda: 'El estudiante es italiano.', risposte: ['Lo studente è italiano.'] },
+    { tipo: 'traduci', domanda: 'Tengo un amigo y una amiga.', risposte: ["Ho un amico e un'amica.", "Io ho un amico e un'amica."] },
+    { tipo: 'traduci', domanda: 'Los amigos de Sara son españoles.', risposte: ['Gli amici di Sara sono spagnoli.'] },
+    { tipo: 'carta', fronte: 'la mochila', retro: 'lo zaino' },
+    { tipo: 'carta', fronte: 'los estudiantes', retro: 'gli studenti' },
+    { tipo: 'carta', fronte: 'una hora', retro: "un'ora" },
+    { tipo: 'carta', fronte: 'el árbol', retro: "l'albero" },
+    { tipo: 'carta', fronte: 'los tíos', retro: 'gli zii' },
+    { tipo: 'carta', fronte: 'un estudiante', retro: 'uno studente' },
+    { tipo: 'carta', fronte: 'las amigas', retro: 'le amiche' },
+    { tipo: 'scrivi', domanda: 'Mira a tu alrededor y escribe seis cosas que ves, cada una con su artículo. Después, tres en plural.', modello: "Il tavolo, la sedia, lo zaino, l'orologio, la finestra, il telefono. I libri, le sedie, gli zaini." },
+    { tipo: 'dialogo', domanda: 'Un amigo te muestra dibujos y te pregunta qué es cada cosa. Responde con un, uno, una o con el artículo plural.', battute: [{ chi: 'Paolo', it: "Che cos'è questo? 📖" }, { tu: 'Es un libro', modello: 'È un libro.' }, { chi: 'Paolo', it: 'E questo? 🎒' }, { tu: 'Es una mochila', modello: 'È uno zaino.' }, { chi: 'Paolo', it: 'E questa? 🏠' }, { tu: 'Es una casa', modello: 'È una casa.' }, { chi: 'Paolo', it: 'E chi sono? 👩‍🎓👩‍🎓' }, { tu: 'Son las estudiantes', modello: 'Sono le studentesse.' }] }
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

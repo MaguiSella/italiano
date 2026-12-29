@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La mia giornata · Italiano</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main></main>
+<script>
+window.CAPITOLO = {
+  id: 'giornata',
+  titolo: 'La mia giornata',
+  sub: 'Contar la rutina de un día, con los verbos reflexivos.',
+
+  impara: [
+    {
+      titolo: 'La mattina',
+      voci: [
+        { emoji: '⏰', it: 'Mi sveglio alle sette', es: 'Me despierto a las siete' },
+        { emoji: '🛏️', it: 'Mi alzo subito', es: 'Me levanto enseguida' },
+        { emoji: '🚿', it: 'Mi faccio la doccia', es: 'Me ducho' },
+        { emoji: '🪥', it: 'Mi lavo i denti', es: 'Me lavo los dientes' },
+        { emoji: '👕', it: 'Mi vesto', es: 'Me visto' },
+        { emoji: '☕', it: 'Faccio colazione', es: 'Desayuno' }
+      ],
+      avviso: 'la colazione es el desayuno, il pranzo el almuerzo y la cena la cena.'
+    },
+    {
+      titolo: 'Durante il giorno',
+      voci: [
+        { emoji: '🚌', it: 'Vado al lavoro', es: 'Voy al trabajo' },
+        { emoji: '💼', it: 'Comincio a lavorare alle nove', es: 'Empiezo a trabajar a las nueve' },
+        { emoji: '🍝', it: "Pranzo all'una", es: 'Almuerzo a la una' },
+        { emoji: '🏁', it: 'Finisco di lavorare alle sei', es: 'Termino de trabajar a las seis' },
+        { emoji: '🏠', it: 'Torno a casa', es: 'Vuelvo a casa' }
+      ]
+    },
+    {
+      titolo: 'La sera',
+      voci: [
+        { emoji: '🍳', it: 'Preparo la cena', es: 'Preparo la cena' },
+        { emoji: '🍽️', it: 'Ceno con la famiglia', es: 'Ceno con la familia' },
+        { emoji: '📺', it: 'Guardo la TV', es: 'Miro la tele' },
+        { emoji: '📖', it: 'Leggo un libro', es: 'Leo un libro' },
+        { emoji: '🌙', it: 'Vado a letto', es: 'Me voy a la cama' },
+        { emoji: '😴', it: 'Mi addormento', es: 'Me duermo' }
+      ]
+    },
+    {
+      titolo: 'I verbi riflessivi',
+      nota: 'alzarsi (levantarse). El pronombre va delante del verbo, como en español.',
+      voci: [
+        { it: 'io mi alzo', es: 'yo me levanto' },
+        { it: 'tu ti alzi', es: 'tú te levantas' },
+        { it: 'lui / lei si alza', es: 'él / ella se levanta' },
+        { it: 'noi ci alziamo', es: 'nosotros nos levantamos' },
+        { it: 'voi vi alzate', es: 'ustedes se levantan' },
+        { it: 'loro si alzano', es: 'ellos se levantan' }
+      ]
+    },
+    {
+      titolo: 'Tre verbi irregolari',
+      nota: 'Son irregulares y se usan todo el tiempo.',
+      voci: [
+        { emoji: '🛠️', it: 'fare: faccio, fai, fa, facciamo, fate, fanno', es: 'hacer' },
+        { emoji: '🚶', it: 'andare: vado, vai, va, andiamo, andate, vanno', es: 'ir' },
+        { emoji: '🚪', it: 'uscire: esco, esci, esce, usciamo, uscite, escono', es: 'salir' }
+      ]
+    },
+    {
+      titolo: 'Prima, poi, dopo',
+      voci: [
+        { emoji: '1️⃣', it: 'prima', es: 'primero, antes' },
+        { emoji: '2️⃣', it: 'poi', es: 'después, luego' },
+        { emoji: '3️⃣', it: 'dopo', es: 'después' },
+        { emoji: '🏁', it: 'alla fine', es: 'al final' },
+        { emoji: '😴', it: 'prima di dormire', es: 'antes de dormir' },
+        { emoji: '🍽️', it: 'dopo cena', es: 'después de cenar' }
+      ]
+    }
+  ],
+
+  esercizi: [
+    { tipo: 'abbina', sez: 0, coppie: [['despertarse', 'svegliarsi'], ['levantarse', 'alzarsi'], ['vestirse', 'vestirsi'], ['desayunar', 'fare colazione'], ['irse a la cama', 'andare a letto']] },
+    { tipo: 'scelta', domanda: 'Io ___ alle sette.', opzioni: ['mi sveglio', 'si sveglia', 'sveglio mi'], giusta: 0 },
+    { tipo: 'completa', domanda: '¿Te levantas temprano?', frase: 'Tu ___ alzi presto?', risposte: ['ti'] },
+    { tipo: 'completa', domanda: 'Nos vestimos rápido.', frase: 'Noi ___ vestiamo in fretta.', risposte: ['ci'] },
+    { tipo: 'scelta', domanda: 'Marco ___ la doccia la sera.', opzioni: ['si fa', 'mi faccio', 'fa si'], giusta: 0 },
+    { tipo: 'ordina', domanda: 'Me levanto a las siete y media.', parole: ['Mi', 'alzo', 'alle', 'sette', 'e', 'mezza.'] },
+    { tipo: 'scelta', domanda: 'Io ___ colazione al bar.', opzioni: ['faccio', 'fa', 'fare'], giusta: 0 },
+    { tipo: 'scelta', domanda: 'Loro ___ a letto tardi. (andare)', opzioni: ['vanno', 'andano', 'vado'], giusta: 0 },
+    { tipo: 'completa', domanda: 'uscire → io', frase: 'La sera io ___ con gli amici.', risposte: ['esco'] },
+    { tipo: 'ordina', domanda: 'Primero desayuno y después me visto.', parole: ['Prima', 'faccio', 'colazione', 'e', 'poi', 'mi', 'vesto.'] },
+    { tipo: 'scelta', domanda: "«Pranzo all'una» quiere decir…", opzioni: ['Almuerzo a la una', 'Desayuno a la una', 'Ceno a la una'], giusta: 0 },
+    { tipo: 'abbina', coppie: [['io', 'mi alzo'], ['tu', 'ti alzi'], ['lei', 'si alza'], ['noi', 'ci alziamo'], ['voi', 'vi alzate']] },
+    { tipo: 'scelta', domanda: '¿Qué se hace primero a la mañana?', opzioni: ['svegliarsi', 'vestirsi', 'uscire di casa'], giusta: 0 },
+    { tipo: 'completa', domanda: 'guardare → io', frase: 'Dopo cena ___ la TV.', risposte: ['guardo'] },
+    { tipo: 'scelta', domanda: 'Voi a che ora ___ di lavorare? (finire)', opzioni: ['finite', 'finiscono', 'finisci'], giusta: 0 },
+    { tipo: 'scelta', domanda: 'I bambini ___ alle nove di sera. (addormentarsi)', opzioni: ['si addormentano', 'ci addormentiamo', 'si addormenta'], giusta: 0 },
+    { tipo: 'traduci', domanda: 'Me despierto a las siete.', risposte: ['Mi sveglio alle sette.', 'Mi sveglio alle 7.', 'Io mi sveglio alle sette.'] },
+    { tipo: 'traduci', domanda: 'Vuelvo a casa a las seis.', risposte: ['Torno a casa alle sei.', 'Ritorno a casa alle sei.', 'Torno a casa alle 6.'] },
+    { tipo: 'traduci', domanda: 'Nos vamos a la cama tarde.', risposte: ['Andiamo a letto tardi.', 'Noi andiamo a letto tardi.'] },
+    { tipo: 'carta', fronte: 'Me levanto', retro: 'Mi alzo' },
+    { tipo: 'carta', fronte: 'Desayuno', retro: 'Faccio colazione' },
+    { tipo: 'carta', fronte: 'Me ducho', retro: 'Mi faccio la doccia' },
+    { tipo: 'carta', fronte: 'Voy al trabajo', retro: 'Vado al lavoro' },
+    { tipo: 'carta', fronte: 'Vuelvo a casa', retro: 'Torno a casa' },
+    { tipo: 'carta', fronte: 'Me voy a la cama', retro: 'Vado a letto' },
+    { tipo: 'carta', fronte: 'antes de dormir', retro: 'prima di dormire' },
+    { tipo: 'scrivi', domanda: 'Cuenta tu día normal, de la mañana a la noche, con horarios.', modello: "Mi sveglio alle sette e mi alzo subito. Faccio colazione e poi vado al lavoro. Pranzo all'una. La sera torno a casa, ceno alle nove e guardo un film. Vado a letto alle undici." },
+    { tipo: 'dialogo', domanda: 'Te preguntan por tu rutina.', battute: [{ chi: 'Paolo', it: 'A che ora ti svegli la mattina?' }, { tu: 'Responde', modello: 'Mi sveglio alle sette.' }, { chi: 'Paolo', it: 'Fai colazione a casa?' }, { tu: 'Responde y di qué tomas', modello: 'Sì, faccio colazione a casa: prendo un caffè.' }, { chi: 'Paolo', it: 'Cosa fai la sera?' }, { tu: 'Cuenta qué haces', modello: 'Ceno e poi guardo la televisione.' }, { chi: 'Paolo', it: 'A che ora vai a letto?' }, { tu: 'Responde', modello: 'Vado a letto alle undici.' }] }
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

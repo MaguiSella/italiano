@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Il lavoro · Italiano</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main></main>
+<script>
+window.CAPITOLO = {
+  id: 'lavoro',
+  titolo: 'Il lavoro',
+  sub: 'Las profesiones, dónde y cuándo trabajas, y qué te parece tu trabajo.',
+
+  impara: [
+    {
+      titolo: 'Le professioni',
+      nota: 'Muchas cambian la terminación: -o / -a, -iere / -iera. Las que terminan en -ante sirven para los dos.',
+      voci: [
+        { emoji: '🧑‍🏫', it: "l'insegnante", es: 'el docente · la docente' },
+        { emoji: '🩺', it: 'il medico · la dottoressa', es: 'el médico · la médica, la doctora' },
+        { emoji: '💉', it: "l'infermiere · l'infermiera", es: 'el enfermero · la enfermera' },
+        { emoji: '🍽️', it: 'il cameriere · la cameriera', es: 'el mesero, el camarero · la mesera, la camarera' },
+        { emoji: '🛍️', it: 'il commesso · la commessa', es: 'el vendedor · la vendedora (de una tienda)' },
+        { emoji: '🧑‍🍳', it: 'il cuoco · la cuoca', es: 'el cocinero · la cocinera' },
+        { emoji: '💻', it: "l'impiegato · l'impiegata", es: 'el empleado · la empleada (de oficina)' },
+        { emoji: '🏭', it: "l'operaio · l'operaia", es: 'el obrero · la obrera' },
+        { emoji: '⚖️', it: "l'avvocato", es: 'el abogado' },
+        { emoji: '📐', it: "l'ingegnere", es: 'el ingeniero' },
+        { emoji: '🎓', it: 'lo studente · la studentessa', es: 'el estudiante · la estudiante' },
+        { emoji: '🏠', it: 'la casalinga', es: 'el ama de casa' }
+      ],
+      avviso: 'medico, avvocato e ingegnere se usan muchas veces también para una mujer: Maria è medico.'
+    },
+    {
+      titolo: 'Che lavoro fai?',
+      nota: 'Con fare va el artículo: faccio il cameriere. Con essere no va: sono cameriere.',
+      voci: [
+        { emoji: '❓', it: 'Che lavoro fai?', es: '¿En qué trabajas? (tú)' },
+        { emoji: '❓', it: 'Che lavoro fa?', es: '¿En qué trabaja? (usted)' },
+        { emoji: '🍽️', it: 'Faccio il cameriere', es: 'Soy mesero, trabajo de mesero' },
+        { emoji: '🧑‍🏫', it: "Faccio l'insegnante", es: 'Soy docente' },
+        { emoji: '🍽️', it: 'Sono cameriere', es: 'Soy mesero' },
+        { emoji: '💉', it: 'Sono infermiera', es: 'Soy enfermera' },
+        { emoji: '🎓', it: 'Sono studentessa', es: 'Soy estudiante (una mujer)' }
+      ],
+      avviso: 'no se dice «sono un cameriere» ni «faccio cameriere». O essere sin artículo, o fare con artículo.'
+    },
+    {
+      titolo: 'Dove lavori?',
+      voci: [
+        { emoji: '🏢', it: 'in ufficio', es: 'en la oficina' },
+        { emoji: '🏥', it: 'in ospedale', es: 'en el hospital' },
+        { emoji: '🛍️', it: 'in un negozio', es: 'en una tienda' },
+        { emoji: '🍝', it: 'in un ristorante', es: 'en un restaurante' },
+        { emoji: '🏭', it: 'in fabbrica', es: 'en la fábrica' },
+        { emoji: '🏫', it: 'a scuola', es: 'en la escuela' },
+        { emoji: '🏠', it: 'da casa', es: 'desde casa' }
+      ],
+      avviso: 'in ufficio, in ospedale, in fabbrica y a scuola van sin artículo.'
+    },
+    {
+      titolo: 'Lavorare e fare',
+      nota: 'lavorare es regular (-are). fare es irregular.',
+      voci: [
+        { it: 'io lavoro · io faccio', es: 'yo trabajo · yo hago' },
+        { it: 'tu lavori · tu fai', es: 'tú trabajas · tú haces' },
+        { it: 'lui / lei lavora · fa', es: 'él / ella trabaja · hace' },
+        { it: 'noi lavoriamo · facciamo', es: 'nosotros trabajamos · hacemos' },
+        { it: 'voi lavorate · fate', es: 'ustedes trabajan · hacen' },
+        { it: 'loro lavorano · fanno', es: 'ellos trabajan · hacen' }
+      ]
+    },
+    {
+      titolo: "L'orario e le condizioni",
+      voci: [
+        { emoji: '🕘', it: 'Lavoro dalle nove alle cinque', es: 'Trabajo de nueve a cinco' },
+        { emoji: '⏳', it: 'a tempo pieno', es: 'a tiempo completo' },
+        { emoji: '⌛', it: 'part-time', es: 'a medio tiempo, a tiempo parcial' },
+        { emoji: '🌙', it: 'il turno · il turno di notte', es: 'el turno · el turno de noche' },
+        { emoji: '🧑‍🤝‍🧑', it: 'il collega · la collega', es: 'el compañero · la compañera de trabajo' },
+        { emoji: '👔', it: 'il capo', es: 'el jefe' },
+        { emoji: '🏖️', it: 'le ferie', es: 'las vacaciones (del trabajo)' },
+        { emoji: '💶', it: 'lo stipendio', es: 'el sueldo' }
+      ],
+      avviso: "para el horario se dice siempre dalle… alle…: dalle otto alle quattro. Solo con la una cambia: dall'una, all'una."
+    },
+    {
+      titolo: "Com'è il tuo lavoro?",
+      voci: [
+        { emoji: '😊', it: 'Mi piace il mio lavoro', es: 'Me gusta mi trabajo' },
+        { emoji: '🤔', it: 'È interessante', es: 'Es interesante' },
+        { emoji: '😓', it: 'È faticoso', es: 'Es cansador, es pesado' },
+        { emoji: '🥱', it: 'È noioso', es: 'Es aburrido' },
+        { emoji: '🔎', it: 'Cerco lavoro', es: 'Busco trabajo' },
+        { emoji: '📄', it: 'Sono disoccupato · disoccupata', es: 'Estoy desempleado · desempleada' },
+        { emoji: '🧓', it: 'Sono pensionato · pensionata', es: 'Soy jubilado · jubilada' }
+      ]
+    }
+  ],
+
+  esercizi: [
+    { tipo: 'abbina', coppie: [['el mesero', 'il cameriere'], ['la enfermera', "l'infermiera"], ['el cocinero', 'il cuoco'], ['el abogado', "l'avvocato"], ['el obrero', "l'operaio"]] },
+    { tipo: 'scelta', domanda: 'Faccio ___ cameriere.', opzioni: ['un', 'il', 'lo'], giusta: 1, nota: 'Con fare, la profesión lleva artículo determinado: faccio il cameriere.' },
+    { tipo: 'scelta', domanda: 'Maria ___ infermiera.', opzioni: ['è', 'fa', 'ha'], giusta: 0, nota: "Sin artículo va essere. Con fare sería: fa l'infermiera." },
+    { tipo: 'completa', domanda: '¿En qué trabajas?', frase: 'Che lavoro ___?', risposte: ['fai'] },
+    { tipo: 'scelta', domanda: 'lo studente → la ___', opzioni: ['studenta', 'studentrice', 'studentessa'], giusta: 2 },
+    { tipo: 'scelta', domanda: 'Un medico lavora…', opzioni: ['in fabbrica', 'in ospedale', 'in un negozio'], giusta: 1 },
+    { tipo: 'completa', domanda: 'Trabajo en la oficina.', frase: 'Lavoro ___ ufficio.', risposte: ['in'] },
+    { tipo: 'scelta', domanda: 'La commessa lavora…', opzioni: ['in un negozio', 'in ospedale', 'a scuola'], giusta: 0 },
+    { tipo: 'ordina', domanda: 'Trabajo de nueve a cinco.', parole: ['Lavoro', 'dalle', 'nove', 'alle', 'cinque.'] },
+    { tipo: 'abbina', consegna: 'Unir cada persona con su forma de fare', coppie: [['io', 'faccio'], ['tu', 'fai'], ['lei', 'fa'], ['noi', 'facciamo'], ['loro', 'fanno']] },
+    { tipo: 'scelta', domanda: 'Noi ___ in un ristorante.', opzioni: ['lavorate', 'lavorano', 'lavoriamo'], giusta: 2 },
+    { tipo: 'completa', domanda: 'fare → loro', frase: 'I miei genitori ___ gli insegnanti.', risposte: ['fanno'] },
+    { tipo: 'scelta', domanda: '«Le ferie» son…', opzioni: ['las ferias', 'las vacaciones', 'los compañeros'], giusta: 1 },
+    { tipo: 'scelta', domanda: '«Lo stipendio» es…', opzioni: ['el sueldo', 'el horario', 'el jefe'], giusta: 0 },
+    { tipo: 'completa', domanda: 'Me gusta mi trabajo.', frase: 'Mi piace il ___ lavoro.', risposte: ['mio'] },
+    { tipo: 'scelta', consegna: 'Elegir la respuesta que tiene sentido', domanda: '— Che lavoro fa, signora?', opzioni: ['Abito a Milano.', 'Sto bene, grazie.', 'Faccio la cuoca.'], giusta: 2 },
+    { tipo: 'ordina', domanda: 'Mi hermana busca trabajo en Milán.', parole: ['Mia', 'sorella', 'cerca', 'lavoro', 'a', 'Milano.'] },
+    { tipo: 'scelta', domanda: 'Paolo non ha un lavoro: è ___.', opzioni: ['impiegato', 'disoccupato', 'faticoso'], giusta: 1 },
+    { tipo: 'traduci', domanda: 'Soy enfermera y trabajo en un hospital.', risposte: ['Sono infermiera e lavoro in ospedale.', 'Sono infermiera e lavoro in un ospedale.', "Faccio l'infermiera e lavoro in ospedale.", "Faccio l'infermiera e lavoro in un ospedale.", "Sono un'infermiera e lavoro in ospedale.", "Sono un'infermiera e lavoro in un ospedale."] },
+    { tipo: 'traduci', domanda: 'Trabajo de ocho a cuatro.', risposte: ['Lavoro dalle otto alle quattro.', 'Lavoro dalle 8 alle 4.', 'Io lavoro dalle otto alle quattro.', 'Io lavoro dalle 8 alle 4.'] },
+    { tipo: 'traduci', domanda: 'Mi trabajo es interesante.', risposte: ['Il mio lavoro è interessante.'] },
+    { tipo: 'carta', fronte: '¿En qué trabajas?', retro: 'Che lavoro fai?' },
+    { tipo: 'carta', fronte: 'Soy mesero (con fare)', retro: 'Faccio il cameriere' },
+    { tipo: 'carta', fronte: 'la vendedora', retro: 'la commessa' },
+    { tipo: 'carta', fronte: 'el sueldo', retro: 'lo stipendio' },
+    { tipo: 'carta', fronte: 'las vacaciones del trabajo', retro: 'le ferie' },
+    { tipo: 'carta', fronte: 'Busco trabajo', retro: 'Cerco lavoro' },
+    { tipo: 'carta', fronte: 'a tiempo completo', retro: 'a tempo pieno' },
+    { tipo: 'scrivi', domanda: 'Describe tu trabajo (o el de alguien que conoces): qué haces, dónde, en qué horario y si te gusta.', modello: "Faccio l'impiegata e lavoro in un ufficio in centro. Lavoro dalle nove alle cinque, dal lunedì al venerdì. Il mio lavoro è interessante, ma è un po' faticoso. I miei colleghi sono simpatici." },
+    { tipo: 'dialogo', domanda: 'Te preguntan por tu trabajo.', battute: [{ chi: 'Giulia', it: 'Che lavoro fai?' }, { tu: 'Di tu profesión', modello: "Faccio l'infermiera." }, { chi: 'Giulia', it: 'Dove lavori?' }, { tu: 'Di dónde', modello: 'Lavoro in ospedale.' }, { chi: 'Giulia', it: 'Che orario fai?' }, { tu: 'Di tu horario', modello: 'Lavoro dalle otto alle quattro.' }, { chi: 'Giulia', it: 'Ti piace il tuo lavoro?' }, { tu: 'Responde', modello: 'Sì, mi piace molto, ma è faticoso.' }] }
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

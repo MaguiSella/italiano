@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sempre, spesso, mai · Italiano</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main></main>
+<script>
+window.CAPITOLO = {
+  id: 'frequenza',
+  titolo: 'Sempre, spesso, mai',
+  sub: 'Con qué frecuencia se hace algo, y el presente de los verbos regulares.',
+
+  impara: [
+    {
+      titolo: 'Gli avverbi di frequenza',
+      nota: 'De más a menos frecuente.',
+      voci: [
+        { emoji: '🟢', it: 'sempre', es: 'siempre' },
+        { emoji: '🟢', it: 'quasi sempre', es: 'casi siempre' },
+        { emoji: '🟢', it: 'di solito', es: 'normalmente' },
+        { emoji: '🟡', it: 'spesso', es: 'a menudo' },
+        { emoji: '🟡', it: 'a volte · qualche volta', es: 'a veces' },
+        { emoji: '🟠', it: 'raramente', es: 'rara vez' },
+        { emoji: '🔴', it: 'quasi mai', es: 'casi nunca' },
+        { emoji: '🔴', it: 'mai', es: 'nunca' }
+      ]
+    },
+    {
+      titolo: 'Dove si mettono',
+      nota: 'En general van después del verbo. Di solito y a volte suelen ir al principio.',
+      voci: [
+        { it: 'Mangio sempre a casa', es: 'Siempre como en casa' },
+        { it: 'Vado spesso al cinema', es: 'Voy a menudo al cine' },
+        { it: 'Di solito ceno alle otto', es: 'Normalmente ceno a las ocho' },
+        { it: 'A volte leggo un libro', es: 'A veces leo un libro' }
+      ]
+    },
+    {
+      titolo: 'Non… mai',
+      voci: [
+        { emoji: '🚫', it: 'Non bevo mai caffè', es: 'Nunca tomo café' },
+        { emoji: '🚫', it: 'Non guardo quasi mai la TV', es: 'Casi nunca miro la tele' }
+      ],
+      avviso: 'mai siempre lleva non delante del verbo. En español «nunca tomo café»; en italiano non bevo mai caffè.'
+    },
+    {
+      titolo: 'Quante volte?',
+      voci: [
+        { emoji: '📆', it: 'ogni giorno · tutti i giorni', es: 'todos los días' },
+        { emoji: '📆', it: 'una volta alla settimana', es: 'una vez por semana' },
+        { emoji: '📆', it: 'due volte al mese', es: 'dos veces por mes' },
+        { emoji: '📆', it: 'ogni tanto', es: 'de vez en cuando' },
+        { emoji: '❓', it: 'Quante volte alla settimana?', es: '¿Cuántas veces por semana?' }
+      ]
+    },
+    {
+      titolo: 'Il presente: verbi in -are',
+      nota: 'parlare (hablar). Igual: mangiare, lavorare, guardare, cenare, abitare.',
+      voci: [
+        { it: 'io parlo', es: 'yo hablo' },
+        { it: 'tu parli', es: 'tú hablas' },
+        { it: 'lui / lei parla', es: 'él / ella habla' },
+        { it: 'noi parliamo', es: 'nosotros hablamos' },
+        { it: 'voi parlate', es: 'ustedes hablan (vosotros habláis)' },
+        { it: 'loro parlano', es: 'ellos hablan' }
+      ]
+    },
+    {
+      titolo: 'Verbi in -ere',
+      nota: 'prendere (tomar, agarrar). Igual: leggere, scrivere, vedere, vivere.',
+      voci: [
+        { it: 'io prendo', es: 'yo tomo' },
+        { it: 'tu prendi', es: 'tú tomas' },
+        { it: 'lui / lei prende', es: 'él / ella toma' },
+        { it: 'noi prendiamo', es: 'nosotros tomamos' },
+        { it: 'voi prendete', es: 'ustedes toman' },
+        { it: 'loro prendono', es: 'ellos toman' }
+      ]
+    },
+    {
+      titolo: 'Verbi in -ire',
+      nota: 'dormire (dormir). Igual: partire, aprire, sentire.',
+      voci: [
+        { it: 'io dormo', es: 'yo duermo' },
+        { it: 'tu dormi', es: 'tú duermes' },
+        { it: 'lui / lei dorme', es: 'él / ella duerme' },
+        { it: 'noi dormiamo', es: 'nosotros dormimos' },
+        { it: 'voi dormite', es: 'ustedes duermen' },
+        { it: 'loro dormono', es: 'ellos duermen' }
+      ],
+      avviso: 'algunos verbos en -ire agregan -isc-: finire → finisco, finisci, finisce, finiamo, finite, finiscono. Igual capire, preferire y pulire.'
+    }
+  ],
+
+  esercizi: [
+    { tipo: 'abbina', coppie: [['siempre', 'sempre'], ['a menudo', 'spesso'], ['a veces', 'a volte'], ['nunca', 'mai'], ['normalmente', 'di solito']] },
+    { tipo: 'scelta', consegna: 'Elegir la frase que está bien armada', domanda: 'Nunca tomo café.', opzioni: ['Non bevo mai caffè.', 'Bevo mai caffè.', 'Mai non bevo caffè.'], giusta: 0 },
+    { tipo: 'completa', domanda: 'parlare → io', frase: 'Io ___ italiano.', risposte: ['parlo'] },
+    { tipo: 'completa', domanda: 'cenare → noi', frase: 'Noi ___ alle otto.', risposte: ['ceniamo'] },
+    { tipo: 'scelta', domanda: 'Loro ___ molto. (dormire)', opzioni: ['dormono', 'dormano', 'dormiscono'], giusta: 0 },
+    { tipo: 'scelta', domanda: 'Tu ___ il compito? (finire)', opzioni: ['finisci', 'fini', 'finite'], giusta: 0, nota: 'Finire es de los que agregan -isc-.' },
+    { tipo: 'ordina', domanda: 'Voy a menudo al cine.', parole: ['Vado', 'spesso', 'al', 'cinema.'] },
+    { tipo: 'ordina', domanda: 'Casi nunca miro la tele.', parole: ['Non', 'guardo', 'quasi', 'mai', 'la', 'TV.'] },
+    { tipo: 'scelta', domanda: '«Ogni tanto» quiere decir…', opzioni: ['de vez en cuando', 'todos los días', 'nunca'], giusta: 0 },
+    { tipo: 'completa', domanda: 'Voy al gimnasio dos veces por semana.', frase: 'Vado in palestra due ___ alla settimana.', risposte: ['volte'] },
+    { tipo: 'scelta', domanda: 'Lei ___ un caffè al bar. (prendere)', opzioni: ['prende', 'prenda', 'prendi'], giusta: 0 },
+    { tipo: 'abbina', coppie: [['io', 'parlo'], ['tu', 'parli'], ['lui', 'parla'], ['noi', 'parliamo'], ['loro', 'parlano']] },
+    { tipo: 'scelta', domanda: 'Voi ___ a casa? (mangiare)', opzioni: ['mangiate', 'mangiamo', 'mangiano'], giusta: 0 },
+    { tipo: 'completa', domanda: 'Normalmente ceno a las ocho.', frase: '___ solito ceno alle otto.', risposte: ['Di'] },
+    { tipo: 'scelta', domanda: '¿Cuál indica más frecuencia?', opzioni: ['quasi sempre', 'a volte', 'raramente'], giusta: 0 },
+    { tipo: 'scelta', domanda: 'Io ___ l\'italiano, ma non lo parlo bene. (capire)', opzioni: ['capisco', 'capo', 'capisce'], giusta: 0 },
+    { tipo: 'traduci', domanda: 'Siempre como en casa.', risposte: ['Mangio sempre a casa.', 'Io mangio sempre a casa.', 'Mangio sempre in casa.'] },
+    { tipo: 'traduci', domanda: 'Nunca duermo por la tarde.', risposte: ['Non dormo mai il pomeriggio.', 'Non dormo mai di pomeriggio.', 'Non dormo mai nel pomeriggio.', 'Il pomeriggio non dormo mai.'] },
+    { tipo: 'traduci', domanda: 'A veces leemos un libro.', risposte: ['A volte leggiamo un libro.', 'Qualche volta leggiamo un libro.', 'Leggiamo a volte un libro.'] },
+    { tipo: 'carta', fronte: 'a menudo', retro: 'spesso' },
+    { tipo: 'carta', fronte: 'casi nunca', retro: 'quasi mai' },
+    { tipo: 'carta', fronte: 'todos los días', retro: 'ogni giorno' },
+    { tipo: 'carta', fronte: 'una vez por semana', retro: 'una volta alla settimana' },
+    { tipo: 'carta', fronte: 'ellos hablan', retro: 'loro parlano' },
+    { tipo: 'carta', fronte: 'nosotros dormimos', retro: 'noi dormiamo' },
+    { tipo: 'carta', fronte: 'yo termino', retro: 'io finisco' },
+    { tipo: 'scrivi', domanda: 'Escribe cinco frases sobre tus hábitos con sempre, spesso, qualche volta, raramente y mai.', modello: 'Faccio sempre colazione. Vado spesso al cinema. Qualche volta cucino la sera. Guardo raramente la televisione. Non vado mai in palestra.' },
+    { tipo: 'dialogo', domanda: 'Una encuesta sobre tus hábitos.', battute: [{ chi: 'Giulia', it: 'Vai spesso al cinema?' }, { tu: 'Casi nunca', modello: 'No, vado raramente al cinema.' }, { chi: 'Giulia', it: 'Fai sport?' }, { tu: 'A veces', modello: 'Sì, qualche volta.' }, { chi: 'Giulia', it: 'Cucini tu a casa?' }, { tu: 'Casi siempre', modello: 'Sì, cucino quasi sempre io.' }, { chi: 'Giulia', it: 'Lavori la domenica?' }, { tu: 'Nunca', modello: 'No, non lavoro mai la domenica.' }] }
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

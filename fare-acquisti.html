@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fare acquisti · Italiano</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main></main>
+<script>
+window.CAPITOLO = {
+  id: 'acquisti',
+  titolo: 'Fare acquisti',
+  sub: 'Comprar ropa y otras cosas: pedir, probar y pagar, con los pronombres lo, la, li, le.',
+
+  impara: [
+    {
+      titolo: 'In un negozio',
+      stile: 'frasi',
+      voci: [
+        { it: 'Buongiorno, desidera?', es: 'Buenos días, ¿qué desea?' },
+        { it: 'Cerco un regalo per mia madre.', es: 'Busco un regalo para mi madre.' },
+        { it: 'Cerco un paio di scarpe comode.', es: 'Busco un par de zapatos cómodos.' },
+        { it: 'Avete questa giacca in blu?', es: '¿Tienen esta chaqueta en azul?' },
+        { it: 'Dove sono i camerini?', es: '¿Dónde están los probadores?' },
+        { it: "C'è uno sconto?", es: '¿Hay descuento?' },
+        { it: 'È in saldo: costa la metà.', es: 'Está en liquidación, en rebajas: cuesta la mitad.' },
+        { it: 'Ci penso un momento, grazie.', es: 'Lo pienso un momento, gracias.' }
+      ],
+      avviso: 'un paio es masculino, pero su plural es irregular y femenino: un paio di scarpe, due paia di calze.'
+    },
+    {
+      titolo: 'Taglie e materiali',
+      stile: 'parole',
+      voci: [
+        { emoji: '📏', it: 'la taglia', es: 'la talla, el talle (ropa)' },
+        { emoji: '👟', it: 'il numero', es: 'el número (zapatos)' },
+        { emoji: '↔️', it: 'stretto · largo', es: 'ajustado · ancho, holgado' },
+        { emoji: '↕️', it: 'corto · lungo', es: 'corto · largo' },
+        { emoji: '🪶', it: 'leggero · pesante', es: 'liviano, ligero · grueso, abrigado' },
+        { emoji: '🛋️', it: 'comodo · elegante', es: 'cómodo · elegante' },
+        { emoji: '👕', it: 'di cotone', es: 'de algodón' },
+        { emoji: '🧶', it: 'di lana', es: 'de lana' },
+        { emoji: '👜', it: 'di pelle', es: 'de cuero, de piel' },
+        { emoji: '🧣', it: 'di seta', es: 'de seda' }
+      ],
+      avviso: 'largo no es «largo» sino ancho: una gonna larga es una falda ancha. «Largo» se dice lungo.'
+    },
+    {
+      titolo: 'Lo, la, li, le',
+      stile: 'regole',
+      nota: 'Reemplazan una cosa o una persona que ya se nombró. Concuerdan con ella en género y número.',
+      voci: [
+        { it: 'il maglione → Lo prendo.', es: 'el suéter → Me lo llevo.' },
+        { it: 'la giacca → La provo.', es: 'la chaqueta → Me la pruebo.' },
+        { it: 'i pantaloni → Li compro.', es: 'los pantalones → Los compro.' },
+        { it: 'le scarpe → Le prendo.', es: 'los zapatos → Me los llevo.' },
+        { it: 'Conosci Marco? → Sì, lo conosco.', es: '¿Conoces a Marco? → Sí, lo conozco.' },
+        { it: 'Conosci Anna? → No, non la conosco.', es: '¿Conoces a Anna? → No, no la conozco.' },
+        { it: 'Dove sono i guanti? → Non li trovo.', es: '¿Dónde están los guantes? → No los encuentro.' },
+        { it: 'E le chiavi? → Le ho io.', es: '¿Y las llaves? → Las tengo yo.' }
+      ],
+      avviso: 'el género es el de la palabra italiana, no el de la española: le scarpe es femenino, así que «me los llevo» es le prendo.'
+    },
+    {
+      titolo: 'Dove va il pronome?',
+      stile: 'frasi',
+      nota: 'Va delante del verbo conjugado. Con un infinitivo se pega al final, y el infinitivo pierde la -e. Con potere, dovere y volere valen las dos posiciones.',
+      voci: [
+        { it: 'Lo compro domani.', es: 'Lo compro mañana.' },
+        { it: 'Non la prendo: è troppo cara.', es: 'No me la llevo: es demasiado cara.' },
+        { it: 'Posso provarlo?', es: '¿Puedo probármelo?' },
+        { it: 'Lo posso provare?', es: '¿Me lo puedo probar?' },
+        { it: 'Voglio comprarle.', es: 'Quiero comprarlas.' },
+        { it: 'Devo cambiarli.', es: 'Tengo que cambiarlos.' },
+        { it: 'Preferisco provarla prima.', es: 'Prefiero probármela antes.' },
+        { it: 'Non lo voglio.', es: 'No lo quiero.' }
+      ],
+      avviso: 'non va delante del pronombre: non lo prendo, nunca «lo non prendo». Y provare en la tienda no necesita «me»: posso provarlo?'
+    },
+    {
+      titolo: 'Nome e aggettivo',
+      stile: 'regole',
+      nota: 'El adjetivo concuerda con el sustantivo. Los que terminan en -o tienen cuatro formas. Los que terminan en -e tienen dos, iguales para masculino y femenino: -e en singular, -i en plural.',
+      voci: [
+        { it: 'un maglione nero · una gonna nera', es: 'un suéter negro · una falda negra' },
+        { it: 'due maglioni neri · due gonne nere', es: 'dos suéteres negros · dos faldas negras' },
+        { it: 'un cappotto elegante · una giacca elegante', es: 'un abrigo elegante · una chaqueta elegante' },
+        { it: 'due cappotti eleganti · due giacche eleganti', es: 'dos abrigos elegantes · dos chaquetas elegantes' },
+        { it: 'un vestito verde · due camicie verdi', es: 'un vestido verde · dos camisas verdes' },
+        { it: 'una borsa grande · due borse grandi', es: 'un bolso grande · dos bolsos grandes' },
+        { it: 'una sciarpa blu · due sciarpe blu', es: 'una bufanda azul · dos bufandas azules' },
+        { it: 'un maglione rosa · i guanti viola', es: 'un suéter rosa · los guantes violetas' },
+        { it: 'una gonna lunga · due gonne lunghe', es: 'una falda larga · dos faldas largas (con h)' }
+      ],
+      avviso: 'el plural de los adjetivos en -e es -i también en femenino: le scarpe verdi, le borse grandi. Blu, rosa, viola y beige no cambian nunca.'
+    },
+    {
+      titolo: 'Pagare',
+      stile: 'frasi',
+      voci: [
+        { it: "Dov'è la cassa?", es: '¿Dónde está la caja?' },
+        { it: 'Posso pagare con la carta?', es: '¿Puedo pagar con tarjeta?' },
+        { it: 'Pago in contanti.', es: 'Pago en efectivo.' },
+        { it: 'Ecco lo scontrino.', es: 'Aquí tiene el ticket, el recibo.' },
+        { it: 'Ecco il resto.', es: 'Aquí tiene el vuelto, el cambio.' },
+        { it: 'Vuole un sacchetto?', es: '¿Quiere una bolsa?' },
+        { it: 'È un regalo: può fare un pacchetto?', es: 'Es un regalo: ¿puede envolverlo?' },
+        { it: 'Posso cambiarlo, se non va bene?', es: '¿Puedo cambiarlo si no queda bien?' }
+      ],
+      avviso: 'la carta es la tarjeta (y también el papel). Una carta para mandar por correo es una lettera.'
+    }
+  ],
+
+  esercizi: [
+    { tipo: 'scelta', sez: 0, consegna: 'Elegir la respuesta que tiene sentido', domanda: '— Buongiorno, desidera?', opzioni: ['Sono le quattro.', 'Arrivederci!', 'Cerco una camicia per mio padre.'], giusta: 2 },
+    { tipo: 'completa', sez: 0, domanda: 'Busco un par de zapatos negros.', frase: 'Cerco un ___ di scarpe nere.', risposte: ['paio'] },
+    { tipo: 'ordina', sez: 0, domanda: '¿Tienen esta falda en rojo?', parole: ['Avete', 'questa', 'gonna', 'in', 'rosso?'] },
+    { tipo: 'scelta', sez: 1, domanda: '«Questa gonna è troppo larga» quiere decir que la falda es demasiado…', opzioni: ['larga', 'ancha', 'cara'], giusta: 1, nota: 'Largo es ancho. «Largo» se dice lungo.' },
+    { tipo: 'abbina', sez: 1, coppie: [['de lana', 'di lana'], ['de cuero', 'di pelle'], ['de seda', 'di seta'], ['de algodón', 'di cotone'], ['ajustado', 'stretto']] },
+    { tipo: 'completa', sez: 1, domanda: 'Estos pantalones son demasiado largos.', frase: 'Questi pantaloni sono troppo ___.', risposte: ['lunghi'] },
+    { tipo: 'scelta', sez: 2, domanda: 'Bella questa giacca! ___ prendo.', opzioni: ['Lo', 'La', 'Le'], giusta: 1 },
+    { tipo: 'scelta', sez: 2, domanda: 'Questi stivali sono comodi: ___ compro.', opzioni: ['li', 'le', 'lo'], giusta: 0, nota: 'Gli stivali es masculino plural: li.' },
+    { tipo: 'completa', sez: 2, domanda: 'El sombrero es bonito: me lo llevo.', frase: 'Il cappello è bello: ___ prendo.', risposte: ['lo'] },
+    { tipo: 'abbina', sez: 2, consegna: 'Unir cada cosa con su pronombre', coppie: [['il cappotto', 'lo'], ['la sciarpa', 'la'], ['i guanti', 'li'], ['le calze', 'le']] },
+    { tipo: 'scelta', sez: 3, domanda: 'Para decir «No lo quiero»…', opzioni: ['Lo non voglio.', 'Non voglio lo.', 'Non lo voglio.'], giusta: 2 },
+    { tipo: 'completa', sez: 3, consegna: 'Escribir el infinitivo con el pronombre pegado', domanda: '¿Puedo probármela? (la gonna)', frase: 'Bella questa gonna! Posso ___?', risposte: ['provarla'], nota: 'Provare + la = provarla: el infinitivo pierde la -e.' },
+    { tipo: 'ordina', sez: 3, domanda: 'Estos zapatos me gustan: quiero comprarlos.', parole: ['Queste', 'scarpe', 'mi', 'piacciono:', 'voglio', 'comprarle.'] },
+    { tipo: 'scelta', sez: 4, domanda: 'Due camicie ___.', opzioni: ['elegante', 'elegantes', 'eleganti'], giusta: 2, nota: 'Los adjetivos en -e hacen el plural en -i, también en femenino.' },
+    { tipo: 'scelta', sez: 4, domanda: 'Mi piacciono i guanti ___.', opzioni: ['violi', 'viola', 'viole'], giusta: 1, nota: 'Viola no cambia nunca.' },
+    { tipo: 'completa', sez: 4, domanda: 'Las botas marrones cuestan cien euros.', frase: 'Gli stivali ___ costano cento euro.', risposte: ['marroni'] },
+    { tipo: 'completa', sez: 4, domanda: 'Tengo dos bufandas largas.', frase: 'Ho due sciarpe ___.', risposte: ['lunghe'] },
+    { tipo: 'scelta', sez: 5, consegna: 'Elegir la respuesta que tiene sentido', domanda: '— Come vuole pagare?', opzioni: ['Con la carta, grazie.', 'La 42, grazie.', 'Di cotone.'], giusta: 0 },
+    { tipo: 'completa', sez: 5, domanda: 'Aquí tiene el vuelto.', frase: 'Ecco il ___.', risposte: ['resto'] },
+    { tipo: 'ordina', sez: 5, domanda: 'No tengo efectivo: pago con tarjeta.', parole: ['Non', 'ho', 'contanti:', 'pago', 'con', 'la', 'carta.'] },
+    { tipo: 'traduci', domanda: 'Me gusta esta camisa: me la llevo.', risposte: ['Mi piace questa camicia: la prendo.', 'Questa camicia mi piace: la prendo.', 'Mi piace questa camicia: la compro.', 'Questa camicia mi piace: la compro.', 'Mi piace questa camicia e la prendo.'] },
+    { tipo: 'traduci', domanda: '¿Puedo probarme estos pantalones?', risposte: ['Posso provare questi pantaloni?', 'Posso provarmi questi pantaloni?', 'Mi posso provare questi pantaloni?', 'Posso provare questi pantaloni, per favore?'] },
+    { tipo: 'traduci', domanda: 'Los zapatos son demasiado ajustados.', risposte: ['Le scarpe sono troppo strette.', 'Queste scarpe sono troppo strette.', 'Le scarpe mi stanno troppo strette.'] },
+    { tipo: 'traduci', domanda: 'Busco un suéter verde de lana.', risposte: ['Cerco un maglione verde di lana.', 'Cerco un maglione di lana verde.', 'Vorrei un maglione verde di lana.', 'Vorrei un maglione di lana verde.', 'Io cerco un maglione verde di lana.', 'Sto cercando un maglione verde di lana.'] },
+    { tipo: 'carta', fronte: 'el probador', retro: 'il camerino' },
+    { tipo: 'carta', fronte: 'un par de zapatos · dos pares', retro: 'un paio di scarpe · due paia' },
+    { tipo: 'carta', fronte: 'ancho, holgado', retro: 'largo' },
+    { tipo: 'carta', fronte: 'de cuero', retro: 'di pelle' },
+    { tipo: 'carta', fronte: 'Me los llevo (los zapatos)', retro: 'Le prendo' },
+    { tipo: 'carta', fronte: '¿Puedo probármelo?', retro: 'Posso provarlo? · Lo posso provare?' },
+    { tipo: 'carta', fronte: 'en efectivo', retro: 'in contanti' },
+    { tipo: 'carta', fronte: 'Está en liquidación, en rebajas', retro: 'È in saldo' },
+    { tipo: 'scrivi', domanda: 'El sábado tienes una fiesta. Escribe un mensaje a una amiga: qué buscas, qué viste en una tienda, cuánto cuesta y si lo vas a comprar.', guida: ['Sabato vado a una festa e cerco …', 'Ho visto … in un negozio del centro', 'Costa … ma è in saldo', 'Domani lo provo / la provo …'], modello: 'Ciao Sara! Sabato vado a una festa e cerco un vestito elegante. Ho visto un vestito blu di seta in un negozio del centro: è molto bello. Costa ottanta euro, ma è in saldo. Domani lo provo e, se va bene, lo compro. Vieni con me?' },
+    { tipo: 'dialogo', domanda: 'En una tienda de ropa: buscas una chaqueta.', battute: [{ chi: 'Commessa', it: 'Buongiorno, desidera?' }, { tu: 'Buscas una chaqueta gris de lana', modello: 'Buongiorno. Cerco una giacca grigia di lana.' }, { chi: 'Commessa', it: 'Che taglia porta?' }, { tu: 'Di tu talla y pregunta si puedes probártela', modello: 'Porto la M. Posso provarla?' }, { chi: 'Commessa', it: 'Certo, i camerini sono lì. … Come va?' }, { tu: 'Es un poco ajustada: pide una talla más grande', modello: "È un po' stretta. Avete una taglia più grande?" }, { chi: 'Commessa', it: 'Ecco la L. Costa novanta euro, ma è in saldo: sessanta.' }, { tu: 'Te la llevas; pregunta si puedes pagar con tarjeta', modello: 'Questa va bene, la prendo. Posso pagare con la carta?' }] }
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

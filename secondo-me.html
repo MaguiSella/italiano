@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Secondo me… · Italiano</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main></main>
+<script>
+window.CAPITOLO = {
+  id: 'opinioni',
+  titolo: 'Secondo me…',
+  sub: 'Dar tu opinión, estar de acuerdo o no, y unir las ideas con conectores.',
+
+  impara: [
+    {
+      titolo: 'Secondo me',
+      stile: 'frasi',
+      nota: 'Secondo me y per me van con el verbo de siempre, en indicativo. Son la forma más simple de opinar.',
+      voci: [
+        { it: 'Secondo me è una buona idea.', es: 'Para mí es una buena idea.' },
+        { it: 'Secondo me questo film è molto bello.', es: 'En mi opinión esta película es muy linda.' },
+        { it: 'Per me è troppo caro.', es: 'Para mí es demasiado caro.' },
+        { it: 'Secondo me hai lavorato troppo.', es: 'Para mí trabajaste demasiado.' },
+        { it: 'Secondo Anna il libro è noioso.', es: 'Según Anna el libro es aburrido.' },
+        { it: 'Secondo te è difficile?', es: '¿Te parece difícil?' },
+        { it: 'Cosa pensi di questo film?', es: '¿Qué piensas de esta película?' },
+        { it: 'E tu, cosa ne pensi?', es: 'Y tú, ¿qué opinas?' }
+      ],
+      avviso: 'se dice secondo me, secondo te, secondo lui. Nunca «secondo io».'
+    },
+    {
+      titolo: 'Sì, no, dipende',
+      stile: 'frasi',
+      voci: [
+        { it: 'Penso di sì.', es: 'Creo que sí.' },
+        { it: 'Penso di no.', es: 'Creo que no.' },
+        { it: 'Credo di sì.', es: 'Creo que sí.' },
+        { it: 'Forse.', es: 'Quizás.' },
+        { it: 'Dipende.', es: 'Depende.' },
+        { it: 'Dipende dal prezzo.', es: 'Depende del precio.' },
+        { it: 'Non lo so.', es: 'No lo sé.' },
+        { it: 'Sicuramente!', es: '¡Seguro!' },
+        { it: 'Non sono sicuro. · Non sono sicura.', es: 'No estoy seguro. · No estoy segura.' }
+      ],
+      avviso: '«creo que sí» lleva di, no che: penso di sì. Y dipende va con da: dipende dal tempo, dipende da te.'
+    },
+    {
+      titolo: "D'accordo o no?",
+      stile: 'frasi',
+      voci: [
+        { it: "Sono d'accordo.", es: 'Estoy de acuerdo.' },
+        { it: "Sono d'accordo con te.", es: 'Estoy de acuerdo contigo.' },
+        { it: "Non sono d'accordo.", es: 'No estoy de acuerdo.' },
+        { it: 'Hai ragione.', es: 'Tienes razón.' },
+        { it: 'È vero.', es: 'Es verdad.' },
+        { it: 'Non è vero.', es: 'No es verdad.' },
+        { it: 'Esatto!', es: '¡Exacto!' },
+        { it: "Anch'io.", es: 'Yo también.' },
+        { it: "Neanch'io.", es: 'Yo tampoco.' },
+        { it: 'Sì, ma…', es: 'Sí, pero…' }
+      ],
+      avviso: "estar de acuerdo va con essere: sono d'accordo, no «sto d'accordo». Tener razón va con avere, como en español."
+    },
+    {
+      titolo: 'Dice che…',
+      stile: 'frasi',
+      nota: 'Después de dire, sapere, essere sicuro, è vero, leggere y sentire, la frase con che lleva el verbo en indicativo.',
+      voci: [
+        { it: 'Marco dice che il film è noioso.', es: 'Marco dice que la película es aburrida.' },
+        { it: 'So che hai ragione.', es: 'Sé que tienes razón.' },
+        { it: 'Sono sicura che Anna viene.', es: 'Estoy segura de que Anna viene.' },
+        { it: "È vero che in città c'è molto traffico.", es: 'Es verdad que en la ciudad hay mucho tráfico.' },
+        { it: 'Ho letto che domani piove.', es: 'Leí que mañana llueve.' },
+        { it: 'Ho sentito che il ristorante è chiuso.', es: 'Oí que el restaurante está cerrado.' },
+        { it: 'Lo sai che Luca lavora da casa?', es: '¿Sabes que Luca trabaja desde casa?' },
+        { it: 'Tutti dicono che è una bella città.', es: 'Todos dicen que es una linda ciudad.' }
+      ],
+      avviso: 'sono sicuro che, sin «di»: no se dice «sono sicuro di che». Con penso y credo las frases con che piden otra forma del verbo, que se ve más adelante: por ahora usa secondo me.'
+    },
+    {
+      titolo: 'I connettivi',
+      stile: 'parole',
+      nota: 'Las palabras que unen las ideas.',
+      voci: [
+        { emoji: '➕', it: 'e', es: 'y' },
+        { emoji: '🔀', it: 'o', es: 'o' },
+        { emoji: '✋', it: 'ma', es: 'pero' },
+        { emoji: '🤔', it: 'però', es: 'pero, sin embargo' },
+        { emoji: '↔️', it: 'invece', es: 'en cambio' },
+        { emoji: '👥', it: 'anche', es: 'también' },
+        { emoji: '👉', it: 'allora', es: 'entonces' },
+        { emoji: '✅', it: 'infatti', es: 'de hecho, en efecto' },
+        { emoji: '➡️', it: 'quindi', es: 'así que, por eso' },
+        { emoji: '💡', it: 'perché', es: 'porque' },
+        { emoji: '✨', it: 'non solo… ma anche', es: 'no solo… sino también' }
+      ],
+      avviso: 'infatti confirma lo que acabas de decir: no es «en fin». Y anche va delante de la palabra a la que se refiere: anche io, anche Marco.'
+    },
+    {
+      titolo: 'Temi per discutere',
+      stile: 'frasi',
+      nota: 'Tres temas de todos los días: ciudad o campo, cine o series, trabajar desde casa.',
+      voci: [
+        { it: "In città ci sono molti servizi, però c'è troppo traffico.", es: 'En la ciudad hay muchos servicios, pero hay demasiado tráfico.' },
+        { it: "In campagna c'è silenzio, ma i negozi sono lontani.", es: 'En el campo hay silencio, pero las tiendas quedan lejos.' },
+        { it: 'Io preferisco il cinema, mio fratello invece guarda le serie.', es: 'Yo prefiero el cine; mi hermano, en cambio, mira series.' },
+        { it: 'Amo le serie, infatti guardo una puntata ogni sera.', es: 'Me encantan las series, de hecho miro un episodio cada noche.' },
+        { it: 'Lavoro da casa, quindi non prendo la metro.', es: 'Trabajo desde casa, así que no tomo el metro, el subte.' },
+        { it: 'Lavorare da casa non è solo comodo, ma anche economico.', es: 'Trabajar desde casa no solo es cómodo, sino también económico.' },
+        { it: 'In ufficio vedo i colleghi, a casa invece sono sola.', es: 'En la oficina veo a los colegas; en casa, en cambio, estoy sola.' },
+        { it: 'Allora, cosa facciamo: cinema o serie?', es: 'Entonces, ¿qué hacemos: cine o serie?' }
+      ],
+      avviso: 'lavorare da casa, con da, es «trabajar desde casa».'
+    }
+  ],
+
+  esercizi: [
+    { tipo: 'scelta', sez: 0, domanda: '___ me questo ristorante è troppo caro.', opzioni: ['Secondo', 'Dopo', 'Penso'], giusta: 0 },
+    { tipo: 'scelta', sez: 0, domanda: 'Para decir «en mi opinión»…', opzioni: ['secondo io', 'secondo me', 'secondo mio'], giusta: 1 },
+    { tipo: 'ordina', sez: 0, domanda: 'Para mí es una ciudad muy linda.', parole: ['Secondo', 'me', 'è', 'una', 'città', 'molto', 'bella.'] },
+    { tipo: 'completa', sez: 0, domanda: '¿Qué piensas de esta ciudad?', frase: 'Cosa ___ di questa città?', risposte: ['pensi'] },
+    { tipo: 'scelta', sez: 1, consegna: 'Elegir la respuesta correcta', domanda: '— Il museo è aperto la domenica?', opzioni: ['Penso che sì.', 'Penso sì.', 'Penso di sì.'], giusta: 2, nota: '«Creo que sí» lleva di: penso di sì.' },
+    { tipo: 'completa', sez: 1, domanda: 'Depende del tiempo.', frase: 'Dipende ___ tempo.', risposte: ['dal'] },
+    { tipo: 'abbina', sez: 1, coppie: [['Creo que sí', 'Penso di sì'], ['Creo que no', 'Penso di no'], ['Depende', 'Dipende'], ['No lo sé', 'Non lo so'], ['Quizás', 'Forse']] },
+    { tipo: 'scelta', sez: 2, domanda: "Io ___ d'accordo con te.", opzioni: ['ho', 'sono', 'sto'], giusta: 1 },
+    { tipo: 'scelta', sez: 2, domanda: 'Paolo ___ ragione: il film era troppo lungo.', opzioni: ['è', 'fa', 'ha'], giusta: 2 },
+    { tipo: 'scelta', sez: 2, consegna: 'Elegir la respuesta que tiene sentido', domanda: '— Io non guardo mai la TV.', opzioni: ["Anch'io.", "Neanch'io.", 'Penso di sì.'], giusta: 1, nota: "Después de una frase negativa va neanch'io: «yo tampoco»." },
+    { tipo: 'scelta', sez: 3, domanda: 'Maria dice ___ il treno è in ritardo.', opzioni: ['di', 'che', 'come'], giusta: 1 },
+    { tipo: 'completa', sez: 3, domanda: 'Sé que estás cansada.', frase: '___ che sei stanca.', risposte: ['So'] },
+    { tipo: 'ordina', sez: 3, domanda: 'Estoy seguro de que Luca viene.', parole: ['Sono', 'sicuro', 'che', 'Luca', 'viene.'] },
+    { tipo: 'scelta', sez: 4, domanda: "Mi piace il mare, ___ quest'anno vado in montagna.", opzioni: ['infatti', 'però', 'perché'], giusta: 1 },
+    { tipo: 'scelta', sez: 4, domanda: "Ho perso l'autobus, ___ sono arrivato tardi.", opzioni: ['quindi', 'ma', 'o'], giusta: 0 },
+    { tipo: 'abbina', sez: 4, coppie: [['en cambio', 'invece'], ['de hecho', 'infatti'], ['por eso', 'quindi'], ['también', 'anche'], ['porque', 'perché']] },
+    { tipo: 'scelta', sez: 5, domanda: 'Io amo la città; mia sorella, ___, preferisce la campagna.', opzioni: ['infatti', 'quindi', 'invece'], giusta: 2 },
+    { tipo: 'completa', sez: 5, domanda: 'Los viernes trabajo desde casa.', frase: 'Il venerdì lavoro ___ casa.', risposte: ['da'] },
+    { tipo: 'completa', sez: 5, domanda: 'El cine no solo es lindo, sino también barato.', frase: 'Il cinema non è solo bello, ma ___ economico.', risposte: ['anche'] },
+    { tipo: 'traduci', domanda: 'Para mí tienes razón.', risposte: ['Secondo me hai ragione.', 'Per me hai ragione.', 'Secondo me tu hai ragione.', 'Per me tu hai ragione.'] },
+    { tipo: 'traduci', domanda: 'No estoy de acuerdo contigo.', risposte: ["Non sono d'accordo con te.", "Io non sono d'accordo con te.", "Con te non sono d'accordo."] },
+    { tipo: 'traduci', domanda: 'Anna dice que la película es aburrida.', risposte: ['Anna dice che il film è noioso.', 'Anna dice che è un film noioso.', 'Anna dice che la pellicola è noiosa.'] },
+    { tipo: 'traduci', domanda: 'Me gusta la ciudad, pero prefiero el campo.', risposte: ['Mi piace la città, ma preferisco la campagna.', 'Mi piace la città, però preferisco la campagna.', 'La città mi piace, ma preferisco la campagna.', 'La città mi piace, però preferisco la campagna.', 'A me piace la città, ma preferisco la campagna.', 'A me piace la città, però preferisco la campagna.', 'Mi piace la città, ma io preferisco la campagna.'] },
+    { tipo: 'carta', fronte: 'en mi opinión', retro: 'secondo me' },
+    { tipo: 'carta', fronte: 'Creo que sí', retro: 'Penso di sì' },
+    { tipo: 'carta', fronte: 'Tienes razón', retro: 'Hai ragione' },
+    { tipo: 'carta', fronte: 'Estoy de acuerdo', retro: "Sono d'accordo" },
+    { tipo: 'carta', fronte: 'Depende', retro: 'Dipende' },
+    { tipo: 'carta', fronte: 'en cambio', retro: 'invece' },
+    { tipo: 'carta', fronte: 'de hecho', retro: 'infatti' },
+    { tipo: 'carta', fronte: 'Yo tampoco', retro: "Neanch'io" },
+    { tipo: 'scrivi', domanda: 'Da tu opinión: ¿es mejor vivir en la ciudad o en el campo? Escribe lo bueno y lo malo de cada uno y di qué prefieres.', guida: ['Secondo me …', 'In città …, però …', 'In campagna, invece, …', 'Quindi preferisco …'], modello: "Secondo me vivere in città è comodo: ci sono negozi, cinema e mezzi di trasporto. Però c'è molto traffico e le case sono care. In campagna, invece, c'è silenzio e si vive con calma. Mia sorella dice che in campagna non c'è niente da fare, ma io non sono d'accordo. Quindi preferisco la campagna, ma solo con una buona connessione internet!" },
+    { tipo: 'dialogo', domanda: 'Un amigo empieza a trabajar desde casa y te pide tu opinión.', battute: [{ chi: 'Davide', it: 'Da lunedì lavoro da casa tre giorni alla settimana. Secondo te è una buona idea?' }, { tu: 'Para ti sí, porque no tiene que tomar el tren', modello: 'Secondo me sì, perché non devi prendere il treno.' }, { chi: 'Davide', it: 'È vero. Però a casa sono solo tutto il giorno.' }, { tu: 'Dale la razón: en la oficina, en cambio, ve a los colegas', modello: 'Hai ragione. In ufficio, invece, vedi i colleghi.' }, { chi: 'Davide', it: 'Mia moglie dice che a casa si lavora male.' }, { tu: 'No estás de acuerdo: depende de la persona', modello: "Non sono d'accordo: dipende dalla persona." }, { chi: 'Davide', it: 'E tu? Preferisci lavorare a casa o in ufficio?' }, { tu: 'Prefieres la oficina, porque en casa no trabajas bien', modello: "Preferisco l'ufficio, perché a casa non lavoro bene." }, { chi: 'Davide', it: 'Allora ci vediamo in ufficio giovedì?' }, { tu: 'Crees que sí. Despídete hasta el jueves', modello: 'Penso di sì. A giovedì!' }] }
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

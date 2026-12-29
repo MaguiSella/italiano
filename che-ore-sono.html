@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Che ore sono? · Italiano</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main></main>
+<script>
+window.CAPITOLO = {
+  id: 'ore',
+  titolo: 'Che ore sono?',
+  sub: 'Decir la hora, a qué hora pasa algo y los días de la semana.',
+
+  impara: [
+    {
+      titolo: 'Per chiedere',
+      voci: [
+        { emoji: '🕒', it: 'Che ore sono?', es: '¿Qué hora es?' },
+        { emoji: '🕒', it: 'Che ora è?', es: '¿Qué hora es? (también se usa)' },
+        { emoji: '🙋', it: 'Scusi, sa che ore sono?', es: 'Disculpe, ¿sabe qué hora es?' },
+        { emoji: '❓', it: 'A che ora…?', es: '¿A qué hora…?' }
+      ]
+    },
+    {
+      titolo: "Dire l'ora",
+      nota: 'Con la una, el mediodía y la medianoche va è. Con todas las demás, sono le.',
+      voci: [
+        { emoji: '🕐', it: "È l'una", es: 'Es la una' },
+        { emoji: '🕑', it: 'Sono le due', es: 'Son las dos' },
+        { emoji: '🕗', it: 'Sono le otto', es: 'Son las ocho' },
+        { emoji: '☀️', it: 'È mezzogiorno', es: 'Es mediodía' },
+        { emoji: '🌙', it: 'È mezzanotte', es: 'Es medianoche' }
+      ]
+    },
+    {
+      titolo: 'I minuti',
+      voci: [
+        { emoji: '🕒', it: 'Sono le tre in punto', es: 'Son las tres en punto' },
+        { emoji: '🕒', it: 'Sono le tre e dieci', es: 'Son las tres y diez' },
+        { emoji: '🕒', it: 'Sono le tre e un quarto', es: 'Son las tres y cuarto' },
+        { emoji: '🕞', it: 'Sono le tre e mezza', es: 'Son las tres y media' },
+        { emoji: '🕓', it: 'Sono le quattro meno un quarto', es: 'Son las cuatro menos cuarto' },
+        { emoji: '🕓', it: 'Sono le quattro meno dieci', es: 'Son las cuatro menos diez' }
+      ]
+    },
+    {
+      titolo: 'A che ora?',
+      nota: "Para decir a qué hora pasa algo: alle + hora. Con la una, all'una. Con mediodía y medianoche, a.",
+      voci: [
+        { emoji: '⏰', it: 'alle sette', es: 'a las siete' },
+        { emoji: '⏰', it: "all'una", es: 'a la una' },
+        { emoji: '⏰', it: 'a mezzogiorno', es: 'al mediodía' },
+        { emoji: '💼', it: 'dalle nove alle cinque', es: 'de nueve a cinco' },
+        { emoji: '🎬', it: 'Il film comincia alle otto', es: 'La película empieza a las ocho' }
+      ]
+    },
+    {
+      titolo: 'I momenti della giornata',
+      voci: [
+        { emoji: '🌅', it: 'la mattina', es: 'la mañana' },
+        { emoji: '🌤️', it: 'il pomeriggio', es: 'la tarde' },
+        { emoji: '🌆', it: 'la sera', es: 'la tarde-noche' },
+        { emoji: '🌙', it: 'la notte', es: 'la noche (de madrugada)' },
+        { emoji: '🌅', it: 'di mattina', es: 'por la mañana' },
+        { emoji: '📅', it: 'stamattina', es: 'esta mañana' },
+        { emoji: '📅', it: 'stasera', es: 'esta noche (hoy a la noche)' },
+        { emoji: '📅', it: 'ieri · oggi · domani', es: 'ayer · hoy · mañana' }
+      ]
+    },
+    {
+      titolo: 'I giorni della settimana',
+      nota: 'Se escriben con minúscula.',
+      voci: [
+        { it: 'lunedì', es: 'lunes' },
+        { it: 'martedì', es: 'martes' },
+        { it: 'mercoledì', es: 'miércoles' },
+        { it: 'giovedì', es: 'jueves' },
+        { it: 'venerdì', es: 'viernes' },
+        { it: 'sabato', es: 'sábado' },
+        { it: 'domenica', es: 'domingo' }
+      ],
+      avviso: 'sin artículo es un día concreto (sabato lavoro: este sábado trabajo). Con artículo es todos (il sabato lavoro: los sábados trabajo).'
+    }
+  ],
+
+  esercizi: [
+    { tipo: 'abbina', coppie: [['3:00', 'Sono le tre'], ['1:00', "È l'una"], ['12:00', 'È mezzogiorno'], ['7:30', 'Sono le sette e mezza'], ['9:15', 'Sono le nove e un quarto']] },
+    { tipo: 'scelta', domanda: "___ l'una.", opzioni: ['È', 'Sono', 'Sono le'], giusta: 0, nota: 'La una es singular: va con è.' },
+    { tipo: 'scelta', domanda: '8:45', opzioni: ['Sono le nove meno un quarto', 'Sono le otto meno un quarto', 'Sono le nove e un quarto'], giusta: 0 },
+    { tipo: 'completa', domanda: 'Son las cuatro.', frase: 'Sono ___ quattro.', risposte: ['le'] },
+    { tipo: 'completa', domanda: 'La clase empieza a las nueve.', frase: 'La lezione comincia ___ nove.', risposte: ['alle'] },
+    { tipo: 'scelta', domanda: 'Pranzo ___ una.', opzioni: ["all'", 'alle', 'a'], giusta: 0 },
+    { tipo: 'ordina', domanda: '¿A qué hora empieza la película?', parole: ['A', 'che', 'ora', 'comincia', 'il', 'film?'] },
+    { tipo: 'abbina', coppie: [['lunes', 'lunedì'], ['martes', 'martedì'], ['miércoles', 'mercoledì'], ['jueves', 'giovedì'], ['viernes', 'venerdì']] },
+    { tipo: 'scelta', domanda: '«Stasera» quiere decir…', opzioni: ['hoy a la noche', 'esta mañana', 'mañana'], giusta: 0 },
+    { tipo: 'scelta', domanda: 'Lavoro ___ nove ___ cinque.', opzioni: ['dalle… alle', 'alle… dalle', 'da… a'], giusta: 0 },
+    { tipo: 'completa', domanda: 'Son las seis y media.', frase: 'Sono le sei e ___.', risposte: ['mezza', 'mezzo'] },
+    { tipo: 'ordina', domanda: 'Son las diez menos cuarto.', parole: ['Sono', 'le', 'dieci', 'meno', 'un', 'quarto.'] },
+    { tipo: 'scelta', consegna: 'Elegir la respuesta que tiene sentido', domanda: '— Scusi, che ore sono?', opzioni: ['Sono le due e venti.', 'Alle due e venti.', 'È lunedì.'], giusta: 0, nota: 'Alle due responde a «¿a qué hora?», no a «¿qué hora es?».' },
+    { tipo: 'scelta', domanda: '«Il sabato dormo fino a tardi» quiere decir…', opzioni: ['Los sábados duermo hasta tarde', 'Este sábado duermo hasta tarde', 'El sábado pasado dormí hasta tarde'], giusta: 0, nota: 'Con artículo, el día es una costumbre.' },
+    { tipo: 'scelta', consegna: 'Elegir la frase que está bien armada', domanda: 'Ceno a las ocho y media.', opzioni: ['Ceno alle otto e mezza.', 'Ceno a le otto e mezza.', 'Ceno sono le otto e mezza.'], giusta: 0 },
+    { tipo: 'traduci', domanda: 'Son las cinco y cuarto.', risposte: ['Sono le cinque e un quarto.', 'Sono le cinque e quindici.'] },
+    { tipo: 'traduci', domanda: 'La clase empieza a las ocho.', risposte: ['La lezione comincia alle otto.', 'La lezione inizia alle otto.', 'La lezione comincia alle 8.', 'La lezione inizia alle 8.'] },
+    { tipo: 'traduci', domanda: 'Es mediodía.', risposte: ['È mezzogiorno.'] },
+    { tipo: 'carta', fronte: '¿Qué hora es?', retro: 'Che ore sono?' },
+    { tipo: 'carta', fronte: 'Es la una', retro: "È l'una" },
+    { tipo: 'carta', fronte: 'Son las ocho y media', retro: 'Sono le otto e mezza' },
+    { tipo: 'carta', fronte: 'a las siete', retro: 'alle sette' },
+    { tipo: 'carta', fronte: 'por la mañana', retro: 'di mattina' },
+    { tipo: 'carta', fronte: 'hoy a la noche', retro: 'stasera' },
+    { tipo: 'carta', fronte: 'miércoles', retro: 'mercoledì' },
+    { tipo: 'scrivi', domanda: 'Escribe los horarios de tu semana: a qué hora es tu clase, de qué hora a qué hora trabajas o estudias y cuál es tu día preferido.', modello: 'La lezione di italiano è alle sei di sera, il martedì e il giovedì. Lavoro dalle nove alle cinque. Il mio giorno preferito è il sabato.' },
+    { tipo: 'dialogo', domanda: 'Una amiga te hace preguntas sobre la hora y los días.', battute: [{ chi: 'Anna', it: 'Che ore sono?' }, { tu: 'Son las diez y cuarto', modello: 'Sono le dieci e un quarto.' }, { chi: 'Anna', it: 'A che ora è la lezione di italiano?' }, { tu: 'Es a las once', modello: 'È alle undici.' }, { chi: 'Anna', it: 'E che giorno è oggi?' }, { tu: 'Di qué día es', modello: 'Oggi è giovedì.' }, { chi: 'Anna', it: 'Quando è la festa di Marco?' }, { tu: 'El sábado a la noche, a las nueve', modello: 'È sabato sera, alle nove.' }] }
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

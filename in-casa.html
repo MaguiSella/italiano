@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>In casa · Italiano</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main></main>
+<script>
+window.CAPITOLO = {
+  id: 'casa',
+  titolo: 'In casa',
+  sub: 'Las habitaciones, los muebles y las tareas de la casa.',
+
+  impara: [
+    {
+      titolo: 'Le stanze',
+      voci: [
+        { emoji: '🍳', it: 'la cucina', es: 'la cocina' },
+        { emoji: '🛋️', it: 'il soggiorno', es: 'el living, la sala' },
+        { emoji: '🛏️', it: 'la camera da letto', es: 'el dormitorio' },
+        { emoji: '🚿', it: 'il bagno', es: 'el baño' },
+        { emoji: '🚪', it: "l'ingresso", es: 'la entrada' },
+        { emoji: '🌇', it: 'il balcone', es: 'el balcón' },
+        { emoji: '🌳', it: 'il giardino', es: 'el jardín' }
+      ],
+      avviso: 'la camera es la habitación, no la cámara de fotos.'
+    },
+    {
+      titolo: 'I mobili e gli oggetti',
+      voci: [
+        { emoji: '🛏️', it: 'il letto', es: 'la cama' },
+        { emoji: '🍽️', it: 'il tavolo', es: 'la mesa' },
+        { emoji: '🪑', it: 'la sedia', es: 'la silla' },
+        { emoji: '🛋️', it: 'il divano', es: 'el sofá' },
+        { emoji: '🚪', it: "l'armadio", es: 'el armario, el placard' },
+        { emoji: '🧊', it: 'il frigorifero', es: 'la heladera, el frigorífico' },
+        { emoji: '🧺', it: 'la lavatrice', es: 'el lavarropas, la lavadora' },
+        { emoji: '🪟', it: 'la finestra', es: 'la ventana' },
+        { emoji: '🚪', it: 'la porta', es: 'la puerta' }
+      ]
+    },
+    {
+      titolo: 'Le faccende di casa',
+      voci: [
+        { emoji: '🛏️', it: 'fare il letto', es: 'hacer la cama' },
+        { emoji: '🍽️', it: 'lavare i piatti', es: 'lavar los platos' },
+        { emoji: '🧺', it: 'fare il bucato', es: 'lavar la ropa' },
+        { emoji: '👔', it: 'stirare', es: 'planchar' },
+        { emoji: '🧽', it: 'pulire', es: 'limpiar' },
+        { emoji: '🧹', it: "passare l'aspirapolvere", es: 'pasar la aspiradora' },
+        { emoji: '🍳', it: 'cucinare', es: 'cocinar' },
+        { emoji: '🗑️', it: 'buttare la spazzatura', es: 'sacar la basura' },
+        { emoji: '🍴', it: 'apparecchiare la tavola', es: 'poner la mesa' },
+        { emoji: '🛒', it: 'fare la spesa', es: 'hacer las compras' }
+      ]
+    },
+    {
+      titolo: "C'è / ci sono",
+      nota: "c'è + singular, ci sono + plural. Las dos se traducen «hay».",
+      voci: [
+        { it: "In cucina c'è un tavolo", es: 'En la cocina hay una mesa' },
+        { it: 'In camera ci sono due letti', es: 'En la habitación hay dos camas' },
+        { it: "Non c'è il balcone", es: 'No hay balcón' }
+      ]
+    },
+    {
+      titolo: "Dov'è?",
+      voci: [
+        { emoji: '⬆️', it: 'sopra', es: 'encima de' },
+        { emoji: '⬇️', it: 'sotto', es: 'debajo de' },
+        { emoji: '📦', it: 'dentro', es: 'dentro de' },
+        { emoji: '↔️', it: 'accanto a', es: 'al lado de' },
+        { emoji: '▶️', it: 'davanti a', es: 'delante de' },
+        { emoji: '◀️', it: 'dietro', es: 'detrás de' },
+        { emoji: '🔀', it: 'tra · fra', es: 'entre' }
+      ]
+    },
+    {
+      titolo: 'Chi fa cosa?',
+      nota: 'dovere (tener que): devo, devi, deve, dobbiamo, dovete, devono.',
+      voci: [
+        { emoji: '❓', it: 'Chi lava i piatti?', es: '¿Quién lava los platos?' },
+        { emoji: '👉', it: 'Tocca a me', es: 'Me toca a mí' },
+        { emoji: '👉', it: 'Tocca a te', es: 'Te toca a ti' },
+        { emoji: '🧽', it: 'Devo pulire il bagno', es: 'Tengo que limpiar el baño' }
+      ]
+    }
+  ],
+
+  esercizi: [
+    { tipo: 'abbina', coppie: [['🍳', 'la cucina'], ['🛏️', 'la camera da letto'], ['🚿', 'il bagno'], ['🛋️', 'il soggiorno'], ['🌳', 'il giardino']] },
+    { tipo: 'scelta', domanda: '«La camera» es…', opzioni: ['la habitación', 'la cámara de fotos', 'la cama'], giusta: 0 },
+    { tipo: 'scelta', domanda: 'In cucina ___ quattro sedie.', opzioni: ['ci sono', "c'è", 'sono le'], giusta: 0 },
+    { tipo: 'completa', domanda: 'En el baño está el lavarropas.', frase: 'In bagno ___ la lavatrice.', risposte: ["c'è"] },
+    { tipo: 'abbina', coppie: [['hacer la cama', 'fare il letto'], ['lavar los platos', 'lavare i piatti'], ['planchar', 'stirare'], ['limpiar', 'pulire'], ['cocinar', 'cucinare']] },
+    { tipo: 'scelta', domanda: '«Fare il bucato» quiere decir…', opzioni: ['lavar la ropa', 'hacer las compras', 'hacer un pozo'], giusta: 0 },
+    { tipo: 'ordina', domanda: 'Tengo que lavar los platos después de cenar.', parole: ['Devo', 'lavare', 'i', 'piatti', 'dopo', 'cena.'] },
+    { tipo: 'completa', domanda: 'El gato está debajo de la cama.', frase: 'Il gatto è ___ il letto.', risposte: ['sotto'] },
+    { tipo: 'scelta', domanda: 'La sedia è ___ al tavolo.', opzioni: ['accanto', 'tra', 'sopra'], giusta: 0, nota: 'Accanto a = al lado de.' },
+    { tipo: 'scelta', domanda: 'Noi ___ pulire la casa il sabato.', opzioni: ['dobbiamo', 'dovete', 'devono'], giusta: 0 },
+    { tipo: 'completa', domanda: 'dovere → io', frase: 'Io ___ fare la spesa oggi.', risposte: ['devo'] },
+    { tipo: 'scelta', consegna: 'Elegir la respuesta que tiene sentido', domanda: '— Chi butta la spazzatura?', opzioni: ['Tocca a te!', 'Sono le otto.', 'È in cucina.'], giusta: 0 },
+    { tipo: 'ordina', domanda: 'En la habitación hay dos camas.', parole: ['In', 'camera', 'ci', 'sono', 'due', 'letti.'] },
+    { tipo: 'scelta', domanda: 'Io pulisco, tu ___. (pulire)', opzioni: ['pulisci', 'puli', 'pulite'], giusta: 0, nota: 'Pulire agrega -isc-, como finire.' },
+    { tipo: 'scelta', domanda: 'Dove dormi?', opzioni: ['In camera da letto', 'In cucina', 'In bagno'], giusta: 0 },
+    { tipo: 'scelta', domanda: 'Los platos se lavan…', opzioni: ['in cucina', 'in giardino', 'in camera'], giusta: 0 },
+    { tipo: 'traduci', domanda: 'En la cocina hay una mesa.', risposte: ["In cucina c'è un tavolo.", "Nella cucina c'è un tavolo."] },
+    { tipo: 'traduci', domanda: 'Tengo que hacer la cama.', risposte: ['Devo fare il letto.', 'Io devo fare il letto.'] },
+    { tipo: 'traduci', domanda: 'Lavo los platos todos los días.', risposte: ['Lavo i piatti ogni giorno.', 'Lavo i piatti tutti i giorni.', 'Ogni giorno lavo i piatti.', 'Tutti i giorni lavo i piatti.'] },
+    { tipo: 'carta', fronte: 'el dormitorio', retro: 'la camera da letto' },
+    { tipo: 'carta', fronte: 'la mesa', retro: 'il tavolo' },
+    { tipo: 'carta', fronte: 'la silla', retro: 'la sedia' },
+    { tipo: 'carta', fronte: 'lavar la ropa', retro: 'fare il bucato' },
+    { tipo: 'carta', fronte: 'sacar la basura', retro: 'buttare la spazzatura' },
+    { tipo: 'carta', fronte: 'poner la mesa', retro: 'apparecchiare la tavola' },
+    { tipo: 'carta', fronte: 'Me toca a mí', retro: 'Tocca a me' },
+    { tipo: 'scrivi', domanda: 'Describe tu casa: cuántas habitaciones tiene, qué hay en cada una y cuál es tu preferida.', modello: "La mia casa è piccola. Ci sono due camere, una cucina, un bagno e un soggiorno. In cucina c'è un tavolo con quattro sedie. In soggiorno c'è un divano. La mia stanza preferita è la cucina." },
+    { tipo: 'dialogo', domanda: 'Un amigo te pregunta por tu casa.', battute: [{ chi: 'Luca', it: "Com'è la tua casa? È grande?" }, { tu: 'Di cómo es', modello: 'No, è piccola: ci sono due camere.' }, { chi: 'Luca', it: "C'è un giardino?" }, { tu: 'No, pero hay un balcón', modello: "No, ma c'è un balcone." }, { chi: 'Luca', it: 'Chi cucina a casa tua?' }, { tu: 'Responde', modello: 'Cucino io.' }, { chi: 'Luca', it: 'E chi lava i piatti?' }, { tu: 'Responde', modello: 'Mio marito lava i piatti.' }] }
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

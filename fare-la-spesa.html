@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fare la spesa · Italiano</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main></main>
+<script>
+window.CAPITOLO = {
+  id: 'spesa',
+  titolo: 'Fare la spesa',
+  sub: 'Los números, los precios, las cantidades y cómo comprar comida.',
+
+  impara: [
+    {
+      titolo: 'I numeri da 0 a 20',
+      voci: [
+        { emoji: '🔢', it: 'zero, uno, due, tre, quattro, cinque', es: '0 · 1 · 2 · 3 · 4 · 5' },
+        { emoji: '🔢', it: 'sei, sette, otto, nove, dieci', es: '6 · 7 · 8 · 9 · 10' },
+        { emoji: '🔢', it: 'undici, dodici, tredici, quattordici, quindici', es: '11 · 12 · 13 · 14 · 15' },
+        { emoji: '🔢', it: 'sedici, diciassette, diciotto, diciannove, venti', es: '16 · 17 · 18 · 19 · 20' }
+      ]
+    },
+    {
+      titolo: 'Le decine',
+      voci: [
+        { emoji: '🔢', it: 'venti, trenta, quaranta, cinquanta', es: '20 · 30 · 40 · 50' },
+        { emoji: '🔢', it: 'sessanta, settanta, ottanta, novanta', es: '60 · 70 · 80 · 90' },
+        { emoji: '🔢', it: 'cento · mille', es: '100 · 1000' },
+        { emoji: '➕', it: 'ventidue, trentacinque, quarantasei', es: '22 · 35 · 46: todo junto' }
+      ],
+      avviso: 'con uno y otto la decena pierde la vocal: ventuno, ventotto, trentuno, trentotto.'
+    },
+    {
+      titolo: 'I negozi',
+      voci: [
+        { emoji: '🛒', it: 'il supermercato', es: 'el supermercado' },
+        { emoji: '🧺', it: 'il mercato', es: 'el mercado, la feria' },
+        { emoji: '🥖', it: 'la panetteria', es: 'la panadería' },
+        { emoji: '🥩', it: 'la macelleria', es: 'la carnicería' },
+        { emoji: '🍎', it: 'il fruttivendolo', es: 'la verdulería' },
+        { emoji: '🍰', it: 'la pasticceria', es: 'la pastelería' },
+        { emoji: '💊', it: 'la farmacia', es: 'la farmacia' }
+      ]
+    },
+    {
+      titolo: 'Frutta e verdura',
+      voci: [
+        { emoji: '🍎', it: 'la mela', es: 'la manzana' },
+        { emoji: '🍊', it: "l'arancia", es: 'la naranja' },
+        { emoji: '🍋', it: 'il limone', es: 'el limón' },
+        { emoji: '🍓', it: 'la fragola', es: 'la frutilla, la fresa' },
+        { emoji: '🍇', it: "l'uva", es: 'la uva' },
+        { emoji: '🍅', it: 'il pomodoro', es: 'el tomate' },
+        { emoji: '🥔', it: 'la patata', es: 'la papa, la patata' },
+        { emoji: '🧅', it: 'la cipolla', es: 'la cebolla' },
+        { emoji: '🧄', it: "l'aglio", es: 'el ajo' }
+      ]
+    },
+    {
+      titolo: 'Altri prodotti',
+      voci: [
+        { emoji: '🥛', it: 'il latte', es: 'la leche' },
+        { emoji: '🥚', it: "un uovo · le uova", es: 'un huevo · los huevos' },
+        { emoji: '🍞', it: 'il pane', es: 'el pan' },
+        { emoji: '🍬', it: 'lo zucchero', es: 'el azúcar' },
+        { emoji: '🧂', it: 'il sale', es: 'la sal' },
+        { emoji: '🫒', it: "l'olio", es: 'el aceite' },
+        { emoji: '🍷', it: 'il vino', es: 'el vino' },
+        { emoji: '🥓', it: 'il prosciutto', es: 'el jamón' }
+      ],
+      avviso: 'uovo es masculino en singular y femenino en plural: un uovo, due uova.'
+    },
+    {
+      titolo: 'Le quantità',
+      voci: [
+        { emoji: '⚖️', it: 'un chilo di mele', es: 'un kilo de manzanas' },
+        { emoji: '⚖️', it: 'mezzo chilo di pomodori', es: 'medio kilo de tomates' },
+        { emoji: '⚖️', it: 'un etto di prosciutto', es: '100 gramos de jamón' },
+        { emoji: '🥛', it: 'un litro di latte', es: 'un litro de leche' },
+        { emoji: '🍾', it: 'una bottiglia di vino', es: 'una botella de vino' },
+        { emoji: '📦', it: 'un pacco di pasta', es: 'un paquete de pasta' },
+        { emoji: '🤏', it: "un po' di formaggio", es: 'un poco de queso' }
+      ]
+    },
+    {
+      titolo: 'Il partitivo',
+      nota: 'di + artículo quiere decir «un poco de» o «unos». En español no se dice nada: «quisiera pan».',
+      voci: [
+        { it: 'Vorrei del pane', es: 'Quisiera pan' },
+        { it: 'Vorrei della frutta', es: 'Quisiera fruta' },
+        { it: 'Vorrei dello zucchero', es: 'Quisiera azúcar' },
+        { it: 'Vorrei dei pomodori', es: 'Quisiera unos tomates' },
+        { it: 'Vorrei delle mele', es: 'Quisiera unas manzanas' }
+      ]
+    },
+    {
+      titolo: 'Comprare',
+      voci: [
+        { emoji: '💶', it: 'Quanto costa?', es: '¿Cuánto cuesta?' },
+        { emoji: '💶', it: 'Quanto costano?', es: '¿Cuánto cuestan?' },
+        { emoji: '🧾', it: "Quant'è in tutto?", es: '¿Cuánto es en total?' },
+        { emoji: '🏷️', it: 'Costa due euro e cinquanta', es: 'Cuesta dos euros con cincuenta' },
+        { emoji: '🙋', it: 'Mi dà un chilo di mele?', es: '¿Me da un kilo de manzanas?' },
+        { emoji: '❓', it: 'Altro?', es: '¿Algo más?' },
+        { emoji: '✋', it: 'Basta così, grazie', es: 'Nada más, gracias' },
+        { emoji: '💸', it: 'È caro · È economico', es: 'Es caro · Es barato' }
+      ],
+      avviso: 'euro no cambia en plural: un euro, due euro.'
+    }
+  ],
+
+  esercizi: [
+    { tipo: 'abbina', coppie: [['7', 'sette'], ['12', 'dodici'], ['15', 'quindici'], ['18', 'diciotto'], ['20', 'venti']] },
+    { tipo: 'abbina', coppie: [['30', 'trenta'], ['50', 'cinquanta'], ['60', 'sessanta'], ['70', 'settanta'], ['100', 'cento']] },
+    { tipo: 'scelta', domanda: '28', opzioni: ['ventotto', 'ventiotto', 'venti e otto'], giusta: 0, nota: 'Con otto la decena pierde la vocal.' },
+    { tipo: 'completa', consegna: 'Escribir el número con letras', domanda: '40 + 5', frase: 'Quaranta più cinque fa ___.', risposte: ['quarantacinque'] },
+    { tipo: 'abbina', coppie: [['🍎', 'la mela'], ['🍅', 'il pomodoro'], ['🧅', 'la cipolla'], ['🍓', 'la fragola'], ['🥚', 'le uova']] },
+    { tipo: 'scelta', domanda: 'Dove compri il pane?', opzioni: ['In panetteria', 'In macelleria', 'In farmacia'], giusta: 0 },
+    { tipo: 'scelta', domanda: '«Un etto di prosciutto» son…', opzioni: ['100 gramos', '1 kilo', '10 gramos'], giusta: 0 },
+    { tipo: 'completa', domanda: 'Quisiera un kilo de manzanas.', frase: 'Vorrei un chilo ___ mele.', risposte: ['di'] },
+    { tipo: 'scelta', domanda: 'Vorrei ___ pane.', opzioni: ['del', 'della', 'dei'], giusta: 0, nota: 'Il pane → del pane.' },
+    { tipo: 'scelta', domanda: 'Vorrei ___ mele.', opzioni: ['delle', 'dei', 'della'], giusta: 0, nota: 'Le mele → delle mele.' },
+    { tipo: 'scelta', domanda: 'Quanto ___ i pomodori?', opzioni: ['costano', 'costa', 'costi'], giusta: 0 },
+    { tipo: 'ordina', domanda: '¿Me da medio kilo de tomates?', parole: ['Mi', 'dà', 'mezzo', 'chilo', 'di', 'pomodori?'] },
+    { tipo: 'scelta', consegna: 'Elegir la respuesta que tiene sentido', domanda: '— Altro?', opzioni: ['No, basta così, grazie.', 'Sì, è caro.', 'Prego!'], giusta: 0 },
+    { tipo: 'completa', domanda: 'Una botella de vino tinto.', frase: 'Una ___ di vino rosso.', risposte: ['bottiglia'] },
+    { tipo: 'scelta', domanda: '€ 3,50', opzioni: ['tre euro e cinquanta', 'tre euri e cinquanta', 'trenta euro e cinque'], giusta: 0, nota: 'Euro no cambia en plural.' },
+    { tipo: 'ordina', domanda: '¿Cuánto cuesta un litro de leche?', parole: ['Quanto', 'costa', 'un', 'litro', 'di', 'latte?'] },
+    { tipo: 'scelta', domanda: 'Vorrei sei ___, per favore.', opzioni: ['uova', 'uovi', 'uovo'], giusta: 0, nota: 'Plural irregular: un uovo, sei uova.' },
+    { tipo: 'traduci', domanda: 'Quisiera un kilo de manzanas.', risposte: ['Vorrei un chilo di mele.', 'Vorrei 1 chilo di mele.'] },
+    { tipo: 'traduci', domanda: '¿Cuánto cuesta el pan?', risposte: ['Quanto costa il pane?'] },
+    { tipo: 'traduci', domanda: 'Nada más, gracias.', risposte: ['Basta così, grazie.', "Nient'altro, grazie.", 'Niente altro, grazie.'] },
+    { tipo: 'carta', fronte: 'la manzana', retro: 'la mela' },
+    { tipo: 'carta', fronte: 'los huevos', retro: 'le uova' },
+    { tipo: 'carta', fronte: 'la leche', retro: 'il latte' },
+    { tipo: 'carta', fronte: 'medio kilo', retro: 'mezzo chilo' },
+    { tipo: 'carta', fronte: '¿Cuánto cuesta?', retro: 'Quanto costa?' },
+    { tipo: 'carta', fronte: 'Es caro', retro: 'È caro' },
+    { tipo: 'carta', fronte: '70', retro: 'settanta' },
+    { tipo: 'scrivi', domanda: 'Escribe tu lista de compras para una cena con amigos, con cantidades.', modello: "Un chilo di pomodori, due etti di prosciutto, un litro di latte, un pacco di pasta, sei uova, una bottiglia di vino rosso e un po' di formaggio." },
+    { tipo: 'dialogo', domanda: 'En el mercado.', battute: [{ chi: 'Fruttivendolo', it: 'Buongiorno! Mi dica.' }, { tu: 'Quieres un kilo de manzanas', modello: 'Buongiorno. Vorrei un chilo di mele.' }, { chi: 'Fruttivendolo', it: 'Ecco. Altro?' }, { tu: 'Medio kilo de tomates', modello: 'Sì, mezzo chilo di pomodori.' }, { chi: 'Fruttivendolo', it: 'Basta così?' }, { tu: 'Sí; pregunta cuánto es', modello: "Sì, basta così. Quant'è?" }, { chi: 'Fruttivendolo', it: 'Sono cinque euro e venti.' }, { tu: 'Paga y agradece', modello: 'Ecco a Lei. Grazie!' }] }
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salute e servizi · Italiano</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main></main>
+<script>
+window.CAPITOLO = {
+  id: 'servizi',
+  titolo: 'Salute e servizi',
+  sub: 'Hablar con el médico y en la farmacia, pedir una cita por teléfono, hacer trámites en una oficina y pedir ayuda en una emergencia.',
+
+  impara: [
+    {
+      titolo: 'I sintomi',
+      stile: 'frasi',
+      nota: 'Para contarle al médico qué tienes y desde cuándo (da + tiempo).',
+      voci: [
+        { it: 'Che sintomi ha?', es: '¿Qué síntomas tiene?' },
+        { it: 'Ho la febbre alta.', es: 'Tengo fiebre alta.' },
+        { it: 'Ho la tosse da tre giorni.', es: 'Tengo tos desde hace tres días.' },
+        { it: 'Ho un forte raffreddore.', es: 'Tengo un resfrío fuerte.' },
+        { it: 'Ho la nausea.', es: 'Tengo náuseas.' },
+        { it: 'Mi gira la testa.', es: 'Estoy mareado, me da vueltas la cabeza.' },
+        { it: 'Mi sento debole.', es: 'Me siento débil.' },
+        { it: 'Non riesco a dormire.', es: 'No logro dormir.' },
+        { it: 'Mi sono fatto male al ginocchio.', es: 'Me lastimé la rodilla.' },
+        { it: 'Sono allergico · allergica agli antibiotici.', es: 'Soy alérgico · alérgica a los antibióticos.' }
+      ],
+      avviso: 'casi todos los síntomas van con avere y con artículo: ho la febbre, ho la nausea. «Estoy mareado» no se traduce literal: mi gira la testa.'
+    },
+    {
+      titolo: 'Dal medico',
+      stile: 'frasi',
+      nota: 'El médico habla de Lei (usted). Estas formas de imperativo formal se aprenden como fórmulas.',
+      voci: [
+        { it: 'Mi dica.', es: 'Dígame.' },
+        { it: 'Si sieda, prego.', es: 'Siéntese, por favor.' },
+        { it: 'Apra la bocca.', es: 'Abra la boca.' },
+        { it: 'Prenda questa medicina.', es: 'Tome este medicamento.' },
+        { it: 'Prenda una compressa ogni otto ore.', es: 'Tome una pastilla cada ocho horas.' },
+        { it: 'Deve riposare per tre giorni.', es: 'Tiene que descansar tres días.' },
+        { it: "Deve prendere l'antibiotico per una settimana.", es: 'Tiene que tomar el antibiótico durante una semana.' },
+        { it: 'Le faccio la ricetta.', es: 'Le hago la receta.' },
+        { it: 'Torni fra una settimana.', es: 'Vuelva dentro de una semana.' }
+      ],
+      avviso: 'para «tomar» un remedio se usa prendere: prendo una compressa. Y fra una settimana es «dentro de una semana», no «hace una semana».'
+    },
+    {
+      titolo: 'In farmacia',
+      stile: 'parole',
+      nota: 'Para entender cómo se toma un remedio: qué, cuántas veces y cuándo.',
+      voci: [
+        { emoji: '💊', it: 'le medicine', es: 'los remedios, los medicamentos' },
+        { emoji: '💊', it: 'la compressa', es: 'la pastilla, el comprimido' },
+        { emoji: '🥄', it: 'lo sciroppo', es: 'el jarabe' },
+        { emoji: '💧', it: 'le gocce', es: 'las gotas' },
+        { emoji: '🧴', it: 'la pomata', es: 'la pomada, la crema' },
+        { emoji: '🩹', it: 'il cerotto', es: 'la curita, la tirita' },
+        { emoji: '📝', it: 'la ricetta', es: 'la receta' },
+        { emoji: '🔁', it: 'due volte al giorno', es: 'dos veces al día' },
+        { emoji: '⏰', it: 'ogni otto ore', es: 'cada ocho horas' },
+        { emoji: '🍽️', it: 'prima dei pasti', es: 'antes de las comidas' },
+        { emoji: '🍽️', it: 'dopo i pasti', es: 'después de las comidas' }
+      ],
+      avviso: 'la compressa es una pastilla, no una compresa. Y la ricetta es la del médico y también la de cocina.'
+    },
+    {
+      titolo: 'Prenotare una visita',
+      stile: 'frasi',
+      nota: 'Por teléfono y de Lei. La visita es la consulta médica; prenotare es reservar, pedir turno.',
+      voci: [
+        { it: 'Vorrei prenotare una visita.', es: 'Quisiera pedir una cita, un turno.' },
+        { it: 'Vorrei un appuntamento con la dottoressa Neri.', es: 'Quisiera una cita con la doctora Neri.' },
+        { it: 'Per quando?', es: '¿Para cuándo?' },
+        { it: 'Il prima possibile.', es: 'Lo antes posible.' },
+        { it: 'Va bene giovedì alle dieci?', es: '¿Está bien el jueves a las diez?' },
+        { it: 'Giovedì non posso. È possibile venerdì?', es: 'El jueves no puedo. ¿Es posible el viernes?' },
+        { it: 'Di mattina o di pomeriggio?', es: '¿Por la mañana o por la tarde?' },
+        { it: 'Il Suo nome, per favore?', es: '¿Su nombre, por favor?' },
+        { it: "Vorrei spostare l'appuntamento.", es: 'Quisiera cambiar la cita de día.' },
+        { it: 'Perfetto, a giovedì.', es: 'Perfecto, hasta el jueves.' }
+      ],
+      avviso: 'la visita es la consulta con el médico (una visita medica), no solo ir a ver a alguien.'
+    },
+    {
+      titolo: 'Uffici e servizi',
+      stile: 'parole',
+      voci: [
+        { emoji: '📮', it: 'la posta', es: 'el correo' },
+        { emoji: '🏦', it: 'la banca', es: 'el banco' },
+        { emoji: '🏛️', it: 'il comune', es: 'la municipalidad, el ayuntamiento' },
+        { emoji: '👮', it: 'la questura', es: 'la jefatura de policía' },
+        { emoji: '🪟', it: 'lo sportello', es: 'la ventanilla' },
+        { emoji: '🧍', it: 'fare la fila', es: 'hacer fila, hacer la cola' },
+        { emoji: '📄', it: 'il modulo', es: 'el formulario' },
+        { emoji: '🪪', it: 'il documento', es: 'el documento' },
+        { emoji: '✍️', it: 'la firma', es: 'la firma' },
+        { emoji: '📦', it: 'il pacco', es: 'el paquete' },
+        { emoji: '✉️', it: 'il francobollo', es: 'la estampilla, el sello' }
+      ],
+      avviso: 'el banco del dinero es la banca, en femenino. Il banco es un mostrador o un pupitre.'
+    },
+    {
+      titolo: 'Allo sportello',
+      stile: 'frasi',
+      nota: 'En las oficinas se habla de Lei. Vorrei + infinitivo para decir qué necesitas.',
+      voci: [
+        { it: "Vorrei spedire un pacco all'estero.", es: 'Quisiera enviar un paquete al exterior.' },
+        { it: 'Quanto costa spedire questa lettera?', es: '¿Cuánto cuesta enviar esta carta?' },
+        { it: 'Devo compilare un modulo?', es: '¿Tengo que llenar un formulario?' },
+        { it: 'Compili questo modulo, per favore.', es: 'Llene este formulario, por favor.' },
+        { it: 'Ha un documento?', es: '¿Tiene un documento?' },
+        { it: 'Una firma qui, per favore.', es: 'Una firma aquí, por favor.' },
+        { it: 'Vorrei aprire un conto.', es: 'Quisiera abrir una cuenta.' },
+        { it: 'A quale sportello devo andare?', es: '¿A qué ventanilla tengo que ir?' },
+        { it: 'Deve fare la fila allo sportello tre.', es: 'Tiene que hacer fila en la ventanilla tres.' },
+        { it: 'Dove posso rinnovare il permesso di soggiorno?', es: '¿Dónde puedo renovar el permiso de residencia?' }
+      ],
+      avviso: 'spedire es enviar por correo y compilare un modulo es llenarlo: no son «expedir» ni «compilar».'
+    },
+    {
+      titolo: 'Emergenze',
+      stile: 'frasi',
+      nota: 'El 112 es el número único de emergencias en Italia y en toda Europa. Il pronto soccorso es urgencias, la guardia del hospital.',
+      voci: [
+        { it: 'Aiuto!', es: '¡Socorro!, ¡ayuda!' },
+        { it: 'Chiama il 112!', es: '¡Llama al 112!' },
+        { it: "Chiamate un'ambulanza!", es: '¡Llamen una ambulancia!' },
+        { it: 'Ho bisogno di un medico.', es: 'Necesito un médico.' },
+        { it: "C'è stato un incidente.", es: 'Hubo un accidente.' },
+        { it: "Dov'è il pronto soccorso?", es: '¿Dónde está urgencias?' },
+        { it: 'Devo andare al pronto soccorso.', es: 'Tengo que ir a urgencias.' },
+        { it: 'Mi hanno rubato il portafoglio.', es: 'Me robaron la billetera, la cartera.' },
+        { it: 'Ho perso il passaporto.', es: 'Perdí el pasaporte.' },
+        { it: 'È urgente!', es: '¡Es urgente!' }
+      ],
+      avviso: 'un incidente es un accidente (de tráfico, en casa), no un incidente menor. Y chiamare va sin preposición: chiama il 112, chiama un medico.'
+    }
+  ],
+
+  esercizi: [
+    { tipo: 'scelta', sez: 0, domanda: 'Ho mal di gola ___ una settimana.', opzioni: ['fa', 'da', 'di'], giusta: 1, nota: 'Presente + da: empezó hace una semana y sigue.' },
+    { tipo: 'abbina', sez: 0, coppie: [['Ho la nausea', 'Tengo náuseas'], ['Mi gira la testa', 'Estoy mareado'], ['Mi sento debole', 'Me siento débil'], ['Non riesco a dormire', 'No logro dormir'], ['Mi sono fatto male', 'Me lastimé']] },
+    { tipo: 'ordina', sez: 0, domanda: 'Tengo fiebre desde ayer por la noche.', parole: ['Ho', 'la', 'febbre', 'da', 'ieri', 'sera.'] },
+    { tipo: 'scelta', sez: 1, domanda: 'El médico te dice «Si sieda». ¿Qué haces?', opzioni: ['Abres la boca', 'Te sientas', 'Te vas'], giusta: 1 },
+    { tipo: 'scelta', sez: 1, domanda: 'El médico te da un remedio: «___ questa compressa dopo cena.»', opzioni: ['Mi dica', 'Si sieda', 'Prenda'], giusta: 2 },
+    { tipo: 'completa', sez: 1, domanda: 'Vuelva dentro de tres días.', frase: 'Torni ___ tre giorni.', risposte: ['fra', 'tra'] },
+    { tipo: 'abbina', sez: 2, coppie: [['el jarabe', 'lo sciroppo'], ['las gotas', 'le gocce'], ['la pastilla', 'la compressa'], ['la pomada', 'la pomata'], ['la curita', 'il cerotto']] },
+    { tipo: 'scelta', sez: 2, domanda: '«Tre volte al giorno» quiere decir…', opzioni: ['cada tres días', 'tres veces al día', 'durante tres días'], giusta: 1 },
+    { tipo: 'ordina', sez: 2, domanda: 'Tomo una pastilla después de las comidas.', parole: ['Prendo', 'una', 'compressa', 'dopo', 'i', 'pasti.'] },
+    { tipo: 'scelta', sez: 3, consegna: 'Elegir la respuesta que tiene sentido', domanda: "— Per quando vuole l'appuntamento?", opzioni: ['Alla posta.', 'Ho la tosse.', 'Il prima possibile, grazie.'], giusta: 2 },
+    { tipo: 'ordina', sez: 3, domanda: 'Quisiera pedir una cita para el lunes.', parole: ['Vorrei', 'prenotare', 'una', 'visita', 'per', 'lunedì.'] },
+    { tipo: 'completa', sez: 3, domanda: '¿Está bien el martes a las nueve?', frase: 'Va ___ martedì alle nove?', risposte: ['bene'] },
+    { tipo: 'scelta', sez: 4, domanda: 'Per comprare un francobollo vado…', opzioni: ['in questura', 'alla posta', 'in banca'], giusta: 1 },
+    { tipo: 'scelta', sez: 4, domanda: "Per chiedere la carta d'identità vado…", opzioni: ['in banca', 'alla posta', 'in comune'], giusta: 2 },
+    { tipo: 'abbina', sez: 4, coppie: [['la ventanilla', 'lo sportello'], ['el paquete', 'il pacco'], ['la estampilla', 'il francobollo'], ['la municipalidad', 'il comune'], ['hacer fila', 'fare la fila']] },
+    { tipo: 'completa', sez: 5, domanda: 'Quisiera enviar una carta.', frase: 'Vorrei ___ una lettera.', risposte: ['spedire', 'mandare', 'inviare'] },
+    { tipo: 'scelta', sez: 5, domanda: 'En la ventanilla te dicen «Compili il modulo». ¿Qué tienes que hacer?', opzioni: ['Hacer la fila', 'Llenar el formulario', 'Mostrar el pasaporte'], giusta: 1 },
+    { tipo: 'ordina', sez: 5, domanda: 'Quisiera abrir una cuenta en este banco.', parole: ['Vorrei', 'aprire', 'un', 'conto', 'in', 'questa', 'banca.'] },
+    { tipo: 'scelta', sez: 6, domanda: "C'è un incidente grave. Che cosa chiami?", opzioni: ['La posta', 'Il 112', 'Il comune'], giusta: 1 },
+    { tipo: 'completa', sez: 6, domanda: 'Perdí la billetera.', frase: 'Ho ___ il portafoglio.', risposte: ['perso', 'perduto'] },
+    { tipo: 'traduci', domanda: 'Quisiera reservar una consulta para mañana.', risposte: ['Vorrei prenotare una visita per domani.', 'Vorrei un appuntamento per domani.', 'Vorrei prendere un appuntamento per domani.', 'Vorrei fissare un appuntamento per domani.', 'Vorrei prenotare un appuntamento per domani.', 'Vorrei fissare una visita per domani.'] },
+    { tipo: 'traduci', domanda: 'Tengo tos desde hace una semana.', risposte: ['Ho la tosse da una settimana.', 'Ho tosse da una settimana.', 'Da una settimana ho la tosse.', 'Io ho la tosse da una settimana.'] },
+    { tipo: 'traduci', domanda: 'Quisiera enviar un paquete a España.', risposte: ['Vorrei spedire un pacco in Spagna.', 'Vorrei mandare un pacco in Spagna.', 'Vorrei inviare un pacco in Spagna.', 'Voglio spedire un pacco in Spagna.'] },
+    { tipo: 'traduci', domanda: 'Necesito un médico, es urgente.', risposte: ['Ho bisogno di un medico, è urgente.', 'Ho bisogno di un dottore, è urgente.', 'Mi serve un medico, è urgente.', 'Mi serve un dottore, è urgente.'] },
+    { tipo: 'carta', fronte: 'Dígame (usted)', retro: 'Mi dica' },
+    { tipo: 'carta', fronte: 'Siéntese, por favor', retro: 'Si sieda, prego' },
+    { tipo: 'carta', fronte: 'una pastilla cada ocho horas', retro: 'una compressa ogni otto ore' },
+    { tipo: 'carta', fronte: '¿Para cuándo?', retro: 'Per quando?' },
+    { tipo: 'carta', fronte: 'la ventanilla', retro: 'lo sportello' },
+    { tipo: 'carta', fronte: 'hacer fila', retro: 'fare la fila' },
+    { tipo: 'carta', fronte: 'urgencias', retro: 'il pronto soccorso' },
+    { tipo: 'carta', fronte: 'el jarabe', retro: 'lo sciroppo' },
+    { tipo: 'scrivi', domanda: 'Escribe un mensaje a un compañero de trabajo: cuéntale que estás enfermo, qué síntomas tienes, qué te dijo el médico y cuándo vuelves.', guida: ['Oggi non vengo perché …', 'Ho … da …', 'Il medico ha detto che devo …', 'Torno …'], modello: 'Ciao Andrea, oggi non vengo al lavoro perché sto male. Ho la febbre alta e la tosse da due giorni. Stamattina sono andata dal medico: devo prendere una compressa ogni otto ore e riposare fino a venerdì. Torno in ufficio lunedì. Grazie e a presto! Carla' },
+    { tipo: 'dialogo', domanda: 'Llamas al consultorio médico para pedir una cita.', battute: [{ chi: 'Segretaria', it: 'Studio medico, buongiorno. Mi dica.' }, { tu: 'Quieres reservar una consulta con el doctor Ferri', modello: 'Buongiorno, vorrei prenotare una visita con il dottor Ferri.' }, { chi: 'Segretaria', it: 'Per quando?' }, { tu: 'Lo antes posible: tienes fiebre desde hace tres días', modello: 'Il prima possibile: ho la febbre da tre giorni.' }, { chi: 'Segretaria', it: 'Va bene domani alle undici e mezza?' }, { tu: 'Mañana por la mañana trabajas: pregunta si es posible por la tarde', modello: 'Domani mattina lavoro. È possibile di pomeriggio?' }, { chi: 'Segretaria', it: 'Sì, alle cinque. Il Suo nome, per favore?' }, { tu: 'Di tu nombre y apellido', modello: 'Marta Ruiz.' }, { chi: 'Segretaria', it: 'Perfetto, signora Ruiz. A domani alle cinque.' }, { tu: 'Agradece y despídete', modello: 'Grazie mille. Arrivederci!' }] }
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

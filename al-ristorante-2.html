@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Al ristorante 2 · Italiano</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main></main>
+<script>
+window.CAPITOLO = {
+  id: 'ristorante2',
+  titolo: 'Al ristorante 2',
+  sub: 'Reservar mesa, pedir con detalle, opinar, reclamar con cortesía y pagar. El si impersonal y el superlativo en -issimo.',
+
+  impara: [
+    {
+      titolo: 'Prenotare un tavolo',
+      stile: 'frasi',
+      voci: [
+        { it: 'Vorrei prenotare un tavolo per quattro.', es: 'Quisiera reservar una mesa para cuatro.' },
+        { it: 'Per stasera alle otto e mezza.', es: 'Para esta noche a las ocho y media.' },
+        { it: 'A che nome?', es: '¿A nombre de quién?' },
+        { it: 'A nome Ferrari.', es: 'A nombre de Ferrari.' },
+        { it: 'Avete un tavolo libero per due?', es: '¿Tienen una mesa libre para dos?' },
+        { it: 'Dentro o fuori?', es: '¿Adentro o afuera?' },
+        { it: 'Abbiamo prenotato per le nove.', es: 'Reservamos para las nueve.' },
+        { it: 'Mi dispiace, siamo al completo.', es: 'Lo siento, estamos completos.' }
+      ],
+      avviso: 'la mesa del restaurante es il tavolo. La tavola es la mesa puesta para comer: a tavola!'
+    },
+    {
+      titolo: 'Ordinare bene',
+      stile: 'frasi',
+      nota: 'Para pedir plato por plato: come antipasto…, come primo…, come secondo…, per contorno…',
+      voci: [
+        { it: 'Come antipasto prendo prosciutto e melone.', es: 'De entrada voy a pedir jamón con melón.' },
+        { it: 'Come primo vorrei gli spaghetti alle vongole.', es: 'De primero quisiera los espaguetis con almejas.' },
+        { it: 'Come secondo, una bistecca.', es: 'De segundo, un bife, un filete.' },
+        { it: 'E per contorno, patate al forno.', es: 'Y de guarnición, papas al horno.' },
+        { it: 'Qual è il piatto del giorno?', es: '¿Cuál es el plato del día?' },
+        { it: "Che cosa c'è nel ragù?", es: '¿Qué lleva el ragú?' },
+        { it: 'Per me niente dolce, solo un caffè.', es: 'Para mí nada de postre, solo un café.' },
+        { it: "Possiamo avere ancora un po' di pane?", es: '¿Nos trae un poco más de pan?' },
+        { it: "Un'altra bottiglia d'acqua, per favore.", es: 'Otra botella de agua, por favor.' }
+      ],
+      avviso: "il primo es pasta, arroz o sopa, y no es la entrada. La entrada es l'antipasto."
+    },
+    {
+      titolo: 'Cottura e allergie',
+      stile: 'parole',
+      voci: [
+        { emoji: '🥩', it: 'al sangue', es: 'jugoso, poco hecho' },
+        { emoji: '🔥', it: 'ben cotto · ben cotta', es: 'bien cocido · bien cocida' },
+        { emoji: '♨️', it: 'alla griglia', es: 'a la parrilla, a la plancha' },
+        { emoji: '🍗', it: 'al forno', es: 'al horno' },
+        { emoji: '🍟', it: 'fritto · fritta', es: 'frito · frita' },
+        { emoji: '🥕', it: 'crudo · cruda', es: 'crudo · cruda' },
+        { emoji: '🌾', it: 'senza glutine', es: 'sin gluten' },
+        { emoji: '⚠️', it: 'Sono allergico a… · allergica a…', es: 'Soy alérgico a… · alérgica a…' },
+        { emoji: '🥦', it: 'Sono vegetariano · vegetariana', es: 'Soy vegetariano · vegetariana' },
+        { emoji: '🍞', it: 'Sono celiaco · celiaca', es: 'Soy celíaco · celíaca' }
+      ],
+      avviso: 'il prosciutto crudo es jamón curado y se come así. El jamón cocido es il prosciutto cotto.'
+    },
+    {
+      titolo: "Com'era?",
+      stile: 'frasi',
+      nota: 'Mi è piaciuto concuerda con lo que te gustó: piaciuto, piaciuta, piaciuti, piaciute. Para reclamar, se empieza con Scusi.',
+      voci: [
+        { it: 'Era tutto buonissimo.', es: 'Estaba todo riquísimo.' },
+        { it: 'Mi è piaciuto molto il risotto.', es: 'Me gustó mucho el risotto.' },
+        { it: 'Mi sono piaciuti i ravioli.', es: 'Me gustaron los ravioles.' },
+        { it: 'Non mi è piaciuta la carne.', es: 'No me gustó la carne.' },
+        { it: "La pasta è un po' scotta.", es: 'La pasta está un poco pasada.' },
+        { it: 'Scusi, la zuppa è fredda.', es: 'Disculpe, la sopa está fría.' },
+        { it: 'Scusi, ho ordinato il pesce, non la carne.', es: 'Disculpe, pedí el pescado, no la carne.' },
+        { it: 'Aspettiamo da quaranta minuti.', es: 'Hace cuarenta minutos que esperamos.' },
+        { it: 'Mi può portare un altro bicchiere, per favore?', es: '¿Me puede traer otro vaso, por favor?' }
+      ],
+      avviso: 'mi è piaciuto va con essere. Nunca «mi ha piaciuto».'
+    },
+    {
+      titolo: 'Il superlativo: -issimo',
+      stile: 'regole',
+      nota: 'Se quita la vocal final y se agrega -issimo, -issima, -issimi, -issime. Quiere decir «muy» o «-ísimo».',
+      voci: [
+        { it: 'buono → buonissimo', es: 'riquísimo, buenísimo' },
+        { it: 'cara → carissima', es: 'carísima' },
+        { it: 'dolce → dolcissimo', es: 'muy dulce' },
+        { it: 'gentili → gentilissimi', es: 'muy amables' },
+        { it: 'fresco → freschissimo', es: 'fresquísimo' },
+        { it: 'poco → pochissimo', es: 'poquísimo' },
+        { it: 'bene → benissimo', es: 'muy bien' },
+        { it: 'molto → moltissimo', es: 'muchísimo' }
+      ],
+      avviso: 'los que terminan en -co y -go agregan una h: freschissimo, lunghissimo. Y no se combina con molto: «molto buonissimo» no existe.'
+    },
+    {
+      titolo: 'Si mangia bene!',
+      stile: 'frasi',
+      nota: 'Si + verbo en tercera persona es el «se» impersonal. Si lo que sigue es plural, el verbo va en plural.',
+      voci: [
+        { it: 'In questo ristorante si mangia bene.', es: 'En este restaurante se come bien.' },
+        { it: 'In Italia si cena tardi.', es: 'En Italia se cena tarde.' },
+        { it: 'Qui si spende poco.', es: 'Aquí se gasta poco.' },
+        { it: 'In Italia si mangia molta pasta.', es: 'En Italia se come mucha pasta.' },
+        { it: 'Si mangiano molte verdure.', es: 'Se comen muchas verduras.' },
+        { it: 'Si bevono vini locali.', es: 'Se beben vinos de la zona.' },
+        { it: 'Qui non si fuma.', es: 'Aquí no se fuma.' },
+        { it: 'Si può pagare con la carta?', es: '¿Se puede pagar con tarjeta?' },
+        { it: 'Come si dice «propina» in italiano?', es: '¿Cómo se dice «propina» en italiano?' }
+      ],
+      avviso: 'funciona como el «se» del español. No lo confundas con sì, que lleva acento y quiere decir «sí».'
+    },
+    {
+      titolo: 'Il conto',
+      stile: 'frasi',
+      nota: 'En Italia la propina no es obligatoria. Muchos restaurantes cobran il coperto, un cargo fijo por persona.',
+      voci: [
+        { it: 'Ci porta il conto, per favore?', es: '¿Nos trae la cuenta, por favor?' },
+        { it: 'Possiamo dividere il conto?', es: '¿Podemos dividir la cuenta?' },
+        { it: 'Paghiamo alla romana.', es: 'Pagamos a medias, cada uno su parte.' },
+        { it: 'Offro io!', es: '¡Invito yo!' },
+        { it: 'Il coperto è incluso?', es: '¿El cubierto está incluido?' },
+        { it: 'Il servizio è compreso.', es: 'El servicio está incluido.' },
+        { it: 'Lascio la mancia.', es: 'Dejo la propina.' },
+        { it: "Scusi, c'è un errore nel conto.", es: 'Disculpe, hay un error en la cuenta.' }
+      ],
+      avviso: 'il coperto es un cargo de la cuenta. Los cubiertos para comer son le posate.'
+    }
+  ],
+
+  esercizi: [
+    { tipo: 'ordina', sez: 0, domanda: 'Quisiera reservar una mesa para dos.', parole: ['Vorrei', 'prenotare', 'un', 'tavolo', 'per', 'due.'] },
+    { tipo: 'scelta', sez: 0, consegna: 'Elegir la respuesta que tiene sentido', domanda: '— A che nome?', opzioni: ['Alle nove.', 'A nome Colombo.', 'Per quattro persone.'], giusta: 1 },
+    { tipo: 'completa', sez: 0, domanda: 'Lo siento, esta noche estamos completos.', frase: 'Mi dispiace, stasera siamo al ___.', risposte: ['completo'] },
+    { tipo: 'scelta', sez: 1, domanda: 'Le lasagne sono…', opzioni: ['un contorno', 'un antipasto', 'un primo'], giusta: 2 },
+    { tipo: 'completa', sez: 1, domanda: '¿Cuál es el plato del día?', frase: 'Qual è il ___ del giorno?', risposte: ['piatto'] },
+    { tipo: 'ordina', sez: 1, domanda: 'De segundo voy a pedir el pescado.', parole: ['Come', 'secondo', 'prendo', 'il', 'pesce.'] },
+    { tipo: 'abbina', sez: 2, coppie: [['a la parrilla', 'alla griglia'], ['al horno', 'al forno'], ['jugoso, poco hecho', 'al sangue'], ['bien cocida', 'ben cotta'], ['sin gluten', 'senza glutine']] },
+    { tipo: 'scelta', sez: 2, domanda: 'Non posso mangiare il pane: sono ___.', opzioni: ['celiaca', 'vegetariana', 'al sangue'], giusta: 0 },
+    { tipo: 'scelta', sez: 2, domanda: '«Il prosciutto crudo» es…', opzioni: ['jamón que hay que cocinar', 'jamón curado', 'jamón cocido'], giusta: 1 },
+    { tipo: 'scelta', sez: 3, domanda: 'I tortellini mi ___ molto.', opzioni: ['è piaciuto', 'hanno piaciuto', 'sono piaciuti'], giusta: 2, nota: 'Con essere y en plural, porque i tortellini es plural.' },
+    { tipo: 'completa', sez: 3, domanda: 'Me gustó mucho la pizza.', frase: 'La pizza mi è ___ molto.', risposte: ['piaciuta'] },
+    { tipo: 'scelta', sez: 3, domanda: 'Para reclamar con cortesía…', opzioni: ['Cameriere! Voglio il risotto, subito!', 'Scusi, ho ordinato il risotto, non la pasta.', 'Complimenti, era tutto buonissimo!'], giusta: 1 },
+    { tipo: 'completa', sez: 4, domanda: 'buono → superlativo', frase: 'Questo tiramisù è ___!', risposte: ['buonissimo'] },
+    { tipo: 'scelta', sez: 4, domanda: 'Il pesce è ___: è arrivato stamattina.', opzioni: ['freschissimo', 'frescissimo', 'molto freschissimo'], giusta: 0, nota: 'Fresco agrega una h: freschissimo.' },
+    { tipo: 'abbina', sez: 4, consegna: 'Unir las dos formas de decir lo mismo', coppie: [['molto cara', 'carissima'], ['molto bene', 'benissimo'], ['molto dolci', 'dolcissimi'], ['molto poco', 'pochissimo'], ['molto buone', 'buonissime']] },
+    { tipo: 'scelta', sez: 5, domanda: 'In Italia ___ molti formaggi.', opzioni: ['si mangia', 'si mangiano', 'mangiano si'], giusta: 1, nota: 'Molti formaggi es plural: si mangiano.' },
+    { tipo: 'scelta', sez: 5, domanda: 'In questa trattoria ___ benissimo.', opzioni: ['si mangia', 'si mangiano', 'mangiare'], giusta: 0 },
+    { tipo: 'completa', sez: 5, domanda: 'bere → si impersonale', frase: 'A colazione si ___ il caffè.', risposte: ['beve'] },
+    { tipo: 'scelta', sez: 6, domanda: '«Il coperto» en la cuenta es…', opzioni: ['la propina', 'el cuchillo y el tenedor', 'un cargo fijo por persona'], giusta: 2 },
+    { tipo: 'completa', sez: 6, domanda: '¿Podemos dividir la cuenta?', frase: 'Possiamo ___ il conto?', risposte: ['dividere'] },
+    { tipo: 'traduci', domanda: 'Quisiera reservar una mesa para esta noche.', risposte: ['Vorrei prenotare un tavolo per stasera.', 'Vorrei prenotare un tavolo per questa sera.', 'Io vorrei prenotare un tavolo per stasera.', 'Vorrei prenotare un tavolo stasera.'] },
+    { tipo: 'traduci', domanda: 'Aquí se come muy bien.', risposte: ['Qui si mangia molto bene.', 'Qui si mangia benissimo.', 'Qua si mangia molto bene.', 'Qua si mangia benissimo.', 'Si mangia molto bene qui.', 'Si mangia benissimo qui.'] },
+    { tipo: 'traduci', domanda: 'Me gustó mucho el postre.', risposte: ['Mi è piaciuto molto il dolce.', 'Il dolce mi è piaciuto molto.', 'Mi è piaciuto tanto il dolce.', 'Il dolce mi è piaciuto tanto.', 'Mi è piaciuto moltissimo il dolce.', 'Il dolce mi è piaciuto moltissimo.', 'Mi è molto piaciuto il dolce.'] },
+    { tipo: 'traduci', domanda: 'Soy alérgico al pescado.', risposte: ['Sono allergico al pesce.', 'Sono allergica al pesce.', 'Io sono allergico al pesce.', 'Io sono allergica al pesce.'] },
+    { tipo: 'carta', fronte: 'una mesa para cuatro', retro: 'un tavolo per quattro' },
+    { tipo: 'carta', fronte: 'el plato del día', retro: 'il piatto del giorno' },
+    { tipo: 'carta', fronte: 'sin gluten', retro: 'senza glutine' },
+    { tipo: 'carta', fronte: 'jugoso · bien cocido', retro: 'al sangue · ben cotto' },
+    { tipo: 'carta', fronte: 'la propina', retro: 'la mancia' },
+    { tipo: 'carta', fronte: '¡Invito yo!', retro: 'Offro io!' },
+    { tipo: 'carta', fronte: 'fresquísimo', retro: 'freschissimo' },
+    { tipo: 'carta', fronte: 'Aquí se gasta poco', retro: 'Qui si spende poco' },
+    { tipo: 'scrivi', domanda: 'Escribe una reseña corta de un restaurante donde comiste: qué pediste, cómo estaba la comida, cómo era el servicio y si se gasta mucho o poco.', guida: ['Sabato sono andato / andata …', 'Come primo ho preso …', 'Mi è piaciuto … / Non mi è piaciuta …', 'In questo ristorante si …'], modello: 'Sabato sera sono andata con due amici alla trattoria «Da Gino». Come primo ho preso le tagliatelle al ragù: erano buonissime. Il secondo non mi è piaciuto molto, perché il pesce era troppo salato. Il cameriere era gentilissimo e non abbiamo aspettato molto. In questo ristorante si mangia bene e si spende poco.' },
+    { tipo: 'dialogo', domanda: 'En el restaurante: tienes reserva, pides, avisas que eres celíaco y pagas.', battute: [{ chi: 'Cameriere', it: 'Buonasera. Avete prenotato?' }, { tu: 'Sí: una mesa para dos a nombre de Martínez', modello: 'Sì, un tavolo per due a nome Martínez.' }, { chi: 'Cameriere', it: 'Prego, da questa parte. Cosa prendete?' }, { tu: 'Pregunta cuál es el plato del día', modello: 'Qual è il piatto del giorno?' }, { chi: 'Cameriere', it: 'Oggi abbiamo le lasagne al forno e il pesce alla griglia.' }, { tu: 'Pide el pescado y pregunta si es sin gluten, porque eres celíaco', modello: 'Per me il pesce alla griglia. Sono celiaco (celiaca): è senza glutine?' }, { chi: 'Cameriere', it: 'Sì, certo. E da bere?' }, { tu: 'Una botella de agua sin gas', modello: "Una bottiglia d'acqua naturale, per favore." }, { chi: 'Cameriere', it: 'Ecco il caffè. Tutto bene?' }, { tu: 'Di que estaba todo riquísimo y pide la cuenta', modello: 'Sì, era tutto buonissimo. Ci porta il conto, per favore?' }] }
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>
